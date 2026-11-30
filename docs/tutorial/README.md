@@ -234,6 +234,10 @@ These are true circular arcs in the drawing and DXF, not many short line approxi
 
 ## 10. Edit and organize features
 
+Use **Select** (`V`) and drag a square grip to revise one vertex's XY while retaining its Z. **Vertex editing** can insert an exact line/arc midpoint or remove a straight-path vertex. An arc-adjacent removal asks for explicit straightening first. Closed paths include the final-to-first segment.
+
+**Shift-click** adds/removes features. Drag empty space left→right to enclose whole features, or right→left to cross actual linework. Shift-drag adds window hits. `Command/Ctrl+A` selects all proposed features outside input fields. Drag a selected edge to move the group, or enter exact **Δ X / Δ Y** in Selection and use **Move selection / Copy selection**. These preserve Z and curves; references stay locked. Escape cancels a drag, and one Undo reverses the accepted operation. See [the full editing guide](../EDITING.md).
+
 Select an object on the canvas with **Select** (`V`), or choose it from **Features**. The properties panel provides:
 
 | Control                                | Use                                                                        |
@@ -255,6 +259,10 @@ Use the toolbar's **Undo** and **Redo** buttons to reverse or restore feature ed
 Project-level **Duplicate**, **Rename / details**, and **Delete** are available from the three-dot menu on each dashboard project card. Project deletion asks for confirmation and keeps any separately saved `.lotgrade` files.
 
 ## 11. Save, reopen, and export
+
+Before handoff, use **Layers** to show/lock/dim the base plan, choose the current drawing layer, or isolate a purpose. **DXF** controls delivery separately from what is visible on screen. Reference sources remain read-only and keep their separate export checkbox.
+
+Drag a feature's label in Select, or edit **Label layout** for saved offsets. In **Notes**, choose **Pick annotation controls**, pick A/B, then add an XY dimension or a signed grade note. These follow source coordinate/elevation edits. Structural vertex edits can require note recreation; an included unresolved note blocks export. **Plan label density** reduces overlap without deleting CAD labels. See the [layer and review tutorial](../LAYERS.md) for the full workflow.
 
 ### Check and edit grades before saving
 

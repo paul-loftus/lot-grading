@@ -1,9 +1,11 @@
 import type { DrawingEntity, Point, Project } from './types';
 import { hasCurves, validateEntityCurves } from './geometry';
+import { assertLayerEditable } from './layers';
 
 export interface GradeControl {
   point: Point;
   source: string;
+  targetKey?: string;
 }
 export interface GradeOverlay {
   a: Point;
@@ -99,6 +101,7 @@ export function previewGradeEdit(
 ): GradeEdit {
   const original = project.entities.find((entity) => entity.id === entityId);
   if (!original) throw new Error('Choose a proposed polyline. Reference geometry is locked.');
+  assertLayerEditable(project, original.layer);
   const restriction = gradeEditRestriction(original);
   if (restriction) throw new Error(restriction);
   validateEntityCurves(original);

@@ -524,7 +524,7 @@ export function importReference(
   );
   const next = validateProject({
     ...project,
-    schemaVersion: 3,
+    schemaVersion: project.schemaVersion === 4 ? 4 : 3,
     references: [...(project.references ?? []), reference],
     coordinateContext: options.context,
     updatedAt: new Date().toISOString(),

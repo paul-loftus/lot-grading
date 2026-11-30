@@ -24,7 +24,8 @@ For step-by-step drawing instructions, follow the **[LotGrade tutorial](docs/tut
 - Project library: create, open, search, sort, rename, duplicate, delete with confirmation, and import saved project files.
 - Drawing tools: polylines, constant-elevation contours, polygon/rectangular lot boundaries, building rectangles, and spot elevations.
 - Curves: mix straight and exact three-point circular arc segments in polylines, contours, and polygon boundaries; edit segment radius/direction and retain true curves in DXF.
-- Editing: selection, moving features, numeric elevation/vertex editing, custom DXF layers, undo/redo, grid snapping, pan, zoom, and fit drawing.
+- [Geometry editing](docs/EDITING.md): vertex grips, exact line/arc midpoint insertion, guarded removal, Shift/window/crossing selection, and undoable group move/copy/delete. Numeric elevation/vertex editing, custom DXF layers, pan, zoom, and fit drawing remain available.
+- [Layers and review notes](docs/LAYERS.md): show/lock/dim/isolate layers, explicit DXF scope, drawing layers, major/minor contours, movable labels, and live two-control dimensions/grade notes.
 - Precision placement: endpoint/point/midpoint/arc-center/intersection snaps with visible targets, optional source-elevation acquisition, and exact coordinate or survey-bearing/distance entry during drawing.
 - [Grade checks and edits](docs/GRADES.md): measure supplied control elevations with signed percent/H:V/downhill arrows, or preview an undoable straight-polyline grade edit while holding either endpoint.
 - [Survey/reference import](docs/IMPORT.md): preview a documented DXF subset or mapped CSV/text points, confirm units/alignment, retain original sources, and snap to locked references with explicit DXF inclusion.
@@ -36,9 +37,9 @@ Explore the included example from the project dashboard. It is illustrative line
 
 Curved features use one elevation for the whole path. Varying-elevation straight polylines remain supported. Arbitrary splines, automatic contour smoothing, and tangent constraints are later features; existing drawings are not automatically converted to curves.
 
-Curve-bearing `.lotgrade` files use project schema 2 and require this curve-capable application. Legacy schema 1 drawings still open. The original `rev-0` tag and its older bundles reject schema 2 instead of silently replacing curves with straight segments.
+Curve-bearing `.lotgrade` files use at least project schema 2 and require this curve-capable application. Legacy schema 1 drawings still open. The original `rev-0` tag and its older bundles reject schema 2 instead of silently replacing curves with straight segments.
 
-Projects with imported sources use schema 3 to preserve locked references and original files. The current build reads schemas 1–3; older builds reject schema 3. See the [import guide and samples](docs/IMPORT.md).
+Projects with imported sources use at least schema 3 to preserve locked references and original files. Saved layer controls and annotations use schema 4. The current build reads schemas 1–4; older builds reject unsupported versions. See the [import guide](docs/IMPORT.md) and [layer/annotation guide](docs/LAYERS.md).
 
 The matching [sample project and DXF](examples/README.md) include known coordinates and elevations for a real Civil 3D receiving check.
 
@@ -84,7 +85,7 @@ The end-to-end suite exercises project management, every drawing tool, editing, 
 
 ## Scope and next steps
 
-The **[professional workflow roadmap](research/14-professional-feature-priorities/README.md)** ranks proposed next features, starting with precision snapping/input, real survey/reference import, clearer file handling/recovery, and slope tools. It is a planning backlog; the feature list above and the tutorial describe what currently works.
+Start with the **[current project plan](docs/PROJECT-PLAN.md)** for implemented scope, remaining verification, the next task, and how to resume development. Features 1–6 now provide the drafting foundation. **Feature 7, fixed/relative elevation controls and building-pad relationships, is next**; terrain surfaces and generated contours follow it. The [professional workflow roadmap](research/14-professional-feature-priorities/README.md) preserves the ranked backlog and rationale.
 
 V0 is the drawing and exchange foundation. Automated grading, terrain import/triangulation, drainage validation, earthwork volumes, and LandXML surface export require subsequent engineering work. The architecture keeps the model, project persistence, drawing workspace, and CAD exporter separate so those features can grow around the protected exchange contract.
 

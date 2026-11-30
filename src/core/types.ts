@@ -16,9 +16,45 @@ export interface DrawingEntity {
   bulges?: number[];
   closed: boolean;
   layer: string;
+  /** Schema 4: label placement is relative to the first vertex, in project units. */
+  label?: { visible: boolean; offsetX: number; offsetY: number; textHeight: number };
+  /** Changes on structural vertex edits; review controls never silently change index. */
+  topologyId?: string;
+}
+export type LayerPurpose = 'survey' | 'existing' | 'proposed' | 'building' | 'checks';
+export interface DrawingLayer {
+  name: string;
+  purpose: LayerPurpose;
+  visible: boolean;
+  locked: boolean;
+  dimmed: boolean;
+  includeInExport: boolean;
+  color: number;
+}
+export interface DraftingSettings {
+  referenceOpacity: number;
+  labelDensity: 'all' | 'reduced' | 'none';
+  contourMajorEvery: number;
+}
+export interface AnnotationControl {
+  entityId: string;
+  kind: 'vertex' | 'midpoint' | 'center';
+  index: number;
+  topology: string;
+}
+export interface ReviewAnnotation {
+  id: string;
+  kind: 'grade' | 'dimension';
+  layer: string;
+  a: AnnotationControl;
+  b: AnnotationControl;
+  offsetX: number;
+  offsetY: number;
+  textHeight: number;
+  includeInExport: boolean;
 }
 export interface Project {
-  schemaVersion: 1 | 2 | 3;
+  schemaVersion: 1 | 2 | 3 | 4;
   id: string;
   name: string;
   description: string;
@@ -32,6 +68,10 @@ export interface Project {
   references?: ReferenceSource[];
   /** Empty labels mean unknown; labels never transform coordinates. */
   coordinateContext?: { horizontal: string; vertical: string };
+  /** Schema 4: portable display controls and associative review annotations. */
+  layers?: DrawingLayer[];
+  drafting?: DraftingSettings;
+  annotations?: ReviewAnnotation[];
 }
 
 export interface ImportIssue {

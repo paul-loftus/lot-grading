@@ -64,7 +64,7 @@ revisions/                     bounded recovery snapshots
 file-state.json                local paths, hashes, recent files, and folder preferences
 ```
 
-Working-file paths stay in local preferences rather than the portable project, so this feature needs no project-schema or DXF-contract change. Sharing a `.lotgrade` project does not include these machine-local locations. Embedded survey source contents remain part of schema 3 projects, as described in the [import guide](IMPORT.md).
+Working-file paths stay in local preferences rather than the portable project, so this feature needs no project-schema or DXF-contract change. Sharing a `.lotgrade` project does not include these machine-local locations. Embedded survey source contents remain part of projects using schema 3 or later, as described in the [import guide](IMPORT.md).
 
 The writer flushes a temporary file and replaces the destination after checking its expected hash, while a cooperative lock coordinates LotGrade writers. This protects local-file writes and detects conflicting sessions; it is not a guarantee of distributed locking on network/cloud filesystems or power-loss recovery. Unknown/live locks block writes; a lock with a recorded dead process can be reclaimed. If saving file content succeeds but writing local preferences fails, preserve the reported file and inspect its state before retrying.
 

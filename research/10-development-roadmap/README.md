@@ -2,11 +2,11 @@
 
 [Research index](../../README.md) · [Architecture](../05-architecture-and-stack/README.md) · [Risk register](../11-risks-and-open-questions/README.md)
 
-## Current priorities · November 10, 2026
+## Current priorities · November 30, 2026
 
-The executable v0 and exact circular-arc tools now exist. The current feature ranking is in **[Professional workflow priorities](../14-professional-feature-priorities/README.md)**: precision drawing/snapping, real reference import, file handling/recovery, and slope tools come first, followed by editing/visibility, design controls, surfaces, and bounded grading assistance. That document includes the proposed first slice, dependencies, and completion examples. It is planning only; no proposed feature is implemented by this update.
+Use the **[current project plan](../../docs/PROJECT-PLAN.md)** for the implementation checkpoint and next task. Features 1–6 now cover precision placement, reference import, working files/recovery, grades, geometry editing, and layers/review notes. Feature 7, fixed/relative elevation controls and building-pad relationships, remains unstarted. Follow it with constrained surfaces and generated contours, a verified matching Civil 3D handoff, then bounded grading assistance. The **[professional workflow priorities](../14-professional-feature-priorities/README.md)** preserve the full ranking and rationale.
 
-The staged plan and staffing estimates below preserve the original October 26 research assumptions. Use the linked current priorities for what to build next rather than treating this historical plan as the application's present status or a current solo-development estimate.
+The staged plan and staffing estimates below preserve the original October 26 research assumptions. Use the current project plan for what to build next rather than treating this historical plan as the application's present status or a current solo-development estimate. This November 30 update changes documentation only.
 
 ## Build in evidence-producing stages
 

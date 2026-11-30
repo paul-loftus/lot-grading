@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowLeft,
   ArrowUpRight,
@@ -41,6 +41,12 @@ import { ImportReferenceDialog } from './ImportReferenceDialog';
 import { ReferencePanel } from './ReferencePanel';
 import { FileStatusBar } from './FileStatusBar';
 import { GradeCheckPanel, SegmentGradePanel } from './GradePanel';
+import { GeometryEditPanel, SelectionTransform } from './GeometryEditPanel';
+import { LayerPanel } from './LayerPanel';
+import { AnnotationPanel, FeatureLabelPanel } from './AnnotationPanel';
+import { editableEntities, isLayerEditable, isLayerVisible, layerKey } from '../core/layers';
+import { annotationGeometry, annotationHeight } from '../core/annotations';
+import { moveVertex, selectInBox, translateSelection } from '../core/editing';
 import type { GradeControl, GradeOverlay } from '../core/grade';
 import type { FileState } from '../core/files';
 import type { CanvasHandle, DrawingTool, SegmentMode } from './DrawingCanvas';
@@ -66,7 +72,7 @@ export interface WorkspaceProps {
 const TOOL_INFO: Record<DrawingTool, { name: string; hint: string; shortcut: string }> = {
   select: {
     name: 'Select',
-    hint: 'Click a feature to inspect it. Drag to move. Hold Space to pan.',
+    hint: 'Shift-click: add/remove. Window →: contained; ←: crossing. Drag grips: XY. Space: pan.',
     shortcut: 'V',
   },
   pan: { name: 'Pan', hint: 'Drag to move around the plan. Scroll to zoom.', shortcut: 'H' },
@@ -127,13 +133,22 @@ const KIND_NAMES = {
 const cloneEntities = (entities: DrawingEntity[]) => structuredClone(entities);
 type EditState = Pick<
   Project,
-  'entities' | 'references' | 'coordinateContext' | 'schemaVersion'
+  | 'entities'
+  | 'references'
+  | 'coordinateContext'
+  | 'schemaVersion'
+  | 'layers'
+  | 'drafting'
+  | 'annotations'
 > & { view?: Project['view'] };
 const editState = (project: Project, includeView = false): EditState => ({
   entities: cloneEntities(project.entities),
   references: project.references,
   coordinateContext: project.coordinateContext,
   schemaVersion: project.schemaVersion,
+  layers: project.layers,
+  drafting: project.drafting,
+  annotations: project.annotations,
   ...(includeView ? { view: project.view } : {}),
 });
 
@@ -279,7 +294,22 @@ export function Workspace({
   const [tool, setTool] = useState<DrawingTool>('select');
   const [segmentMode, setSegmentMode] = useState<SegmentMode>('line');
   const [elevation, setElevation] = useState(100);
-  const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [selection, setSelection] = useState<string[]>([]);
+  const [isolatedLayers, setIsolatedLayers] = useState<string[] | null>(null);
+  const [currentLayer, setCurrentLayer] = useState<string | null>(null);
+  const [selectedAnnotationId, setSelectedAnnotationId] = useState<string | null>(null);
+  const proposedIds = useMemo(
+    () => new Set(editableEntities(project, isolatedLayers).map((entity) => entity.id)),
+    [project.entities, project.layers, isolatedLayers],
+  );
+  const selectedIds = useMemo(
+    () => selection.filter((id) => proposedIds.has(id)),
+    [selection, proposedIds],
+  );
+  const selectedSet = useMemo(() => new Set(selectedIds), [selectedIds]);
+  const selectionKey = useMemo(() => selectedIds.join(','), [selectedIds]);
+  const selectedId = selectedIds.length === 1 ? selectedIds[0] : null;
+  const setSelectedId = (id: string | null) => setSelection(id ? [id] : []);
   const [cursor, setCursor] = useState<Point | null>(null);
   const [placementAnchor, setPlacementAnchor] = useState<Point | null>(null);
   const [objectSnaps, setObjectSnaps] = useState(true);
@@ -290,7 +320,9 @@ export function Workspace({
   const [gradeControls, setGradeControls] = useState<GradeControl[]>([]);
   const [segmentOverlay, setSegmentOverlay] = useState<GradeOverlay | null>(null);
   const [editError, setEditError] = useState<string | null>(null);
-  const [tab, setTab] = useState<'properties' | 'features'>('properties');
+  const [tab, setTab] = useState<'properties' | 'features' | 'layers' | 'annotations'>(
+    'properties',
+  );
   const [menu, setMenu] = useState(false);
   const [referenceImport, setReferenceImport] = useState(false);
   const [historyVersion, setHistoryVersion] = useState(0);
@@ -299,7 +331,20 @@ export function Workspace({
     future: [],
   });
   const canvas = useRef<CanvasHandle>(null);
-  const selected = project.entities.find((entity) => entity.id === selectedId) ?? null;
+  useEffect(() => {
+    canvas.current?.cancelGesture();
+    setSelection((previous) => previous.filter((id) => proposedIds.has(id)));
+    setGradeControls([]);
+    setSegmentOverlay(null);
+    if (selectedAnnotationId) {
+      const annotation = project.annotations?.find((item) => item.id === selectedAnnotationId);
+      if (!annotation || !isLayerEditable(project, annotation.layer, isolatedLayers))
+        setSelectedAnnotationId(null);
+    }
+  }, [project.layers, isolatedLayers]);
+  const selected = selectedId
+    ? (project.entities.find((entity) => entity.id === selectedId) ?? null)
+    : null;
   const unit = UNIT_SYMBOLS[project.units];
   const precision = (value: number) =>
     value.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
@@ -338,11 +383,14 @@ export function Workspace({
     commitProject({
       ...project,
       schemaVersion:
-        project.schemaVersion === 3
-          ? 3
-          : project.schemaVersion === 2 || entities.some(hasCurves)
-            ? 2
-            : 1,
+        project.schemaVersion === 4 ||
+        entities.some((entity) => entity.label !== undefined || entity.topologyId !== undefined)
+          ? 4
+          : project.schemaVersion === 3
+            ? 3
+            : project.schemaVersion === 2 || entities.some(hasCurves)
+              ? 2
+              : 1,
       entities,
     });
   const updateSelected = (changes: Partial<DrawingEntity>) => {
@@ -360,22 +408,37 @@ export function Workspace({
     updateSelected({ bulges });
   };
   const deleteSelected = () => {
-    if (selected) {
-      commit(project.entities.filter((entity) => entity.id !== selected.id));
+    if (selectedAnnotationId) {
+      const annotation = project.annotations?.find((item) => item.id === selectedAnnotationId);
+      if (annotation && isLayerEditable(project, annotation.layer, isolatedLayers)) {
+        commitProject({
+          ...project,
+          annotations: project.annotations!.filter((item) => item.id !== annotation.id),
+        });
+        setSelectedAnnotationId(null);
+      }
+      return;
+    }
+    if (selectedIds.length) {
+      commit(project.entities.filter((entity) => !selectedSet.has(entity.id)));
       setSelectedId(null);
     }
   };
+  const transformSelection = (dx: number, dy: number, copy = false, ids = selectedIds) => {
+    try {
+      const result = translateSelection(project, ids, dx, dy, copy);
+      if (!commit(result.entities)) return false;
+      setSelection(result.selection);
+      return true;
+    } catch (error) {
+      setEditError(error instanceof Error ? error.message : 'The selection could not be edited.');
+      return false;
+    }
+  };
   const duplicateSelected = () => {
-    if (!selected) return;
+    if (!selectedIds.length) return;
     const step = project.settings.gridSize * 2;
-    const copy: DrawingEntity = {
-      ...selected,
-      id: crypto.randomUUID(),
-      name: `${selected.name.slice(0, 195)} copy`,
-      points: selected.points.map((p) => ({ ...p, x: p.x + step, y: p.y - step })),
-    };
-    commit([...project.entities, copy]);
-    setSelectedId(copy.id);
+    transformSelection(step, -step, true);
   };
   const undo = () => {
     setGradeControls([]);
@@ -414,6 +477,14 @@ export function Workspace({
         'input, textarea, select, [contenteditable]',
       );
       if (event.metaKey || event.ctrlKey) {
+        if (!input && event.key.toLowerCase() === 'a') {
+          event.preventDefault();
+          setSelection([...proposedIds]);
+          setSelectedAnnotationId(null);
+          setTool('select');
+          setTab('properties');
+          return;
+        }
         if (!input && event.key.toLowerCase() === 'z') {
           event.preventDefault();
           if (event.shiftKey) redo();
@@ -452,6 +523,7 @@ export function Workspace({
       if (next) {
         event.preventDefault();
         setTool(next);
+        setSelectedAnnotationId(null);
         if (next !== 'select') setSelectedId(null);
         setTab('properties');
       }
@@ -462,6 +534,7 @@ export function Workspace({
       if (event.key === 'Escape') {
         canvas.current?.cancel();
         setSelectedId(null);
+        setSelectedAnnotationId(null);
         setGradeControls([]);
         setSegmentOverlay(null);
       }
@@ -479,13 +552,26 @@ export function Workspace({
     setTool(next);
     if (next !== 'select') setSelectedId(null);
     setTab('properties');
+    setSelectedAnnotationId(null);
   };
-  const selectFeature = (id: string | null) => {
-    setSelectedId(id);
+  const selectFeature = (id: string | null, additive = false) => {
+    if (id && !proposedIds.has(id)) return;
+    setSelectedAnnotationId(null);
+    if (id && additive)
+      setSelection((previous) =>
+        previous.includes(id) ? previous.filter((item) => item !== id) : [...previous, id],
+      );
+    else setSelectedId(id);
     if (id) setTab('properties');
   };
   const perimeter = selected ? entityLength(selected) : 0;
   const area = selected?.closed ? Math.abs(entitySignedArea(selected)) : 0;
+  const selectAnnotation = (id: string | null) => {
+    setSelectedAnnotationId(id);
+    setSelectedId(null);
+    setTool('select');
+    setTab('annotations');
+  };
   void historyVersion;
 
   return (
@@ -709,6 +795,45 @@ export function Workspace({
           <DrawingCanvas
             ref={canvas}
             project={project}
+            isolatedLayers={isolatedLayers}
+            drawingLayer={currentLayer}
+            selectedAnnotationId={selectedAnnotationId}
+            onSelectAnnotation={selectAnnotation}
+            onMoveLabel={(id, position) => {
+              const entity = project.entities.find((item) => item.id === id);
+              if (!entity || !isLayerEditable(project, entity.layer, isolatedLayers)) return;
+              const label = {
+                visible: true,
+                textHeight: entity.label?.textHeight ?? annotationHeight(project),
+                offsetX: position.x - entity.points[0].x,
+                offsetY: position.y - entity.points[0].y,
+              };
+              commit(project.entities.map((item) => (item.id === id ? { ...item, label } : item)));
+            }}
+            onMoveAnnotation={(id, position) => {
+              const annotation = project.annotations?.find((item) => item.id === id);
+              if (!annotation || !isLayerEditable(project, annotation.layer, isolatedLayers))
+                return;
+              try {
+                const previous = annotationGeometry(project, annotation).position;
+                commitProject({
+                  ...project,
+                  annotations: project.annotations!.map((item) =>
+                    item.id === id
+                      ? {
+                          ...item,
+                          offsetX: item.offsetX + position.x - previous.x,
+                          offsetY: item.offsetY + position.y - previous.y,
+                        }
+                      : item,
+                  ),
+                });
+              } catch (error) {
+                setEditError(
+                  error instanceof Error ? error.message : 'The annotation could not be moved.',
+                );
+              }
+            }}
             tool={tool}
             segmentMode={segmentMode}
             elevation={elevation}
@@ -719,7 +844,7 @@ export function Workspace({
               setGradeControls((previous) =>
                 previous.length >= 2 ? [control] : [...previous, control],
               );
-              setTab('properties');
+              if (tab !== 'annotations') setTab('properties');
             }}
             gradeOverlay={
               tool === 'grade'
@@ -730,21 +855,35 @@ export function Workspace({
             }
             onElevationChange={setElevation}
             onAnchorChange={setPlacementAnchor}
-            selectedId={selectedId}
+            selectedIds={selectedIds}
             onSelect={selectFeature}
-            onCreate={(entity) => commit([...project.entities, entity])}
-            onMove={(id, dx, dy) =>
-              commit(
-                project.entities.map((entity) =>
-                  entity.id === id
-                    ? {
-                        ...entity,
-                        points: entity.points.map((p) => ({ ...p, x: p.x + dx, y: p.y + dy })),
-                      }
-                    : entity,
-                ),
-              )
-            }
+            onBoxSelect={(a, b, additive) => {
+              const ids = selectInBox(project, a, b, isolatedLayers);
+              setSelection(additive ? [...new Set([...selectedIds, ...ids])] : ids);
+              setTab('properties');
+            }}
+            onCreate={(entity) => {
+              if (!isLayerEditable(project, entity.layer, isolatedLayers)) {
+                setEditError(
+                  'The drawing layer is hidden, locked or outside the current isolation. Choose a writable layer in Layers.',
+                );
+                return false;
+              }
+              return commit([...project.entities, entity]);
+            }}
+            onMove={(ids, dx, dy) => {
+              transformSelection(dx, dy, false, ids);
+            }}
+            onMoveVertex={(id, index, point) => {
+              try {
+                const entity = moveVertex(project, id, index, point);
+                commit(project.entities.map((item) => (item.id === id ? entity : item)));
+              } catch (error) {
+                setEditError(
+                  error instanceof Error ? error.message : 'The grip edit could not be applied.',
+                );
+              }
+            }}
             onViewChange={(view) => onChange({ ...project, view })}
             onCursorChange={setCursor}
             onDraftChange={(count, pending = false) => {
@@ -752,6 +891,16 @@ export function Workspace({
               setPendingArc(pending);
             }}
           />
+          {editError && (
+            <div className="workspace-edit-error" role="alert">
+              {editError}
+            </div>
+          )}
+          {isolatedLayers && (
+            <button className="isolation-indicator" onClick={() => setIsolatedLayers(null)}>
+              ISOLATION · restore all visible layers
+            </button>
+          )}
           {draftCount > 0 && (
             <div className="draft-actions">
               <span>
@@ -819,8 +968,43 @@ export function Workspace({
             >
               Features<span>{project.entities.length}</span>
             </button>
+            <button className={tab === 'layers' ? 'active' : ''} onClick={() => setTab('layers')}>
+              Layers
+            </button>
+            <button
+              className={tab === 'annotations' ? 'active' : ''}
+              onClick={() => setTab('annotations')}
+            >
+              Notes
+            </button>
           </div>
-          {tab === 'features' ? (
+          {tab === 'layers' ? (
+            <div className="inspector-content">
+              <LayerPanel
+                project={project}
+                isolated={isolatedLayers}
+                currentLayer={currentLayer}
+                onChange={commitProject}
+                onIsolate={setIsolatedLayers}
+                onCurrentLayer={setCurrentLayer}
+              />
+            </div>
+          ) : tab === 'annotations' ? (
+            <div className="inspector-content">
+              <AnnotationPanel
+                project={project}
+                controls={gradeControls}
+                selectedId={selectedAnnotationId}
+                onSelect={selectAnnotation}
+                onPick={() => {
+                  selectTool('grade');
+                  setSelectedId(null);
+                  setTab('annotations');
+                }}
+                onChange={commitProject}
+              />
+            </div>
+          ) : tab === 'features' ? (
             <div className="feature-list">
               <ReferencePanel
                 project={project}
@@ -836,11 +1020,18 @@ export function Workspace({
                   return (
                     <button
                       key={entity.id}
-                      className={`feature-row ${entity.id === selectedId ? 'active' : ''}`}
-                      onClick={() => {
-                        setSelectedId(entity.id);
+                      className={`feature-row ${selectedSet.has(entity.id) ? 'active' : ''}`}
+                      aria-pressed={selectedSet.has(entity.id)}
+                      disabled={!proposedIds.has(entity.id)}
+                      title={
+                        !proposedIds.has(entity.id)
+                          ? 'Layer is hidden, locked or outside isolation'
+                          : entity.layer
+                      }
+                      onClick={(event) => {
+                        selectFeature(entity.id, event.shiftKey);
                         setTool('select');
-                        setTab('properties');
+                        setTab(event.shiftKey ? 'features' : 'properties');
                       }}
                     >
                       <Icon size={16} />
@@ -868,7 +1059,36 @@ export function Workspace({
             </div>
           ) : (
             <div className="inspector-content">
-              {selected ? (
+              {selectedIds.length > 0 && (
+                <SelectionTransform
+                  key={selectionKey}
+                  count={selectedIds.length}
+                  unit={unit}
+                  onTransform={transformSelection}
+                />
+              )}
+              {selectedIds.length > 1 ? (
+                <>
+                  <div className="inspector-selection-heading">
+                    <span>{selectedIds.length} FEATURES SELECTED</span>
+                    <button aria-label="Clear selection" onClick={() => setSelectedId(null)}>
+                      <X size={14} />
+                    </button>
+                  </div>
+                  <p className="selection-members">
+                    {project.entities
+                      .filter((entity) => selectedSet.has(entity.id))
+                      .slice(0, 8)
+                      .map((entity) => entity.name)
+                      .join(' · ')}
+                    {selectedIds.length > 8 && ` · +${selectedIds.length - 8} more`}
+                  </p>
+                  <div className="edit-command-row">
+                    <button onClick={duplicateSelected}>Duplicate selection</button>
+                    <button onClick={deleteSelected}>Delete selection</button>
+                  </div>
+                </>
+              ) : selected ? (
                 <>
                   <div className="inspector-selection-heading">
                     <span className={`feature-kind-dot kind-${selected.kind}`} />
@@ -882,11 +1102,6 @@ export function Workspace({
                     value={selected.name}
                     onCommit={(name) => updateSelected({ name })}
                   />
-                  {editError && (
-                    <p className="curve-edit-error" role="alert">
-                      {editError}
-                    </p>
-                  )}
                   <NumericField
                     label={
                       selected.points.every((p) => p.z === selected.points[0].z)
@@ -935,6 +1150,25 @@ export function Workspace({
                       </div>
                     )}
                   </div>
+                  <GeometryEditPanel
+                    key={`geometry-${selected.id}`}
+                    project={project}
+                    entity={selected}
+                    onEdit={(entity) =>
+                      commit(
+                        project.entities.map((item) => (item.id === entity.id ? entity : item)),
+                      )
+                    }
+                  />
+                  <FeatureLabelPanel
+                    project={project}
+                    entity={selected}
+                    onChange={(entity) =>
+                      commit(
+                        project.entities.map((item) => (item.id === entity.id ? entity : item)),
+                      )
+                    }
+                  />
                   {selected.kind !== 'point' && (
                     <SegmentGradePanel
                       key={selected.id}

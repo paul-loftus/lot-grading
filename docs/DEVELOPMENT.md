@@ -4,6 +4,8 @@
 
 LotGrade uses React and TypeScript in a shared drawing workspace, with Electron for the macOS and Windows desktop application. Project serialization and DXF export operate on the same typed model used by the editor. The browser development view is useful for interface work; native file dialogs and desktop persistence must also be checked in Electron.
 
+Start each session with the [current project plan](PROJECT-PLAN.md) and inspect local changes. It identifies the next feature, dependencies, acceptance criteria, and recorded evidence; this document supplies implementation conventions and commands. Update the plan after each meaningful milestone so future work starts from the actual code and remaining tasks.
+
 ## Requirements and commands
 
 Use Node.js **22.12 or newer within the supported Node.js release** and npm. CI currently selects Node.js 22. The lockfile is part of the project: use `npm ci` to reproduce a checked-in dependency set. Python 3.12 or a compatible newer Python is required only for the independent DXF test.
@@ -65,6 +67,14 @@ Project schema 1 remains supported for legacy straight drawings. The workspace u
 Export contract 2 adds LWPOLYLINE group 42 bulges at common group 38 elevation while retaining ASCII R2013/AC1027. Legacy straight-only exports remain byte-identical. Test clockwise/counterclockwise, semicircle/major arc, mixed line/arc, curved closing edges, large coordinates, invalid geometry, schema boundaries, and save/reopen/export. See the [implementation research](../research/13-arcs-and-curves/README.md) for primary sources and formulas.
 
 ## Browser and desktop behavior
+
+Layer definitions, drafting display and associative review notes use schema 4. `layers.ts` supplies shared case-insensitive scope/editability rules; both the UI and geometry/grade entry points enforce locks. Screen isolation never changes saved output scope. `annotations.ts` resolves current controls and creates plan linework/text; `labelLayout.ts` suppresses screen overlaps without moving or discarding model data. Vertex insert/remove assigns a topology identity so included stale notes stop export rather than silently rebinding. Keep those fields in Undo/Redo and preserve schema 4 when importing or editing. See [layer and annotation behavior](LAYERS.md) and the [implementation decisions](../research/18-layers-and-review/README.md).
+
+Exchange contract 3 retains ASCII AC1027 and legacy fixture bytes while adding positive CAD layer colors/lock flags, major/minor contour lineweights, placed feature text, and static review LINE/TEXT. The new independent-reader fixtures verify literal geometry, inclusion, control values and label layout in every supported unit. UI Show/Dim/density/isolation must not suppress an otherwise included deliverable. Included unresolved annotations must fail clearly; excluded unresolved notes are not exported.
+
+`src/core/editing.ts` implements proposed-only vertex moves, exact midpoint splitting, guarded removal, validated atomic group transforms and curve-aware window/crossing selection. Gesture previews stay in the canvas until release, and the workspace commits the result once. Reference data never enters the editable lookup. Arc midpoint insertion halves the outgoing sweep and retains the circle; removing an arc-adjacent vertex requires explicit straightening. Keep Z acquisition separate from grip XY snapping. See [geometry editing](EDITING.md). The independent CAD gate includes a generated edited/copy drawing with literal expected XYZ and analytic circle controls.
+
+The interface uses compact, square controls and a flat project register. Keep numeric inputs legible and preserve keyboard focus, hover states and accessible labels when changing density. Slate panel colors and blue selection distinguish application state from the drawing's feature colors.
 
 `src/core/grade.ts` calculates two-point signed grades from horizontal XY run and previews a single-vertex Z edit. The editable lookup is restricted to proposed straight polylines; curve-bearing paths, protected kinds, and reference groups are excluded. Preview returns a clone, reports adjacent segment effects, and changes no project state until the workspace commits it once. Do not use 3D length as the denominator, average ambiguous source Z, or export measurement overlays as design geometry. See [grade controls](GRADES.md).
 

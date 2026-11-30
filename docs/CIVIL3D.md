@@ -6,6 +6,8 @@ The export contains drawing geometry. It does not create a Civil 3D TIN surface,
 
 **Export contract 2** adds exact circular arcs while keeping the R2013/AC1027 DXF version. Existing straight-only drawings retain their contract 1 byte output.
 
+**Current export contract 3** adds layer lock/color settings, major/minor contour lineweights, placed feature TEXT labels and static LINE/TEXT dimensions/grade notes. Legacy fixtures retain their output. Saved layer/annotation settings require project schema 4; this is separate from the unchanged AC1027 DXF version. See [layers and review annotations](LAYERS.md).
+
 ## What is preserved
 
 | V0 object                               | DXF representation                                                              |
@@ -16,7 +18,9 @@ The export contains drawing geometry. It does not create a Civil 3D TIN surface,
 | Lot boundary / building footprint       | Closed polyline with its actual elevations                                      |
 | Spot elevation                          | POINT at exact XYZ plus static TEXT label at the same Z                         |
 
-World X/Easting, Y/Northing, and Z values are exported in project units, with no origin shift, smoothing, simplification, or automatic unit conversion. The screen's zoom and pan never affect export coordinates. All supported objects are exported, including geometry outside the visible viewport. Invalid geometry stops export with an explanation instead of silently omitting objects.
+World X/Easting, Y/Northing, and Z values are exported in project units, with no origin shift, smoothing, simplification, or automatic unit conversion. The screen's zoom and pan never affect export coordinates. Supported objects within the explicit delivery scope are exported, including geometry outside the visible viewport. Invalid geometry stops export with an explanation instead of silently omitting objects.
+
+Layer **DXF** and source **Include reference in DXF** control delivery. Show/Dim/isolation/plan label density do not remove included entities; included CAD layers open on and carry their configured locks/colors. Explicitly hidden feature labels are omitted. Placed labels retain their world offsets and source Z. Review dimensions measure XY distance, and grade arrows indicate supplied fall; their static linework lies at control A's Z without flattening the underlying geometry. Included unresolved notes stop export until repaired or explicitly excluded.
 
 Project layers become DXF layers (names differing only in case share the first spelling, following CAD's case-insensitive layer convention). Coordinates use JavaScript double precision and round-trip numeric serialization. Meters use `$INSUNITS=6`, international feet use `2`, and US survey feet use `21`; US survey foot units require a modern receiving AutoCAD/Civil 3D version. The two foot definitions are never silently exchanged. Unit metadata does not establish a coordinate system, datum, or an automatic receiving-drawing transformation.
 
@@ -28,7 +32,7 @@ Polyline, Contour, and polygon Boundary support mixed straight/circular arc segm
 
 Curved features must have one common elevation. Changing a vertex Z on an already curved feature moves all its vertex elevations together. Existing varying-Z straight polylines continue to export as true 3D POLYLINE. A varying-Z feature cannot gain an arc until it is explicitly assigned a common elevation. Autodesk's [3DPOLY documentation](https://help.autodesk.com/cloudhelp/2025/ENG/AutoCAD-Core/files/GUID-10E0EDAB-BF4C-442C-93DA-E516F6DEAA7B.htm) states that 3D polylines do not support arc segments.
 
-Curve-bearing `.lotgrade` files use project schema 2. Legacy schema 1 drawings remain readable and do not need a geometric conversion. A project that has upgraded to schema 2 keeps that version even if its arcs are later straightened. Original Rev 0 applications reject schema 2; putting curves into a schema 1 file would let those older readers silently lose their curvature. This project-file version change is separate from the DXF version.
+Curve-bearing `.lotgrade` files use at least project schema 2. Legacy schema 1 drawings remain readable and do not need a geometric conversion. A project that has upgraded to schema 2 keeps that version even if its arcs are later straightened. Original Rev 0 applications reject schema 2; putting curves into a schema 1 file would let those older readers silently lose their curvature. This project-file version change is separate from the DXF version.
 
 Arbitrary splines and automatic smoothing are outside this implementation. The [curve research](../research/13-arcs-and-curves/README.md) records the alternatives and acceptance requirements.
 
@@ -36,7 +40,7 @@ Arbitrary splines and automatic smoothing are outside this implementation. The [
 
 Applied grade edits use the existing varying-Z straight-polyline export. Check held/moving endpoint Z and independently calculate rise divided by horizontal run after receiving. Temporary Grade check arrows and grade-edit previews are not exported. The [grade guide](GRADES.md) distinguishes preview from committed geometry and documents the fixed A→B sign convention.
 
-Projects containing imported references use schema 3. References are excluded from DXF by default; choose each source's **Include reference in DXF export** setting under **Features** to deliver its supported geometry. Display visibility is independent of export inclusion. Unsupported source records remain in the import report and original attachment; selecting a source does not make those unsupported records exportable. Review the [import guide](IMPORT.md) and compare known controls before handoff. Coordinate-context labels do not transform data, and no terrain surface is created by importing points.
+Projects containing imported references use at least schema 3. References are excluded from DXF by default; choose each source's **Include reference in DXF export** setting under **Features** to deliver its supported geometry. Display visibility is independent of export inclusion. Unsupported source records remain in the import report and original attachment; selecting a source does not make those unsupported records exportable. Review the [import guide](IMPORT.md) and compare known controls before handoff. Coordinate-context labels do not transform data, and no terrain surface is created by importing points.
 
 1. In Civil 3D 2025 run `ABOUT` and record the exact update/build. Export DXF from LotGrade and record its project units and coordinate/benchmark context.
 2. Use **Open** in Civil 3D 2025 to open the DXF directly. Use **Zoom Extents** if the lot is outside the initial view. The ready-made [Willow Creek sample](../examples/README.md) supplies a matching project/DXF and known controls for this test.

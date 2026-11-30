@@ -1,5 +1,6 @@
 import { LAYERS, type DrawingEntity, type Project, type Units } from './types';
 import { hasCurves, validateEntityCurves } from './geometry';
+import { validateDraftingData } from './draftingValidation';
 
 export const MAX_PROJECT_BYTES = 20 * 1024 * 1024;
 const kinds = new Set(['polyline', 'contour', 'boundary', 'building', 'point']);
@@ -21,8 +22,10 @@ function fail(message: string): never {
 /** One validation boundary shared by disk, browser storage, and the renderer. */
 export function validateProject(value: unknown): Project {
   if (!isRecord(value)) fail('The project must be an object.');
-  if (![1, 2, 3].includes(value.schemaVersion as number))
-    fail('Unsupported project version. This version of LotGrade opens schema versions 1, 2 and 3.');
+  if (![1, 2, 3, 4].includes(value.schemaVersion as number))
+    fail(
+      'Unsupported project version. This version of LotGrade opens schema versions 1 through 4.',
+    );
   if (!id(value.id)) fail('The project ID is invalid.');
   if (!text(value.name, 120) || !value.name.trim())
     fail('Give the project a name (up to 120 characters).');
@@ -38,7 +41,7 @@ export function validateProject(value: unknown): Project {
   if (!Array.isArray(value.entities) || value.entities.length > 10000)
     fail('Projects support up to 10,000 drawing objects.');
   if (
-    value.schemaVersion !== 3 &&
+    Number(value.schemaVersion) < 3 &&
     (value.references !== undefined || value.coordinateContext !== undefined)
   )
     fail('References and coordinate context require project schema version 3.');
@@ -241,6 +244,7 @@ export function validateProject(value: unknown): Project {
     typeof value.settings.snapToGrid !== 'boolean'
   )
     fail('Drawing settings are invalid.');
+  validateDraftingData(value as unknown as Project);
   return structuredClone(value) as unknown as Project;
 }
 

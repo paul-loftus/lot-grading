@@ -4,7 +4,7 @@ Research date: **October 26, 2026**. This is the original pre-implementation res
 
 The [arcs and curves follow-up](13-arcs-and-curves/README.md), added **October 30, 2026**, records the later drawing-tool implementation decision and primary-source research.
 
-The **[professional workflow priorities](14-professional-feature-priorities/README.md)**, added **November 10, 2026**, rank the next proposed features against the implemented application. Use that document for current backlog planning; it does not implement the proposed features.
+Start future work with the **[current project plan](../docs/PROJECT-PLAN.md)**, reviewed **November 30, 2026**, for actual scope, remaining checks, and the next implementation task. The **[professional workflow priorities](14-professional-feature-priorities/README.md)** preserve the ranked backlog and dated checkpoints. Features 1–6 exist; feature 7, elevation controls and building-pad relationships, is next. The current application uses Electron/React/TypeScript on macOS and Windows; the Windows-first C#/WPF recommendation below is historical.
 
 ## Recommended approach
 
@@ -37,8 +37,9 @@ The first development milestone should be a **small, verifiable Civil 3D export 
 | [15 · Survey and reference import](15-survey-reference-import/README.md)              | What DXF/point subset is implemented, and how are sources, units and coordinates preserved?              |
 | [16 · Working files and recovery](16-file-handling-and-recovery/README.md)            | How do working files, saved copies, external changes, and revision recovery behave?                      |
 | [17 · Grade measurement and editing](17-grade-measurement-and-editing/README.md)      | How are supplied grades measured and explicit endpoint elevation edits previewed and verified?           |
+| [18 · Layers and review annotations](18-layers-and-review/README.md) | How do display/lock/export states, moved labels, dimensions and live grade notes preserve source geometry? |
 
-For current feature planning, start with **14**. For the implemented survey/reference workflow, see **[15 · Survey and reference import](15-survey-reference-import/README.md)**. Suggested first read for the original research: **01 → 02 → 04 → 05 → 10**. Use 03, 07, and 08 together when implementing the engine.
+For current feature planning, start with the [current project plan](../docs/PROJECT-PLAN.md), then **14** for the ranked rationale. For the implemented survey/reference workflow, see **[15 · Survey and reference import](15-survey-reference-import/README.md)**. Suggested first read for the original research: **01 → 02 → 04 → 05 → 10**. Use 03, 07, and 08 together when implementing the engine.
 
 ## How to interpret the findings
 

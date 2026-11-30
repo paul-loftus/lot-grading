@@ -2,7 +2,9 @@
 
 [Research index](../README.md) · [Original roadmap](../10-development-roadmap/README.md) · [Current application](../../README.md) · [Verification evidence](../../docs/V0-ACCEPTANCE.md)
 
-Planning date: **November 10, 2026**. Baseline: the curve-capable application at `2def453`. This document is a proposed backlog, not an implementation record. No features are implemented by this planning update.
+Original planning date: **November 10, 2026**. Baseline: the curve-capable application at `2def453`. The ranked backlog below retains that proposal; dated checkpoints record later implementation. The original planning update itself changed no application behavior.
+
+**Current release checkpoint · November 30, 2026:** features 1–6 are implemented, and features 5–6 are included in this release checkpoint with their tests and guides. Feature 7 is next. Read the **[current project plan](../../docs/PROJECT-PLAN.md)** before implementation for the next task, dependencies, completion criteria, and outstanding release checks. Older checkpoints below describe their own dates, not today's remaining work.
 
 ## Implementation checkpoint · November 10, 2026
 
@@ -10,7 +12,7 @@ The planning documentation was committed and pushed as `16c76bc`. The subsequent
 
 ## Recommendation
 
-**November 13, 2026 update:** feature 2 now has a [documented DXF/point import workflow](../../docs/IMPORT.md): mapped CSV/text points, a DXF subset, preview/counts/skipped-record reporting, unit and known-coordinate checks, embedded original sources, and locked reference groups with independent visibility/export controls. Schema 3 preserves that data. Features 3–4 remain unstarted. See the [implementation decisions](../15-survey-reference-import/README.md).
+**November 13, 2026 feature 2 checkpoint:** the [documented DXF/point import workflow](../../docs/IMPORT.md) adds mapped CSV/text points, a DXF subset, preview/counts/skipped-record reporting, unit and known-coordinate checks, embedded original sources, and locked reference groups with independent visibility/export controls. Schema 3 preserves that data. Features 3–4 were unstarted at that checkpoint. See the [implementation decisions](../15-survey-reference-import/README.md).
 
 Prioritize a complete real-lot workflow: **bring in existing information → draw and connect precisely → check grades → save a clear project revision → hand it back to Civil 3D**. Then extend that workflow with design controls, terrain surfaces, and bounded grading assistance.
 
@@ -18,9 +20,13 @@ The ranking combines observed gaps in the current code, the user's recent file-l
 
 ## What already exists
 
-**Feature 4 checkpoint · November 13, 2026:** [grade checks and explicit grade edits](../../docs/GRADES.md) now provide source-XYZ measurement, signed A→B percent/H:V, downhill markers, held-A/held-B previews, adjacent-segment effects, and one undoable polyline vertex-Z change. Curves and reference groups remain protected. See the [implementation decisions](../17-grade-measurement-and-editing/README.md). Feature 5 remains unstarted.
+**Feature 6 checkpoint · November 19, 2026:** [layers and review annotations](../../docs/LAYERS.md) add case-insensitive show/lock/dim/export controls, temporary layer/purpose isolation, current drawing layers, reference opacity, major/minor contour styling, label density and saved label placement. Live two-control XY dimensions and grade notes follow source geometry, and included unresolved notes stop export. Schema 4 preserves the new semantics; DXF contract 3 delivers static review linework/text. See the [implementation decisions](../18-layers-and-review/README.md). Feature 7 remains unstarted.
 
-**Feature 3 checkpoint · November 13, 2026:** [working-file handling and recovery](../../docs/FILES.md) now adds visible locations, separate Save/Save As/Copy actions, remembered recent files/folders, Finder/Explorer reveal, external-change protection, moved-file relinking, bounded revisions, and restoration as a separate copy. Paths stay in local preferences. See the [implementation decisions](../16-file-handling-and-recovery/README.md). Feature 4 remains unstarted.
+**Feature 5 checkpoint · November 18, 2026:** [faster geometry editing](../../docs/EDITING.md) adds draggable XY vertex grips, exact straight/arc midpoint insertion, guarded removal, Shift/window/crossing selection, and coherent group move/copy/delete. Group numeric displacement preserves Z and references stay locked. The interface now uses compact square controls, slate/blue panels, and a flat project register. Join/break, trim/extend, offset, rotate, fillet and tangent operations remain later refinements. Feature 6 was next at this checkpoint.
+
+**Feature 4 checkpoint · November 13, 2026:** [grade checks and explicit grade edits](../../docs/GRADES.md) now provide source-XYZ measurement, signed A→B percent/H:V, downhill markers, held-A/held-B previews, adjacent-segment effects, and one undoable polyline vertex-Z change. Curves and reference groups remain protected. See the [implementation decisions](../17-grade-measurement-and-editing/README.md). Feature 5 was unstarted at this checkpoint.
+
+**Feature 3 checkpoint · November 13, 2026:** [working-file handling and recovery](../../docs/FILES.md) now adds visible locations, separate Save/Save As/Copy actions, remembered recent files/folders, Finder/Explorer reveal, external-change protection, moved-file relinking, bounded revisions, and restoration as a separate copy. Paths stay in local preferences. See the [implementation decisions](../16-file-handling-and-recovery/README.md). Feature 4 was unstarted at this checkpoint.
 
 The application already has a project library, portable project copies, automatic library saves with atomic file replacement, undo/redo, post-placement numeric vertex editing, grid snapping, single-feature movement/duplication, exact planar circular arcs, basic plan measurements, editable DXF layer names, and DXF export.
 
@@ -103,7 +109,7 @@ Preserve exact arcs, elevations, layers, and identities through each operation. 
 
 ## 6. Layers, reference visibility, and useful annotations
 
-Current layer-name assignment is not yet a display-management workflow. Add show/hide, lock, isolate, dimmed references, and purpose-based groups for survey, existing ground, proposed work, buildings, and checks. Make export inclusion explicit and separate from temporary screen visibility.
+At the planning baseline, layer-name assignment did not provide display management. This priority calls for show/hide, lock, isolate, dimmed references, and purpose-based groups for survey, existing ground, proposed work, buildings, and checks. Make export inclusion explicit and separate from temporary screen visibility. See the feature 6 checkpoint and [current guide](../../docs/LAYERS.md) for implemented behavior.
 
 Add movable spot/contour/grade labels, major/minor styling, sensible label density, and lightweight dimensions. Let users focus on a small task without placing every annotation on screen. Reuse exact values beneath display rounding. A grade arrow on a selected line describes that line; a terrain-flow arrow requires a surface analysis.
 
@@ -176,7 +182,7 @@ Use pilot evidence to choose the first template types. Townhouse rows require sh
 3. **Actual surface-based grading: priorities 8–10.** Build and inspect terrain, prove surface handoff, then add bounded grading operations and diagnostics.
 4. **Review and repeated production: priorities 11–12.** Add sections/quantities and reuse workflows validated on real lots.
 
-The recommended first implementation ticket was **endpoint/point snapping plus visible snap feedback and explicit XY-versus-Z behavior**. The checkpoints now record priorities 1–4. The next unstarted feature is priority 5, faster geometry editing; perpendicular/tangent/tracking snaps remain refinements to priority 1.
+The recommended first implementation ticket was **endpoint/point snapping plus visible snap feedback and explicit XY-versus-Z behavior**. The checkpoints now record priorities 1–6. The next unstarted feature is priority 7, fixed/relative elevation controls and building-pad relationships; perpendicular/tangent/tracking snaps remain refinements to priority 1.
 
 ## Professional readiness alongside the feature work
 
@@ -188,4 +194,4 @@ Avoid calendar promises until the first scoped feature and pilot inputs are agre
 
 ## Scope of this update
 
-The original planning update created this document and linked it from the existing roadmap and research index without changing application behavior. The later checkpoints record features 1 and 2 separately. The [current tutorial](../../docs/tutorial/README.md) and [import guide](../../docs/IMPORT.md) describe implemented features.
+The original planning update created this document and linked it from the existing roadmap and research index without changing application behavior. Later checkpoints record features 1–6. The November 30 review updates documentation only. The [current project plan](../../docs/PROJECT-PLAN.md) defines how to resume; the [tutorial](../../docs/tutorial/README.md) and linked feature guides describe implemented behavior.

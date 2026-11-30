@@ -54,9 +54,9 @@ References are always locked in this version. Importing an externally revised so
 
 ## Saving and limits
 
-Reference projects use **schema 3**. The original bytes, file name, SHA-256 fingerprint, units, import date, mapping, record metadata, skipped-record report, and alignment confirmation travel inside the portable project. No absolute source path is stored. A project containing a real survey also contains that survey's information when shared.
+Reference projects use at least **schema 3**; saved layer and annotation settings require schema 4. The original bytes, file name, SHA-256 fingerprint, units, import date, mapping, record metadata, skipped-record report, and alignment confirmation travel inside the portable project. No absolute source path is stored. A project containing a real survey also contains that survey's information when shared.
 
-Older applications reject schema 3. The current build still opens schemas 1 and 2. DXF export retains the existing R2013 drawing-entity contract. Selecting a reference exports its supported geometry and static point labels, rather than reproducing the original CAD document.
+Older applications reject schema 3. The current build opens schemas 1–4. DXF export retains the existing R2013 drawing-entity contract. Selecting a reference exports its supported geometry and static point labels, rather than reproducing the original CAD document.
 
 Limits: **4 MB per source**, **20 sources**, **10,000 combined proposed/reference objects**, **200,000 combined vertices**, and **20 MB per saved project**. Point files support 100 columns and 10,000 data rows. The plan preview shows the first 500 supported objects; counts, controls, and import cover the complete supported dataset. Fit drawing includes visible references.
 

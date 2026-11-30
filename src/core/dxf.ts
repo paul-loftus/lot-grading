@@ -2,6 +2,14 @@ import type { DrawingEntity, Point, Project } from './types';
 import { entityBounds, hasCurves, validateEntityCurves } from './geometry';
 import { validateProject } from './project';
 import { exportEntities } from './references';
+import {
+  annotationGeometry,
+  entityLabelPoint,
+  entityLabelText,
+  exportAnnotations,
+} from './annotations';
+import { defaultLayerColor, isMajorContour, layerIndex, layerKey } from './layers';
+import { validateDraftingData } from './draftingValidation';
 
 /**
  * Frozen public interchange contract: ASCII DXF R2013 (AC1027), world coordinates,
@@ -9,7 +17,7 @@ import { exportEntities } from './references';
  * The independent ezdxf gate reads the actual output of this writer on both OSes.
  */
 export const DXF_VERSION = 'AC1027';
-export const DXF_CONTRACT_VERSION = 2;
+export const DXF_CONTRACT_VERSION = 3;
 
 type Pair = readonly [number, string | number];
 type Write = (...pairs: Pair[]) => void;
@@ -86,6 +94,7 @@ interface EntityWriter {
   common: (type: string, layer: string, owner?: string) => string;
   identity: (id: string) => void;
   textHeight: number;
+  lineweight?: (entity: DrawingEntity) => number | undefined;
 }
 
 function writePolyline(entity: DrawingEntity, writer: EntityWriter): void {
@@ -93,6 +102,8 @@ function writePolyline(entity: DrawingEntity, writer: EntityWriter): void {
   const constantElevation = entity.points.every((point) => point.z === entity.points[0].z);
   if (constantElevation) {
     common('LWPOLYLINE', entity.layer);
+    const weight = writer.lineweight?.(entity);
+    if (weight !== undefined) write([370, weight]);
     write(
       [100, 'AcDbPolyline'],
       [90, entity.points.length],
@@ -109,6 +120,8 @@ function writePolyline(entity: DrawingEntity, writer: EntityWriter): void {
     return;
   }
   const polylineHandle = common('POLYLINE', entity.layer);
+  const weight = writer.lineweight?.(entity);
+  if (weight !== undefined) write([370, weight]);
   write(
     [100, 'AcDb3dPolyline'],
     [66, 1],
@@ -133,16 +146,18 @@ function writePolyline(entity: DrawingEntity, writer: EntityWriter): void {
 }
 
 function writePoint(entity: DrawingEntity, writer: EntityWriter): void {
-  const { write, common, identity, textHeight } = writer;
+  const { write, common, identity } = writer;
+  const textHeight = entity.label?.textHeight ?? writer.textHeight;
   const point = entity.points[0];
   common('POINT', entity.layer);
   write([100, 'AcDbPoint'], [10, point.x], [20, point.y], [30, point.z]);
   identity(entity.id);
+  if (entity.label?.visible === false) return;
   common('TEXT', entity.layer);
   write(
     [100, 'AcDbText'],
-    [10, point.x + textHeight],
-    [20, point.y + textHeight],
+    [10, point.x + (entity.label?.offsetX ?? textHeight)],
+    [20, point.y + (entity.label?.offsetY ?? textHeight)],
     [30, point.z],
     [40, textHeight],
     [1, ascii(`${entity.name ? `${entity.name} ` : ''}${point.z}`)],
@@ -163,14 +178,30 @@ const serializers = {
 
 /** Export all supported objects from one project revision. Invalid input throws. */
 export function exportDxf(project: Project): string {
-  if (!project || ![1, 2, 3].includes(project.schemaVersion) || !Array.isArray(project.entities))
+  if (!project || ![1, 2, 3, 4].includes(project.schemaVersion) || !Array.isArray(project.entities))
     throw new Error('A supported project is required for DXF export.');
-  if (project.schemaVersion !== 3 && project.references !== undefined)
+  if (project.schemaVersion < 3 && project.references !== undefined)
     throw new Error('References require schema version 3 before export.');
-  if (project.schemaVersion === 3) {
+  if (project.schemaVersion >= 3) {
     project = validateProject(project);
-    project = { ...project, entities: exportEntities(project) };
   }
+  const sourceProject = project;
+  const controls = new Map(
+    [
+      ...sourceProject.entities,
+      ...(sourceProject.references ?? []).flatMap((source) => source.entities),
+    ].map((entity) => [entity.id, entity]),
+  );
+  const annotations = exportAnnotations(sourceProject).map((annotation) => {
+    try {
+      return { annotation, geometry: annotationGeometry(sourceProject, annotation, controls) };
+    } catch (error) {
+      throw new Error(
+        `Review annotation ${annotation.id} cannot be exported: ${error instanceof Error ? error.message : String(error)}`,
+      );
+    }
+  });
+  project = { ...project, entities: exportEntities(project) };
   if (!Object.hasOwn(unitCodes, project.units))
     throw new Error('Select valid project units before exporting.');
   const ids = new Set<string>();
@@ -181,6 +212,7 @@ export function exportDxf(project: Project): string {
     if (ids.has(entity.id)) throw new Error(`Duplicate drawing identifier: ${entity.id}`);
     ids.add(entity.id);
   }
+  validateDraftingData(sourceProject);
   // CAD layer names are case-insensitive. Reuse the first spelling so a valid
   // project with LINE and line cannot create conflicting table records.
   const canonicalLayers = new Map<string, string>([['0', '0']]);
@@ -188,6 +220,12 @@ export function exportDxf(project: Project): string {
     if (!canonicalLayers.has(entity.layer.toUpperCase()))
       canonicalLayers.set(entity.layer.toUpperCase(), entity.layer);
   }
+  for (const { annotation } of annotations)
+    if (!canonicalLayers.has(layerKey(annotation.layer)))
+      canonicalLayers.set(layerKey(annotation.layer), annotation.layer);
+  for (const layer of sourceProject.layers ?? [])
+    if (layer.includeInExport && !canonicalLayers.has(layerKey(layer.name)))
+      canonicalLayers.set(layerKey(layer.name), layer.name);
   const tags: Pair[] = [];
   const write: Write = (...pairs) => {
     tags.push(...pairs);
@@ -216,6 +254,13 @@ export function exportDxf(project: Project): string {
       { x: bounds.maxX, y: bounds.maxY, z: bounds.maxZ },
     ];
   });
+  if (project.schemaVersion === 4) {
+    for (const entity of project.entities)
+      if (entity.label?.visible || (entity.kind === 'point' && entity.label?.visible !== false))
+        allPoints.push(entityLabelPoint(project, entity));
+    for (const { geometry } of annotations)
+      allPoints.push(geometry.position, ...geometry.lines.flat());
+  }
   const minimum: Point = { x: 0, y: 0, z: 0 };
   const maximum: Point = { x: 0, y: 0, z: 0 };
   if (allPoints.length) {
@@ -341,15 +386,9 @@ export function exportDxf(project: Project): string {
   endTable();
   const layers = [...canonicalLayers.values()].sort();
   table('LAYER', '3', layers.length);
-  const colors: Record<string, number> = {
-    'FG-CONTOUR': 3,
-    'FG-CONT-MAJOR': 3,
-    'FG-CONT-MINOR': 8,
-    'LOT-BOUNDARY': 6,
-    BUILDING: 4,
-    'FG-SPOT': 2,
-  };
+  const styles = layerIndex(sourceProject);
   for (const layer of layers) {
+    const style = styles.get(layerKey(layer));
     write(
       [0, 'LAYER'],
       [5, handle()],
@@ -357,8 +396,8 @@ export function exportDxf(project: Project): string {
       [100, 'AcDbSymbolTableRecord'],
       [100, 'AcDbLayerTableRecord'],
       [2, ascii(layer)],
-      [70, 0],
-      [62, Object.hasOwn(colors, layer) ? colors[layer] : 7],
+      [70, style?.locked ? 4 : 0],
+      [62, style?.color ?? defaultLayerColor(layer, sourceProject.schemaVersion === 4)],
       [6, 'Continuous'],
       [370, -3],
     );
@@ -453,8 +492,52 @@ export function exportDxf(project: Project): string {
     common,
     identity,
     textHeight: project.units === 'meters' ? 0.25 : 0.8,
+    lineweight: (entity) =>
+      project.schemaVersion === 4 && entity.kind === 'contour'
+        ? isMajorContour(sourceProject, entity)
+          ? 35
+          : 18
+        : undefined,
   };
-  for (const entity of project.entities) serializers[entity.kind](entity, writer);
+  const writeText = (layer: string, point: Point, height: number, text: string, id: string) => {
+    common('TEXT', layer);
+    write(
+      [100, 'AcDbText'],
+      [10, point.x],
+      [20, point.y],
+      [30, point.z],
+      [40, height],
+      [1, ascii(text)],
+      [7, 'Standard'],
+      [100, 'AcDbText'],
+    );
+    identity(id);
+  };
+  for (const entity of project.entities) {
+    serializers[entity.kind](entity, writer);
+    if (entity.kind !== 'point' && entity.label?.visible)
+      writeText(
+        entity.layer,
+        entityLabelPoint(project, entity),
+        entity.label.textHeight,
+        entityLabelText(entity),
+        `${entity.id}:label`,
+      );
+  }
+  for (const { annotation, geometry } of annotations) {
+    for (const [index, [a, b]] of geometry.lines.entries()) {
+      common('LINE', annotation.layer);
+      write([100, 'AcDbLine'], [10, a.x], [20, a.y], [30, a.z], [11, b.x], [21, b.y], [31, b.z]);
+      identity(`${annotation.id}:line:${index}`);
+    }
+    writeText(
+      annotation.layer,
+      geometry.position,
+      annotation.textHeight,
+      geometry.text,
+      `${annotation.id}:label`,
+    );
+  }
   endSection();
 
   section('OBJECTS');

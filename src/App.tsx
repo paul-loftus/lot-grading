@@ -591,7 +591,7 @@ export default function App() {
             <div className="sidebar-bottom">
               <div className="local-indicator" />
               <div>
-                <strong>Your workspace, locally.</strong>
+                <strong>Local project storage</strong>
                 <p>
                   {isDesktop
                     ? 'Projects stay on this computer.'
@@ -599,7 +599,7 @@ export default function App() {
                 </p>
               </div>
             </div>
-            <div className="sidebar-footer">A little more clarity.</div>
+            <div className="sidebar-footer">LOTGRADE / RESIDENTIAL GRADING</div>
           </aside>
           <main className="project-main">
             <header className="dashboard-top">
@@ -615,11 +615,9 @@ export default function App() {
             <div className="project-content">
               <div className="page-heading">
                 <div>
-                  <div className="eyebrow">A CLEAR PLACE TO START</div>
-                  <h1>
-                    Your projects<span>.</span>
-                  </h1>
-                  <p>Room to draw. Space to think. Every lot in one place.</p>
+                  <div className="eyebrow">PROJECT REGISTER</div>
+                  <h1>Projects</h1>
+                  <p>Local drawings · proposed grading · Civil 3D exchange</p>
                 </div>
                 <button className="primary-button" onClick={newProject}>
                   <Plus size={18} />
@@ -630,17 +628,13 @@ export default function App() {
                 <div className="welcome-copy">
                   <span className="tiny-label">
                     <MapPin size={14} />
-                    BUILT AROUND THE LOT
+                    SAMPLE DRAWING
                   </span>
-                  <h2>
-                    From a blank canvas
-                    <br />
-                    to a clearer plan.
-                  </h2>
+                  <h2>Residential lot reference</h2>
                   <p>
-                    Draw lot lines, sketch contours, and place elevations.
+                    Inspect boundaries, building outlines, contours, and spot elevations.
                     <br />
-                    Take your work straight into Civil 3D with DXF export.
+                    Open the sample to review the drawing tools and DXF output.
                   </p>
                   <button className="text-button" onClick={() => void explore()}>
                     Explore an example project
@@ -651,7 +645,7 @@ export default function App() {
                   <MiniPlan project={undefined} />
                   <div className="art-tag">
                     <span />
-                    YOUR NEXT LOT STARTS HERE
+                    PLAN VIEW / SAMPLE GEOMETRY
                   </div>
                 </div>
               </section>
@@ -745,7 +739,7 @@ export default function App() {
                               )}
                             </div>
                           </div>
-                          <p>{project.description || 'A fresh start for your next lot.'}</p>
+                          <p>{project.description || 'No project description'}</p>
                           <div className="project-card-meta">
                             <span>{project.entities.length} objects</span>
                             <span>Updated {relativeDate(project.updatedAt)}</span>
@@ -759,7 +753,7 @@ export default function App() {
                           <Plus size={23} />
                         </span>
                         <strong>Create a project</strong>
-                        <p>Good plans start with a little space.</p>
+                        <p>Set the project name and drawing units.</p>
                       </button>
                     )}
                     {search && !visible.length && (
@@ -799,7 +793,7 @@ export default function App() {
             </span>
             <h2 id="dialog-title">
               {dialog === 'new'
-                ? 'A fresh start.'
+                ? 'New project'
                 : dialog === 'rename'
                   ? 'Project details'
                   : 'Delete this project?'}
@@ -823,7 +817,7 @@ export default function App() {
               <form onSubmit={(event) => void submit(event)}>
                 <p>
                   {dialog === 'new'
-                    ? 'Give your lot a name. You can add the details as you go.'
+                    ? 'Enter a project name, description, and drawing units.'
                     : 'Keep the details clear for your next visit.'}
                 </p>
                 <label>
