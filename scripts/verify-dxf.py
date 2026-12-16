@@ -132,12 +132,12 @@ def verify(case: dict, filename: Path | None = None) -> None:
 
 if __name__ == "__main__":
     if sys.argv[1:] == ["--example"]:
-        stem = ROOT / "examples/Willow-Creek-Lot-12"
+        stem = ROOT / "tests/fixtures/export/legacy-receiving/Willow-Creek-Lot-12"
         project = json.loads(stem.with_suffix(".lotgrade").read_text(encoding="utf-8"))
         constant_lines = sum(source["kind"] != "point" and all(point["z"] == source["points"][0]["z"] for point in source["points"]) for source in project["entities"])
         spots = sum(source["kind"] == "point" for source in project["entities"])
         case = {
-            "name": "Willow-Creek-Lot-12 receiving sample", "project": project,
+            "name": "Willow-Creek-Lot-12 legacy receiving fixture", "project": project,
             "expected": {"insunits": 2, "measurement": 0, "primaryEntityCount": 10, "textCount": spots, "lwpolylineCount": constant_lines, "polyline3dCount": len(project["entities"]) - constant_lines - spots, "pointCount": spots},
         }
         verify(case, stem.with_suffix(".dxf"))

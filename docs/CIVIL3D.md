@@ -43,14 +43,14 @@ Applied grade edits use the existing varying-Z straight-polyline export. Check h
 Projects containing imported references use at least schema 3. References are excluded from DXF by default; choose each source's **Include reference in DXF export** setting under **Features** to deliver its supported geometry. Display visibility is independent of export inclusion. Unsupported source records remain in the import report and original attachment; selecting a source does not make those unsupported records exportable. Review the [import guide](IMPORT.md) and compare known controls before handoff. Coordinate-context labels do not transform data, and no terrain surface is created by importing points.
 
 1. In Civil 3D 2025 run `ABOUT` and record the exact update/build. Export DXF from LotGrade and record its project units and coordinate/benchmark context.
-2. Use **Open** in Civil 3D 2025 to open the DXF directly. Use **Zoom Extents** if the lot is outside the initial view. The ready-made [Willow Creek sample](../examples/README.md) supplies a matching project/DXF and known controls for this test.
+2. Use **Open** in Civil 3D 2025 to open the DXF directly. Use **Zoom Extents** if the lot is outside the initial view. The ready-made [Cedar Ridge sample](../examples/README.md) supplies a matching project/DXF and known controls for this test.
 3. Inspect **Drawing Utilities → Units** / `INSUNITS` and compare several known XYZ control points using Properties or `LIST`. Confirm that the receiving drawing's units and reference frame match before inserting/copying geometry elsewhere.
 4. Select a contour and verify its nonzero elevation. Inspect a varying-elevation 3D polyline's vertices separately. For a curved path, inspect an arc segment's radius, direction, and elevation; compare a known point on the arc so a chord cannot pass the check. Check closed boundaries, including any curved closing segment, and layer names.
 5. Run `AUDIT`, inspect the geometry, and save a DWG. If creating a TIN from the linework in Civil 3D, establish boundaries/breaklines and review that separate surface-building workflow; contours alone do not encode a unique terrain mesh.
 
 Native Civil 3D receiving tests have not been run on this development machine. The automated gate proves independent DXF parsing and preservation of the frozen geometry contract; it is not a claim of Autodesk certification or complete civil-engineering validity.
 
-Record the receiving result with the exact 2025 build, source commit, input file, whether the file opened without an error, the `AUDIT` result, and the known control/elevation checks. The first sample check is the front-threshold POINT at **X=44.5, Y=39, Z=103.5** in international feet. Do not mark Civil 3D 2025 receiving validation passed until an actual installation has completed these checks.
+Record the receiving result with the exact 2025 build, source commit, input file, whether the file opened without an error, the `AUDIT` result, and the known control/elevation checks. For the current Cedar Ridge sample, check the FFE POINT at **X=5096, Y=10126, Z=106.75** and the driveway tie-in at **X=5055, Y=10000, Z=102.15**, in international feet. Do not mark Civil 3D 2025 receiving validation passed until an actual installation has completed these checks.
 
 ## Keep export working during development
 

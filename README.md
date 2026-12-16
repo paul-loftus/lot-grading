@@ -2,6 +2,8 @@
 
 A focused **macOS and Windows desktop drawing workspace** for residential lots. Create and manage local projects, draw elevated linework, save portable project files, and export a DXF drawing for AutoCAD / Civil 3D.
 
+![Cedar Ridge residential grading example](examples/Cedar-Ridge-Lot-07/overview.png)
+
 The primary export target is **Civil 3D 2025**. The [quality workflow](.github/workflows/quality.yml) checks Windows, Intel Mac, and Apple Silicon Mac builds. The separate receiving check in Civil 3D 2025 is still required.
 
 ## Run the desktop app
@@ -41,7 +43,7 @@ Curve-bearing `.lotgrade` files use at least project schema 2 and require this c
 
 Projects with imported sources use at least schema 3 to preserve locked references and original files. Saved layer controls and annotations use schema 4. The current build reads schemas 1–4; older builds reject unsupported versions. See the [import guide](docs/IMPORT.md) and [layer/annotation guide](docs/LAYERS.md).
 
-The matching [sample project and DXF](examples/README.md) include known coordinates and elevations for a real Civil 3D receiving check.
+The [Cedar Ridge example](examples/README.md) includes an editable project, matching DXF, and known coordinates and elevations for a Civil 3D receiving check.
 
 ## Civil 3D export is a release requirement
 

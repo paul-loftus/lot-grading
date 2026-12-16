@@ -16,7 +16,8 @@ import {
   X,
 } from 'lucide-react';
 import Workspace from './components/Workspace';
-import { createDemoProject, createProject, validateProject } from './core/project';
+import { createProject, validateProject } from './core/project';
+import { createShowcaseProject, SHOWCASE_ID } from './core/showcase';
 import { UNIT_LABELS, type Project, type Units } from './core/types';
 import { entityBounds, entitySvgPath } from './core/geometry';
 import { isDesktop, platform } from './platform';
@@ -116,6 +117,7 @@ function MiniPlan({ project }: { project?: Project }) {
 }
 
 export default function App() {
+  const showcase = useMemo(createShowcaseProject, []);
   const [projects, setProjects] = useState<Project[]>([]);
   const [active, setActive] = useState<Project | null>(null);
   const [workspaceSession, setWorkspaceSession] = useState(0);
@@ -501,8 +503,9 @@ export default function App() {
   }
   async function explore() {
     try {
-      const demo = createDemoProject();
-      await persist(demo);
+      const demo =
+        projects.find((project) => project.id === SHOWCASE_ID) ?? createShowcaseProject();
+      if (!projects.some((project) => project.id === SHOWCASE_ID)) await persist(demo);
       await open(demo);
     } catch (error) {
       notifyError(error);
@@ -630,7 +633,7 @@ export default function App() {
                     <MapPin size={14} />
                     SAMPLE DRAWING
                   </span>
-                  <h2>Residential lot reference</h2>
+                  <h2>Cedar Ridge · Lot 07</h2>
                   <p>
                     Inspect boundaries, building outlines, contours, and spot elevations.
                     <br />
@@ -642,7 +645,7 @@ export default function App() {
                   </button>
                 </div>
                 <div className="welcome-art">
-                  <MiniPlan project={undefined} />
+                  <MiniPlan project={showcase} />
                   <div className="art-tag">
                     <span />
                     PLAN VIEW / SAMPLE GEOMETRY

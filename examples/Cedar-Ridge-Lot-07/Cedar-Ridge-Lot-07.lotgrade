@@ -1,0 +1,5243 @@
+{
+  "schemaVersion": 4,
+  "id": "cedar-ridge-lot-07",
+  "name": "Cedar Ridge · Lot 07",
+  "description": "Comprehensive residential grading study: house, garage, driveway, curved hardscape, contours, survey sources, spot levels, drainage and live review notes. Synthetic demonstration; manually assigned grading, not an engineered surface.",
+  "units": "feet",
+  "createdAt": "2026-12-11T12:00:00.000Z",
+  "updatedAt": "2026-12-11T12:00:00.000Z",
+  "entities": [
+    {
+      "id": "property",
+      "kind": "boundary",
+      "name": "LOT 07 / 180 x 220 FT",
+      "layer": "PROPERTY",
+      "closed": true,
+      "points": [
+        {
+          "x": 5012,
+          "y": 10000,
+          "z": 102
+        },
+        {
+          "x": 5180,
+          "y": 10000,
+          "z": 102
+        },
+        {
+          "x": 5180,
+          "y": 10220,
+          "z": 102
+        },
+        {
+          "x": 5000,
+          "y": 10220,
+          "z": 102
+        },
+        {
+          "x": 5000,
+          "y": 10012,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 36,
+        "offsetY": 226,
+        "textHeight": 1.7
+      },
+      "bulges": [
+        0,
+        0,
+        0,
+        0,
+        0.41421356237309503
+      ]
+    },
+    {
+      "id": "street-south",
+      "kind": "polyline",
+      "name": "Cedar Ridge Lane / curb",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 4978,
+          "y": 10000,
+          "z": 102.15
+        },
+        {
+          "x": 5198,
+          "y": 10000,
+          "z": 102.15
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "street-far",
+      "kind": "polyline",
+      "name": "Opposite curb",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 4968,
+          "y": 9968,
+          "z": 101.9
+        },
+        {
+          "x": 5198,
+          "y": 9968,
+          "z": 101.9
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "street-dash--12",
+      "kind": "polyline",
+      "name": "Road center marking",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 4988,
+          "y": 9984,
+          "z": 102.4
+        },
+        {
+          "x": 5000,
+          "y": 9984,
+          "z": 102.4
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "street-dash-12",
+      "kind": "polyline",
+      "name": "Road center marking",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 5012,
+          "y": 9984,
+          "z": 102.4
+        },
+        {
+          "x": 5024,
+          "y": 9984,
+          "z": 102.4
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "street-dash-36",
+      "kind": "polyline",
+      "name": "Road center marking",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 5036,
+          "y": 9984,
+          "z": 102.4
+        },
+        {
+          "x": 5048,
+          "y": 9984,
+          "z": 102.4
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "street-dash-60",
+      "kind": "polyline",
+      "name": "Road center marking",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 5060,
+          "y": 9984,
+          "z": 102.4
+        },
+        {
+          "x": 5072,
+          "y": 9984,
+          "z": 102.4
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "street-dash-84",
+      "kind": "polyline",
+      "name": "Road center marking",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 5084,
+          "y": 9984,
+          "z": 102.4
+        },
+        {
+          "x": 5096,
+          "y": 9984,
+          "z": 102.4
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "street-dash-108",
+      "kind": "polyline",
+      "name": "Road center marking",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 5108,
+          "y": 9984,
+          "z": 102.4
+        },
+        {
+          "x": 5120,
+          "y": 9984,
+          "z": 102.4
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "street-dash-132",
+      "kind": "polyline",
+      "name": "Road center marking",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 5132,
+          "y": 9984,
+          "z": 102.4
+        },
+        {
+          "x": 5144,
+          "y": 9984,
+          "z": 102.4
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "street-dash-156",
+      "kind": "polyline",
+      "name": "Road center marking",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 5156,
+          "y": 9984,
+          "z": 102.4
+        },
+        {
+          "x": 5168,
+          "y": 9984,
+          "z": 102.4
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "street-dash-180",
+      "kind": "polyline",
+      "name": "Road center marking",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 5180,
+          "y": 9984,
+          "z": 102.4
+        },
+        {
+          "x": 5192,
+          "y": 9984,
+          "z": 102.4
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "street-west",
+      "kind": "polyline",
+      "name": "Oak Avenue / curb",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 4994,
+          "y": 10012,
+          "z": 102
+        },
+        {
+          "x": 4994,
+          "y": 10235,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "street-west-far",
+      "kind": "polyline",
+      "name": "Opposite curb",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 4968,
+          "y": 9968,
+          "z": 102
+        },
+        {
+          "x": 4968,
+          "y": 10235,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "west-dash-15",
+      "kind": "polyline",
+      "name": "Road center marking",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 4981,
+          "y": 10015,
+          "z": 102
+        },
+        {
+          "x": 4981,
+          "y": 10027,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "west-dash-39",
+      "kind": "polyline",
+      "name": "Road center marking",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 4981,
+          "y": 10039,
+          "z": 102
+        },
+        {
+          "x": 4981,
+          "y": 10051,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "west-dash-63",
+      "kind": "polyline",
+      "name": "Road center marking",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 4981,
+          "y": 10063,
+          "z": 102
+        },
+        {
+          "x": 4981,
+          "y": 10075,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "west-dash-87",
+      "kind": "polyline",
+      "name": "Road center marking",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 4981,
+          "y": 10087,
+          "z": 102
+        },
+        {
+          "x": 4981,
+          "y": 10099,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "west-dash-111",
+      "kind": "polyline",
+      "name": "Road center marking",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 4981,
+          "y": 10111,
+          "z": 102
+        },
+        {
+          "x": 4981,
+          "y": 10123,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "west-dash-135",
+      "kind": "polyline",
+      "name": "Road center marking",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 4981,
+          "y": 10135,
+          "z": 102
+        },
+        {
+          "x": 4981,
+          "y": 10147,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "west-dash-159",
+      "kind": "polyline",
+      "name": "Road center marking",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 4981,
+          "y": 10159,
+          "z": 102
+        },
+        {
+          "x": 4981,
+          "y": 10171,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "west-dash-183",
+      "kind": "polyline",
+      "name": "Road center marking",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 4981,
+          "y": 10183,
+          "z": 102
+        },
+        {
+          "x": 4981,
+          "y": 10195,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "west-dash-207",
+      "kind": "polyline",
+      "name": "Road center marking",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 4981,
+          "y": 10207,
+          "z": 102
+        },
+        {
+          "x": 4981,
+          "y": 10219,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "street-name",
+      "kind": "polyline",
+      "name": "CEDAR RIDGE LANE",
+      "layer": "LEGEND",
+      "closed": false,
+      "points": [
+        {
+          "x": 5072,
+          "y": 9976,
+          "z": 102
+        },
+        {
+          "x": 5072.05,
+          "y": 9976,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 0,
+        "offsetY": 1,
+        "textHeight": 1.7
+      }
+    },
+    {
+      "id": "west-street-name",
+      "kind": "polyline",
+      "name": "OAK AVE",
+      "layer": "LEGEND",
+      "closed": false,
+      "points": [
+        {
+          "x": 4971,
+          "y": 10233,
+          "z": 102
+        },
+        {
+          "x": 4971.05,
+          "y": 10233,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 0,
+        "offsetY": 1,
+        "textHeight": 1.15
+      }
+    },
+    {
+      "id": "walk-front-west",
+      "kind": "polyline",
+      "name": "Public sidewalk",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 5012,
+          "y": 10005,
+          "z": 102.48
+        },
+        {
+          "x": 5040.666666666667,
+          "y": 10005,
+          "z": 102.48
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "walk-front-east",
+      "kind": "polyline",
+      "name": "Public sidewalk",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 5069.333333333333,
+          "y": 10005,
+          "z": 102.48
+        },
+        {
+          "x": 5180,
+          "y": 10005,
+          "z": 102.48
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "walk-front-west-2",
+      "kind": "polyline",
+      "name": "Public sidewalk",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 5012,
+          "y": 10009,
+          "z": 102.75
+        },
+        {
+          "x": 5042,
+          "y": 10009,
+          "z": 102.75
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "walk-front-east-2",
+      "kind": "polyline",
+      "name": "Public sidewalk",
+      "layer": "STREET",
+      "closed": false,
+      "points": [
+        {
+          "x": 5068,
+          "y": 10009,
+          "z": 102.75
+        },
+        {
+          "x": 5180,
+          "y": 10009,
+          "z": 102.75
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "residence",
+      "kind": "building",
+      "name": "RESIDENCE",
+      "layer": "HOUSE",
+      "closed": true,
+      "points": [
+        {
+          "x": 5068,
+          "y": 10082,
+          "z": 106.75
+        },
+        {
+          "x": 5112,
+          "y": 10082,
+          "z": 106.75
+        },
+        {
+          "x": 5112,
+          "y": 10100,
+          "z": 106.75
+        },
+        {
+          "x": 5130,
+          "y": 10100,
+          "z": 106.75
+        },
+        {
+          "x": 5130,
+          "y": 10144,
+          "z": 106.75
+        },
+        {
+          "x": 5068,
+          "y": 10144,
+          "z": 106.75
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 12,
+        "offsetY": 52,
+        "textHeight": 2
+      }
+    },
+    {
+      "id": "garage",
+      "kind": "building",
+      "name": "GARAGE",
+      "layer": "HOUSE",
+      "closed": true,
+      "points": [
+        {
+          "x": 5040,
+          "y": 10062,
+          "z": 106.25
+        },
+        {
+          "x": 5068,
+          "y": 10062,
+          "z": 106.25
+        },
+        {
+          "x": 5068,
+          "y": 10099,
+          "z": 106.25
+        },
+        {
+          "x": 5040,
+          "y": 10099,
+          "z": 106.25
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 4,
+        "offsetY": 27,
+        "textHeight": 1.5
+      }
+    },
+    {
+      "id": "porch",
+      "kind": "polyline",
+      "name": "COVERED ENTRY",
+      "layer": "HARDSCAPE",
+      "closed": true,
+      "points": [
+        {
+          "x": 5085,
+          "y": 10074,
+          "z": 106.5
+        },
+        {
+          "x": 5107,
+          "y": 10074,
+          "z": 106.5
+        },
+        {
+          "x": 5107,
+          "y": 10082,
+          "z": 106.5
+        },
+        {
+          "x": 5085,
+          "y": 10082,
+          "z": 106.5
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 1,
+        "offsetY": 4,
+        "textHeight": 0.9
+      }
+    },
+    {
+      "id": "entry-step-0",
+      "kind": "polyline",
+      "name": "Entry tread",
+      "layer": "HARDSCAPE",
+      "closed": true,
+      "points": [
+        {
+          "x": 5089,
+          "y": 10069,
+          "z": 106.125
+        },
+        {
+          "x": 5103,
+          "y": 10069,
+          "z": 106.125
+        },
+        {
+          "x": 5103,
+          "y": 10070.6,
+          "z": 106.125
+        },
+        {
+          "x": 5089,
+          "y": 10070.6,
+          "z": 106.125
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "entry-step-1",
+      "kind": "polyline",
+      "name": "Entry tread",
+      "layer": "HARDSCAPE",
+      "closed": true,
+      "points": [
+        {
+          "x": 5089,
+          "y": 10070.6,
+          "z": 106.25
+        },
+        {
+          "x": 5103,
+          "y": 10070.6,
+          "z": 106.25
+        },
+        {
+          "x": 5103,
+          "y": 10072.2,
+          "z": 106.25
+        },
+        {
+          "x": 5089,
+          "y": 10072.2,
+          "z": 106.25
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "entry-step-2",
+      "kind": "polyline",
+      "name": "Entry tread",
+      "layer": "HARDSCAPE",
+      "closed": true,
+      "points": [
+        {
+          "x": 5089,
+          "y": 10072.2,
+          "z": 106.375
+        },
+        {
+          "x": 5103,
+          "y": 10072.2,
+          "z": 106.375
+        },
+        {
+          "x": 5103,
+          "y": 10073.8,
+          "z": 106.375
+        },
+        {
+          "x": 5089,
+          "y": 10073.8,
+          "z": 106.375
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "deck",
+      "kind": "polyline",
+      "name": "REAR DECK",
+      "layer": "HARDSCAPE",
+      "closed": true,
+      "points": [
+        {
+          "x": 5082,
+          "y": 10144,
+          "z": 106.5
+        },
+        {
+          "x": 5119,
+          "y": 10144,
+          "z": 106.5
+        },
+        {
+          "x": 5119,
+          "y": 10155,
+          "z": 106.5
+        },
+        {
+          "x": 5082,
+          "y": 10155,
+          "z": 106.5
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 6,
+        "offsetY": 5,
+        "textHeight": 1.25
+      }
+    },
+    {
+      "id": "patio",
+      "kind": "polyline",
+      "name": "CURVED TERRACE",
+      "layer": "HARDSCAPE",
+      "closed": true,
+      "points": [
+        {
+          "x": 5080,
+          "y": 10155,
+          "z": 106.25
+        },
+        {
+          "x": 5124,
+          "y": 10155,
+          "z": 106.25
+        },
+        {
+          "x": 5124,
+          "y": 10163,
+          "z": 106.25
+        },
+        {
+          "x": 5080,
+          "y": 10163,
+          "z": 106.25
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 7,
+        "offsetY": 13,
+        "textHeight": 1.3
+      },
+      "bulges": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "deck-plank-0",
+      "kind": "polyline",
+      "name": "Deck boards",
+      "layer": "HOUSE-DETAIL",
+      "closed": false,
+      "points": [
+        {
+          "x": 5082,
+          "y": 10145.5,
+          "z": 106.5
+        },
+        {
+          "x": 5119,
+          "y": 10145.5,
+          "z": 106.5
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "deck-plank-1",
+      "kind": "polyline",
+      "name": "Deck boards",
+      "layer": "HOUSE-DETAIL",
+      "closed": false,
+      "points": [
+        {
+          "x": 5082,
+          "y": 10147.3,
+          "z": 106.5
+        },
+        {
+          "x": 5119,
+          "y": 10147.3,
+          "z": 106.5
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "deck-plank-2",
+      "kind": "polyline",
+      "name": "Deck boards",
+      "layer": "HOUSE-DETAIL",
+      "closed": false,
+      "points": [
+        {
+          "x": 5082,
+          "y": 10149.1,
+          "z": 106.5
+        },
+        {
+          "x": 5119,
+          "y": 10149.1,
+          "z": 106.5
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "deck-plank-3",
+      "kind": "polyline",
+      "name": "Deck boards",
+      "layer": "HOUSE-DETAIL",
+      "closed": false,
+      "points": [
+        {
+          "x": 5082,
+          "y": 10150.9,
+          "z": 106.5
+        },
+        {
+          "x": 5119,
+          "y": 10150.9,
+          "z": 106.5
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "deck-plank-4",
+      "kind": "polyline",
+      "name": "Deck boards",
+      "layer": "HOUSE-DETAIL",
+      "closed": false,
+      "points": [
+        {
+          "x": 5082,
+          "y": 10152.7,
+          "z": 106.5
+        },
+        {
+          "x": 5119,
+          "y": 10152.7,
+          "z": 106.5
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "window-0",
+      "kind": "polyline",
+      "name": "Window",
+      "layer": "HOUSE-DETAIL",
+      "closed": false,
+      "points": [
+        {
+          "x": 5075,
+          "y": 10082,
+          "z": 106.75
+        },
+        {
+          "x": 5082,
+          "y": 10082,
+          "z": 106.75
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "window-1",
+      "kind": "polyline",
+      "name": "Window",
+      "layer": "HOUSE-DETAIL",
+      "closed": false,
+      "points": [
+        {
+          "x": 5101,
+          "y": 10082,
+          "z": 106.75
+        },
+        {
+          "x": 5108,
+          "y": 10082,
+          "z": 106.75
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "window-2",
+      "kind": "polyline",
+      "name": "Window",
+      "layer": "HOUSE-DETAIL",
+      "closed": false,
+      "points": [
+        {
+          "x": 5130,
+          "y": 10108,
+          "z": 106.75
+        },
+        {
+          "x": 5130,
+          "y": 10115,
+          "z": 106.75
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "window-3",
+      "kind": "polyline",
+      "name": "Window",
+      "layer": "HOUSE-DETAIL",
+      "closed": false,
+      "points": [
+        {
+          "x": 5130,
+          "y": 10128,
+          "z": 106.75
+        },
+        {
+          "x": 5130,
+          "y": 10135,
+          "z": 106.75
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "window-4",
+      "kind": "polyline",
+      "name": "Window",
+      "layer": "HOUSE-DETAIL",
+      "closed": false,
+      "points": [
+        {
+          "x": 5075,
+          "y": 10144,
+          "z": 106.75
+        },
+        {
+          "x": 5082,
+          "y": 10144,
+          "z": 106.75
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "window-5",
+      "kind": "polyline",
+      "name": "Window",
+      "layer": "HOUSE-DETAIL",
+      "closed": false,
+      "points": [
+        {
+          "x": 5109,
+          "y": 10144,
+          "z": 106.75
+        },
+        {
+          "x": 5116,
+          "y": 10144,
+          "z": 106.75
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "window-6",
+      "kind": "polyline",
+      "name": "Window",
+      "layer": "HOUSE-DETAIL",
+      "closed": false,
+      "points": [
+        {
+          "x": 5068,
+          "y": 10105,
+          "z": 106.75
+        },
+        {
+          "x": 5068,
+          "y": 10112,
+          "z": 106.75
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "window-7",
+      "kind": "polyline",
+      "name": "Window",
+      "layer": "HOUSE-DETAIL",
+      "closed": false,
+      "points": [
+        {
+          "x": 5068,
+          "y": 10125,
+          "z": 106.75
+        },
+        {
+          "x": 5068,
+          "y": 10132,
+          "z": 106.75
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "partition-a",
+      "kind": "polyline",
+      "name": "Interior partition",
+      "layer": "HOUSE-DETAIL",
+      "closed": false,
+      "points": [
+        {
+          "x": 5068,
+          "y": 10118,
+          "z": 106.75
+        },
+        {
+          "x": 5104,
+          "y": 10118,
+          "z": 106.75
+        },
+        {
+          "x": 5104,
+          "y": 10144,
+          "z": 106.75
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "partition-b",
+      "kind": "polyline",
+      "name": "Interior partition",
+      "layer": "HOUSE-DETAIL",
+      "closed": false,
+      "points": [
+        {
+          "x": 5104,
+          "y": 10110,
+          "z": 106.75
+        },
+        {
+          "x": 5130,
+          "y": 10110,
+          "z": 106.75
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "partition-c",
+      "kind": "polyline",
+      "name": "Interior partition",
+      "layer": "HOUSE-DETAIL",
+      "closed": false,
+      "points": [
+        {
+          "x": 5090,
+          "y": 10082,
+          "z": 106.75
+        },
+        {
+          "x": 5090,
+          "y": 10105,
+          "z": 106.75
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "entry-door",
+      "kind": "polyline",
+      "name": "Entry door swing",
+      "layer": "HOUSE-DETAIL",
+      "closed": false,
+      "points": [
+        {
+          "x": 5093,
+          "y": 10082,
+          "z": 106.75
+        },
+        {
+          "x": 5097,
+          "y": 10086,
+          "z": 106.75
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      },
+      "bulges": [
+        0.41421356237309503,
+        0
+      ]
+    },
+    {
+      "id": "garage-door-0",
+      "kind": "polyline",
+      "name": "Garage door",
+      "layer": "HOUSE-DETAIL",
+      "closed": false,
+      "points": [
+        {
+          "x": 5042,
+          "y": 10063,
+          "z": 106.25
+        },
+        {
+          "x": 5052,
+          "y": 10063,
+          "z": 106.25
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "garage-door-1",
+      "kind": "polyline",
+      "name": "Garage door",
+      "layer": "HOUSE-DETAIL",
+      "closed": false,
+      "points": [
+        {
+          "x": 5055,
+          "y": 10063,
+          "z": 106.25
+        },
+        {
+          "x": 5065,
+          "y": 10063,
+          "z": 106.25
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "drive-west",
+      "kind": "polyline",
+      "name": "Driveway west edge",
+      "layer": "DRIVEWAY",
+      "closed": false,
+      "points": [
+        {
+          "x": 5039,
+          "y": 10000,
+          "z": 102.15
+        },
+        {
+          "x": 5043,
+          "y": 10012,
+          "z": 102.94354838709678
+        },
+        {
+          "x": 5043,
+          "y": 10032,
+          "z": 104.26612903225806
+        },
+        {
+          "x": 5043,
+          "y": 10048,
+          "z": 105.3241935483871
+        },
+        {
+          "x": 5043,
+          "y": 10062,
+          "z": 106.25
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "drive-east",
+      "kind": "polyline",
+      "name": "Driveway east edge",
+      "layer": "DRIVEWAY",
+      "closed": false,
+      "points": [
+        {
+          "x": 5071,
+          "y": 10000,
+          "z": 102.15
+        },
+        {
+          "x": 5067,
+          "y": 10012,
+          "z": 102.94354838709678
+        },
+        {
+          "x": 5067,
+          "y": 10032,
+          "z": 104.26612903225806
+        },
+        {
+          "x": 5067,
+          "y": 10048,
+          "z": 105.3241935483871
+        },
+        {
+          "x": 5067,
+          "y": 10062,
+          "z": 106.25
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "drive-center",
+      "kind": "polyline",
+      "name": "Driveway profile control",
+      "layer": "DRIVEWAY",
+      "closed": false,
+      "points": [
+        {
+          "x": 5055,
+          "y": 10000,
+          "z": 102.15
+        },
+        {
+          "x": 5055,
+          "y": 10032,
+          "z": 104.26612903225806
+        },
+        {
+          "x": 5055,
+          "y": 10062,
+          "z": 106.25
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "drive-joint-12",
+      "kind": "polyline",
+      "name": "Pavement joint",
+      "layer": "HOUSE-DETAIL",
+      "closed": false,
+      "points": [
+        {
+          "x": 5043,
+          "y": 10012,
+          "z": 102.94354838709678
+        },
+        {
+          "x": 5067,
+          "y": 10012,
+          "z": 102.94354838709678
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "drive-joint-24",
+      "kind": "polyline",
+      "name": "Pavement joint",
+      "layer": "HOUSE-DETAIL",
+      "closed": false,
+      "points": [
+        {
+          "x": 5043,
+          "y": 10024,
+          "z": 103.73709677419355
+        },
+        {
+          "x": 5067,
+          "y": 10024,
+          "z": 103.73709677419355
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "drive-joint-36",
+      "kind": "polyline",
+      "name": "Pavement joint",
+      "layer": "HOUSE-DETAIL",
+      "closed": false,
+      "points": [
+        {
+          "x": 5043,
+          "y": 10036,
+          "z": 104.53064516129032
+        },
+        {
+          "x": 5067,
+          "y": 10036,
+          "z": 104.53064516129032
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "drive-joint-48",
+      "kind": "polyline",
+      "name": "Pavement joint",
+      "layer": "HOUSE-DETAIL",
+      "closed": false,
+      "points": [
+        {
+          "x": 5043,
+          "y": 10048,
+          "z": 105.3241935483871
+        },
+        {
+          "x": 5067,
+          "y": 10048,
+          "z": 105.3241935483871
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "entry-landing",
+      "kind": "polyline",
+      "name": "ENTRY LANDING",
+      "layer": "HARDSCAPE",
+      "closed": true,
+      "points": [
+        {
+          "x": 5089,
+          "y": 10066,
+          "z": 106.125
+        },
+        {
+          "x": 5103,
+          "y": 10066,
+          "z": 106.125
+        },
+        {
+          "x": 5103,
+          "y": 10069,
+          "z": 106.125
+        },
+        {
+          "x": 5089,
+          "y": 10069,
+          "z": 106.125
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 18,
+        "offsetY": 1,
+        "textHeight": 0.8
+      }
+    },
+    {
+      "id": "front-walk-west",
+      "kind": "polyline",
+      "name": "Front walk",
+      "layer": "HARDSCAPE",
+      "closed": false,
+      "points": [
+        {
+          "x": 5091,
+          "y": 10005,
+          "z": 102.45113636363637
+        },
+        {
+          "x": 5091,
+          "y": 10030,
+          "z": 103.95681818181819
+        },
+        {
+          "x": 5091,
+          "y": 10050,
+          "z": 105.16136363636365
+        },
+        {
+          "x": 5091,
+          "y": 10066,
+          "z": 106.125
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "front-walk-east",
+      "kind": "polyline",
+      "name": "Front walk",
+      "layer": "HARDSCAPE",
+      "closed": false,
+      "points": [
+        {
+          "x": 5096,
+          "y": 10005,
+          "z": 102.45113636363637
+        },
+        {
+          "x": 5096,
+          "y": 10030,
+          "z": 103.95681818181819
+        },
+        {
+          "x": 5096,
+          "y": 10050,
+          "z": 105.16136363636365
+        },
+        {
+          "x": 5096,
+          "y": 10066,
+          "z": 106.125
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "garden-walk",
+      "kind": "polyline",
+      "name": "Curved garden walk",
+      "layer": "HARDSCAPE",
+      "closed": false,
+      "points": [
+        {
+          "x": 5130,
+          "y": 10115,
+          "z": 105.9
+        },
+        {
+          "x": 5137,
+          "y": 10122,
+          "z": 105.9
+        },
+        {
+          "x": 5137,
+          "y": 10145,
+          "z": 105.9
+        },
+        {
+          "x": 5130,
+          "y": 10152,
+          "z": 105.9
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      },
+      "bulges": [
+        0.41421356237309503,
+        0,
+        0.41421356237309503,
+        0
+      ]
+    },
+    {
+      "id": "contour-front-0",
+      "kind": "contour",
+      "name": "FG 106.00",
+      "layer": "FG-CONTOURS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5067,
+          "y": 10058.219512195123,
+          "z": 106
+        },
+        {
+          "x": 5080,
+          "y": 10061.072020248504,
+          "z": 106
+        },
+        {
+          "x": 5091,
+          "y": 10063.924528301886,
+          "z": 106
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 11,
+        "offsetY": -1,
+        "textHeight": 0.85
+      }
+    },
+    {
+      "id": "contour-0",
+      "kind": "contour",
+      "name": "FG 106.00",
+      "layer": "FG-CONTOURS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5096,
+          "y": 10063.924528301886,
+          "z": 106
+        },
+        {
+          "x": 5112,
+          "y": 10058.219512195123,
+          "z": 106
+        },
+        {
+          "x": 5130,
+          "y": 10058.219512195123,
+          "z": 106
+        },
+        {
+          "x": 5138,
+          "y": 10066.219512195123,
+          "z": 106
+        },
+        {
+          "x": 5138,
+          "y": 10182,
+          "z": 106
+        },
+        {
+          "x": 5130,
+          "y": 10190,
+          "z": 106
+        },
+        {
+          "x": 5042,
+          "y": 10190,
+          "z": 106
+        },
+        {
+          "x": 5034,
+          "y": 10182,
+          "z": 106
+        },
+        {
+          "x": 5034,
+          "y": 10066.219512195123,
+          "z": 106
+        },
+        {
+          "x": 5042,
+          "y": 10058.219512195123,
+          "z": 106
+        },
+        {
+          "x": 5043,
+          "y": 10058.219512195123,
+          "z": 106
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 43.30000000000018,
+        "offsetY": 12.075471698113688,
+        "textHeight": 0.9
+      },
+      "bulges": [
+        0,
+        0,
+        0.41421356237309503,
+        0,
+        0.41421356237309503,
+        0,
+        0.41421356237309503,
+        0,
+        0.41421356237309503,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "contour-front-1",
+      "kind": "contour",
+      "name": "FG 105.50",
+      "layer": "FG-CONTOURS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5067,
+          "y": 10050.658536585366,
+          "z": 105.5
+        },
+        {
+          "x": 5080,
+          "y": 10053.1405890474,
+          "z": 105.5
+        },
+        {
+          "x": 5091,
+          "y": 10055.622641509433,
+          "z": 105.5
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "contour-1",
+      "kind": "contour",
+      "name": "FG 105.50",
+      "layer": "FG-CONTOURS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5096,
+          "y": 10055.622641509433,
+          "z": 105.5
+        },
+        {
+          "x": 5112,
+          "y": 10050.658536585366,
+          "z": 105.5
+        },
+        {
+          "x": 5132.8,
+          "y": 10050.658536585366,
+          "z": 105.5
+        },
+        {
+          "x": 5141.5,
+          "y": 10059.358536585365,
+          "z": 105.5
+        },
+        {
+          "x": 5141.5,
+          "y": 10183.5,
+          "z": 105.5
+        },
+        {
+          "x": 5132.8,
+          "y": 10192.2,
+          "z": 105.5
+        },
+        {
+          "x": 5040.2,
+          "y": 10192.2,
+          "z": 105.5
+        },
+        {
+          "x": 5031.5,
+          "y": 10183.5,
+          "z": 105.5
+        },
+        {
+          "x": 5031.5,
+          "y": 10059.358536585365,
+          "z": 105.5
+        },
+        {
+          "x": 5040.2,
+          "y": 10050.658536585366,
+          "z": 105.5
+        },
+        {
+          "x": 5043,
+          "y": 10050.658536585366,
+          "z": 105.5
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 46.80000000000018,
+        "offsetY": 29.37735849056662,
+        "textHeight": 0.9
+      },
+      "bulges": [
+        0,
+        0,
+        0.41421356237309503,
+        0,
+        0.41421356237309503,
+        0,
+        0.41421356237309503,
+        0,
+        0.41421356237309503,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "contour-front-2",
+      "kind": "contour",
+      "name": "FG 105.00",
+      "layer": "FG-CONTOURS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5067,
+          "y": 10043.09756097561,
+          "z": 105
+        },
+        {
+          "x": 5080,
+          "y": 10045.209157846295,
+          "z": 105
+        },
+        {
+          "x": 5091,
+          "y": 10047.32075471698,
+          "z": 105
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 11,
+        "offsetY": -1,
+        "textHeight": 0.85
+      }
+    },
+    {
+      "id": "contour-2",
+      "kind": "contour",
+      "name": "FG 105.00",
+      "layer": "FG-CONTOURS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5096,
+          "y": 10047.32075471698,
+          "z": 105
+        },
+        {
+          "x": 5112,
+          "y": 10043.09756097561,
+          "z": 105
+        },
+        {
+          "x": 5135.6,
+          "y": 10043.09756097561,
+          "z": 105
+        },
+        {
+          "x": 5145,
+          "y": 10052.49756097561,
+          "z": 105
+        },
+        {
+          "x": 5145,
+          "y": 10185,
+          "z": 105
+        },
+        {
+          "x": 5135.6,
+          "y": 10194.4,
+          "z": 105
+        },
+        {
+          "x": 5038.4,
+          "y": 10194.4,
+          "z": 105
+        },
+        {
+          "x": 5029,
+          "y": 10185,
+          "z": 105
+        },
+        {
+          "x": 5029,
+          "y": 10052.49756097561,
+          "z": 105
+        },
+        {
+          "x": 5038.4,
+          "y": 10043.09756097561,
+          "z": 105
+        },
+        {
+          "x": 5043,
+          "y": 10043.09756097561,
+          "z": 105
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 50.30000000000018,
+        "offsetY": 46.679245283019554,
+        "textHeight": 0.9
+      },
+      "bulges": [
+        0,
+        0,
+        0.41421356237309503,
+        0,
+        0.41421356237309503,
+        0,
+        0.41421356237309503,
+        0,
+        0.41421356237309503,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "contour-front-3",
+      "kind": "contour",
+      "name": "FG 104.50",
+      "layer": "FG-CONTOURS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5067,
+          "y": 10035.536585365853,
+          "z": 104.5
+        },
+        {
+          "x": 5080,
+          "y": 10037.27772664519,
+          "z": 104.5
+        },
+        {
+          "x": 5091,
+          "y": 10039.018867924528,
+          "z": 104.5
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "contour-3",
+      "kind": "contour",
+      "name": "FG 104.50",
+      "layer": "FG-CONTOURS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5096,
+          "y": 10039.018867924528,
+          "z": 104.5
+        },
+        {
+          "x": 5112,
+          "y": 10035.536585365853,
+          "z": 104.5
+        },
+        {
+          "x": 5138.4,
+          "y": 10035.536585365853,
+          "z": 104.5
+        },
+        {
+          "x": 5148.5,
+          "y": 10045.636585365854,
+          "z": 104.5
+        },
+        {
+          "x": 5148.5,
+          "y": 10186.5,
+          "z": 104.5
+        },
+        {
+          "x": 5138.4,
+          "y": 10196.6,
+          "z": 104.5
+        },
+        {
+          "x": 5036.6,
+          "y": 10196.6,
+          "z": 104.5
+        },
+        {
+          "x": 5026.5,
+          "y": 10186.5,
+          "z": 104.5
+        },
+        {
+          "x": 5026.5,
+          "y": 10045.636585365854,
+          "z": 104.5
+        },
+        {
+          "x": 5036.6,
+          "y": 10035.536585365853,
+          "z": 104.5
+        },
+        {
+          "x": 5043,
+          "y": 10035.536585365853,
+          "z": 104.5
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 53.80000000000018,
+        "offsetY": 63.98113207547249,
+        "textHeight": 0.9
+      },
+      "bulges": [
+        0,
+        0,
+        0.41421356237309503,
+        0,
+        0.41421356237309503,
+        0,
+        0.41421356237309503,
+        0,
+        0.41421356237309503,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "contour-front-4",
+      "kind": "contour",
+      "name": "FG 104.00",
+      "layer": "FG-CONTOURS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5067,
+          "y": 10027.975609756097,
+          "z": 104
+        },
+        {
+          "x": 5080,
+          "y": 10029.346295444086,
+          "z": 104
+        },
+        {
+          "x": 5091,
+          "y": 10030.716981132075,
+          "z": 104
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 11,
+        "offsetY": -1,
+        "textHeight": 0.85
+      }
+    },
+    {
+      "id": "contour-4",
+      "kind": "contour",
+      "name": "FG 104.00",
+      "layer": "FG-CONTOURS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5096,
+          "y": 10030.716981132075,
+          "z": 104
+        },
+        {
+          "x": 5112,
+          "y": 10027.975609756097,
+          "z": 104
+        },
+        {
+          "x": 5141.2,
+          "y": 10027.975609756097,
+          "z": 104
+        },
+        {
+          "x": 5152,
+          "y": 10038.775609756098,
+          "z": 104
+        },
+        {
+          "x": 5152,
+          "y": 10188,
+          "z": 104
+        },
+        {
+          "x": 5141.2,
+          "y": 10198.8,
+          "z": 104
+        },
+        {
+          "x": 5034.8,
+          "y": 10198.8,
+          "z": 104
+        },
+        {
+          "x": 5024,
+          "y": 10188,
+          "z": 104
+        },
+        {
+          "x": 5024,
+          "y": 10038.775609756098,
+          "z": 104
+        },
+        {
+          "x": 5034.8,
+          "y": 10027.975609756097,
+          "z": 104
+        },
+        {
+          "x": 5043,
+          "y": 10027.975609756097,
+          "z": 104
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 57.30000000000018,
+        "offsetY": 81.28301886792542,
+        "textHeight": 0.9
+      },
+      "bulges": [
+        0,
+        0,
+        0.41421356237309503,
+        0,
+        0.41421356237309503,
+        0,
+        0.41421356237309503,
+        0,
+        0.41421356237309503,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "contour-front-5",
+      "kind": "contour",
+      "name": "FG 103.50",
+      "layer": "FG-CONTOURS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5067,
+          "y": 10020.414634146342,
+          "z": 103.5
+        },
+        {
+          "x": 5080,
+          "y": 10021.414864242983,
+          "z": 103.5
+        },
+        {
+          "x": 5091,
+          "y": 10022.415094339622,
+          "z": 103.5
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "contour-5",
+      "kind": "contour",
+      "name": "FG 103.50",
+      "layer": "FG-CONTOURS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5096,
+          "y": 10022.415094339622,
+          "z": 103.5
+        },
+        {
+          "x": 5112,
+          "y": 10020.414634146342,
+          "z": 103.5
+        },
+        {
+          "x": 5144,
+          "y": 10020.414634146342,
+          "z": 103.5
+        },
+        {
+          "x": 5155.5,
+          "y": 10031.914634146342,
+          "z": 103.5
+        },
+        {
+          "x": 5155.5,
+          "y": 10189.5,
+          "z": 103.5
+        },
+        {
+          "x": 5144,
+          "y": 10201,
+          "z": 103.5
+        },
+        {
+          "x": 5033,
+          "y": 10201,
+          "z": 103.5
+        },
+        {
+          "x": 5021.5,
+          "y": 10189.5,
+          "z": 103.5
+        },
+        {
+          "x": 5021.5,
+          "y": 10031.914634146342,
+          "z": 103.5
+        },
+        {
+          "x": 5033,
+          "y": 10020.414634146342,
+          "z": 103.5
+        },
+        {
+          "x": 5043,
+          "y": 10020.414634146342,
+          "z": 103.5
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 60.80000000000018,
+        "offsetY": 98.58490566037835,
+        "textHeight": 0.9
+      },
+      "bulges": [
+        0,
+        0,
+        0.41421356237309503,
+        0,
+        0.41421356237309503,
+        0,
+        0.41421356237309503,
+        0,
+        0.41421356237309503,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "contour-front-6",
+      "kind": "contour",
+      "name": "FG 103.00",
+      "layer": "FG-CONTOURS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5067,
+          "y": 10012.853658536585,
+          "z": 103
+        },
+        {
+          "x": 5080,
+          "y": 10013.483433041878,
+          "z": 103
+        },
+        {
+          "x": 5091,
+          "y": 10014.11320754717,
+          "z": 103
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 11,
+        "offsetY": -1,
+        "textHeight": 0.85
+      }
+    },
+    {
+      "id": "contour-6",
+      "kind": "contour",
+      "name": "FG 103.00",
+      "layer": "FG-CONTOURS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5096,
+          "y": 10014.11320754717,
+          "z": 103
+        },
+        {
+          "x": 5112,
+          "y": 10012.853658536585,
+          "z": 103
+        },
+        {
+          "x": 5146.8,
+          "y": 10012.853658536585,
+          "z": 103
+        },
+        {
+          "x": 5159,
+          "y": 10025.053658536584,
+          "z": 103
+        },
+        {
+          "x": 5159,
+          "y": 10191,
+          "z": 103
+        },
+        {
+          "x": 5146.8,
+          "y": 10203.2,
+          "z": 103
+        },
+        {
+          "x": 5031.2,
+          "y": 10203.2,
+          "z": 103
+        },
+        {
+          "x": 5019,
+          "y": 10191,
+          "z": 103
+        },
+        {
+          "x": 5019,
+          "y": 10025.053658536584,
+          "z": 103
+        },
+        {
+          "x": 5031.2,
+          "y": 10012.853658536585,
+          "z": 103
+        },
+        {
+          "x": 5043,
+          "y": 10012.853658536585,
+          "z": 103
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 64.30000000000018,
+        "offsetY": 115.88679245282947,
+        "textHeight": 0.9
+      },
+      "bulges": [
+        0,
+        0,
+        0.41421356237309503,
+        0,
+        0.41421356237309503,
+        0,
+        0.41421356237309503,
+        0,
+        0.41421356237309503,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "contour-front-7",
+      "kind": "contour",
+      "name": "FG 102.50",
+      "layer": "FG-CONTOURS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5069.235772357723,
+          "y": 10005.292682926829,
+          "z": 102.5
+        },
+        {
+          "x": 5080,
+          "y": 10005.552001840773,
+          "z": 102.5
+        },
+        {
+          "x": 5091,
+          "y": 10005.811320754718,
+          "z": 102.5
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "contour-7",
+      "kind": "contour",
+      "name": "FG 102.50",
+      "layer": "FG-CONTOURS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5096,
+          "y": 10005.811320754718,
+          "z": 102.5
+        },
+        {
+          "x": 5112,
+          "y": 10005.292682926829,
+          "z": 102.5
+        },
+        {
+          "x": 5149.6,
+          "y": 10005.292682926829,
+          "z": 102.5
+        },
+        {
+          "x": 5162.5,
+          "y": 10018.192682926829,
+          "z": 102.5
+        },
+        {
+          "x": 5162.5,
+          "y": 10192.5,
+          "z": 102.5
+        },
+        {
+          "x": 5149.6,
+          "y": 10205.4,
+          "z": 102.5
+        },
+        {
+          "x": 5029.4,
+          "y": 10205.4,
+          "z": 102.5
+        },
+        {
+          "x": 5016.5,
+          "y": 10192.5,
+          "z": 102.5
+        },
+        {
+          "x": 5016.5,
+          "y": 10018.192682926829,
+          "z": 102.5
+        },
+        {
+          "x": 5029.4,
+          "y": 10005.292682926829,
+          "z": 102.5
+        },
+        {
+          "x": 5040.764227642277,
+          "y": 10005.292682926829,
+          "z": 102.5
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 67.80000000000018,
+        "offsetY": 133.1886792452824,
+        "textHeight": 0.9
+      },
+      "bulges": [
+        0,
+        0,
+        0.41421356237309503,
+        0,
+        0.41421356237309503,
+        0,
+        0.41421356237309503,
+        0,
+        0.41421356237309503,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "west-swale",
+      "kind": "polyline",
+      "name": "West yard swale",
+      "layer": "DRAINAGE",
+      "closed": false,
+      "points": [
+        {
+          "x": 5021,
+          "y": 10195,
+          "z": 103.9
+        },
+        {
+          "x": 5021,
+          "y": 10150,
+          "z": 103.45
+        },
+        {
+          "x": 5021,
+          "y": 10090,
+          "z": 102.85
+        },
+        {
+          "x": 5021,
+          "y": 10020,
+          "z": 102.15
+        },
+        {
+          "x": 5021,
+          "y": 10007,
+          "z": 102.02
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "east-swale",
+      "kind": "polyline",
+      "name": "East yard swale",
+      "layer": "DRAINAGE",
+      "closed": false,
+      "points": [
+        {
+          "x": 5177,
+          "y": 10199,
+          "z": 103.7
+        },
+        {
+          "x": 5177,
+          "y": 10145,
+          "z": 103.16
+        },
+        {
+          "x": 5177,
+          "y": 10075,
+          "z": 102.46
+        },
+        {
+          "x": 5176,
+          "y": 10008,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "rain-garden",
+      "kind": "polyline",
+      "name": "RAIN GARDEN",
+      "layer": "LANDSCAPE",
+      "closed": true,
+      "points": [
+        {
+          "x": 5164,
+          "y": 10172,
+          "z": 103.5
+        },
+        {
+          "x": 5169,
+          "y": 10167,
+          "z": 103.5
+        },
+        {
+          "x": 5174,
+          "y": 10172,
+          "z": 103.5
+        },
+        {
+          "x": 5169,
+          "y": 10177,
+          "z": 103.5
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": -14,
+        "offsetY": 12,
+        "textHeight": 1
+      },
+      "bulges": [
+        0.41421356237309503,
+        0.41421356237309503,
+        0.41421356237309503,
+        0.41421356237309503
+      ]
+    },
+    {
+      "id": "rain-garden-low-ring",
+      "kind": "polyline",
+      "name": "Basin bottom",
+      "layer": "LANDSCAPE",
+      "closed": true,
+      "points": [
+        {
+          "x": 5166,
+          "y": 10172,
+          "z": 103
+        },
+        {
+          "x": 5169,
+          "y": 10169,
+          "z": 103
+        },
+        {
+          "x": 5172,
+          "y": 10172,
+          "z": 103
+        },
+        {
+          "x": 5169,
+          "y": 10175,
+          "z": 103
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      },
+      "bulges": [
+        0.41421356237309503,
+        0.41421356237309503,
+        0.41421356237309503,
+        0.41421356237309503
+      ]
+    },
+    {
+      "id": "basin-outlet",
+      "kind": "polyline",
+      "name": "Basin overflow",
+      "layer": "DRAINAGE",
+      "closed": false,
+      "points": [
+        {
+          "x": 5174,
+          "y": 10172,
+          "z": 103.5
+        },
+        {
+          "x": 5177,
+          "y": 10165,
+          "z": 103.36
+        },
+        {
+          "x": 5177,
+          "y": 10145,
+          "z": 103.16
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "tree-1",
+      "kind": "polyline",
+      "name": "Tree T1",
+      "layer": "LANDSCAPE",
+      "closed": true,
+      "points": [
+        {
+          "x": 5023,
+          "y": 10174,
+          "z": 104
+        },
+        {
+          "x": 5028,
+          "y": 10169,
+          "z": 104
+        },
+        {
+          "x": 5033,
+          "y": 10174,
+          "z": 104
+        },
+        {
+          "x": 5028,
+          "y": 10179,
+          "z": 104
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      },
+      "bulges": [
+        0.41421356237309503,
+        0.41421356237309503,
+        0.41421356237309503,
+        0.41421356237309503
+      ]
+    },
+    {
+      "id": "tree-cross-x-1",
+      "kind": "polyline",
+      "name": "Tree trunk",
+      "layer": "LANDSCAPE",
+      "closed": false,
+      "points": [
+        {
+          "x": 5027,
+          "y": 10174,
+          "z": 104
+        },
+        {
+          "x": 5029,
+          "y": 10174,
+          "z": 104
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "tree-cross-y-1",
+      "kind": "polyline",
+      "name": "Tree trunk",
+      "layer": "LANDSCAPE",
+      "closed": false,
+      "points": [
+        {
+          "x": 5028,
+          "y": 10173,
+          "z": 104
+        },
+        {
+          "x": 5028,
+          "y": 10175,
+          "z": 104
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "tree-2",
+      "kind": "polyline",
+      "name": "Tree T2",
+      "layer": "LANDSCAPE",
+      "closed": true,
+      "points": [
+        {
+          "x": 5026,
+          "y": 10124,
+          "z": 104
+        },
+        {
+          "x": 5030,
+          "y": 10120,
+          "z": 104
+        },
+        {
+          "x": 5034,
+          "y": 10124,
+          "z": 104
+        },
+        {
+          "x": 5030,
+          "y": 10128,
+          "z": 104
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      },
+      "bulges": [
+        0.41421356237309503,
+        0.41421356237309503,
+        0.41421356237309503,
+        0.41421356237309503
+      ]
+    },
+    {
+      "id": "tree-cross-x-2",
+      "kind": "polyline",
+      "name": "Tree trunk",
+      "layer": "LANDSCAPE",
+      "closed": false,
+      "points": [
+        {
+          "x": 5029,
+          "y": 10124,
+          "z": 104
+        },
+        {
+          "x": 5031,
+          "y": 10124,
+          "z": 104
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "tree-cross-y-2",
+      "kind": "polyline",
+      "name": "Tree trunk",
+      "layer": "LANDSCAPE",
+      "closed": false,
+      "points": [
+        {
+          "x": 5030,
+          "y": 10123,
+          "z": 104
+        },
+        {
+          "x": 5030,
+          "y": 10125,
+          "z": 104
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "tree-3",
+      "kind": "polyline",
+      "name": "Tree T3",
+      "layer": "LANDSCAPE",
+      "closed": true,
+      "points": [
+        {
+          "x": 5147,
+          "y": 10070,
+          "z": 104
+        },
+        {
+          "x": 5152,
+          "y": 10065,
+          "z": 104
+        },
+        {
+          "x": 5157,
+          "y": 10070,
+          "z": 104
+        },
+        {
+          "x": 5152,
+          "y": 10075,
+          "z": 104
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      },
+      "bulges": [
+        0.41421356237309503,
+        0.41421356237309503,
+        0.41421356237309503,
+        0.41421356237309503
+      ]
+    },
+    {
+      "id": "tree-cross-x-3",
+      "kind": "polyline",
+      "name": "Tree trunk",
+      "layer": "LANDSCAPE",
+      "closed": false,
+      "points": [
+        {
+          "x": 5151,
+          "y": 10070,
+          "z": 104
+        },
+        {
+          "x": 5153,
+          "y": 10070,
+          "z": 104
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "tree-cross-y-3",
+      "kind": "polyline",
+      "name": "Tree trunk",
+      "layer": "LANDSCAPE",
+      "closed": false,
+      "points": [
+        {
+          "x": 5152,
+          "y": 10069,
+          "z": 104
+        },
+        {
+          "x": 5152,
+          "y": 10071,
+          "z": 104
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "tree-4",
+      "kind": "polyline",
+      "name": "Tree T4",
+      "layer": "LANDSCAPE",
+      "closed": true,
+      "points": [
+        {
+          "x": 5144,
+          "y": 10035,
+          "z": 104
+        },
+        {
+          "x": 5148,
+          "y": 10031,
+          "z": 104
+        },
+        {
+          "x": 5152,
+          "y": 10035,
+          "z": 104
+        },
+        {
+          "x": 5148,
+          "y": 10039,
+          "z": 104
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      },
+      "bulges": [
+        0.41421356237309503,
+        0.41421356237309503,
+        0.41421356237309503,
+        0.41421356237309503
+      ]
+    },
+    {
+      "id": "tree-cross-x-4",
+      "kind": "polyline",
+      "name": "Tree trunk",
+      "layer": "LANDSCAPE",
+      "closed": false,
+      "points": [
+        {
+          "x": 5147,
+          "y": 10035,
+          "z": 104
+        },
+        {
+          "x": 5149,
+          "y": 10035,
+          "z": 104
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "tree-cross-y-4",
+      "kind": "polyline",
+      "name": "Tree trunk",
+      "layer": "LANDSCAPE",
+      "closed": false,
+      "points": [
+        {
+          "x": 5148,
+          "y": 10034,
+          "z": 104
+        },
+        {
+          "x": 5148,
+          "y": 10036,
+          "z": 104
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "tree-5",
+      "kind": "polyline",
+      "name": "Tree T5",
+      "layer": "LANDSCAPE",
+      "closed": true,
+      "points": [
+        {
+          "x": 5043,
+          "y": 10202,
+          "z": 104
+        },
+        {
+          "x": 5048,
+          "y": 10197,
+          "z": 104
+        },
+        {
+          "x": 5053,
+          "y": 10202,
+          "z": 104
+        },
+        {
+          "x": 5048,
+          "y": 10207,
+          "z": 104
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      },
+      "bulges": [
+        0.41421356237309503,
+        0.41421356237309503,
+        0.41421356237309503,
+        0.41421356237309503
+      ]
+    },
+    {
+      "id": "tree-cross-x-5",
+      "kind": "polyline",
+      "name": "Tree trunk",
+      "layer": "LANDSCAPE",
+      "closed": false,
+      "points": [
+        {
+          "x": 5047,
+          "y": 10202,
+          "z": 104
+        },
+        {
+          "x": 5049,
+          "y": 10202,
+          "z": 104
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "tree-cross-y-5",
+      "kind": "polyline",
+      "name": "Tree trunk",
+      "layer": "LANDSCAPE",
+      "closed": false,
+      "points": [
+        {
+          "x": 5048,
+          "y": 10201,
+          "z": 104
+        },
+        {
+          "x": 5048,
+          "y": 10203,
+          "z": 104
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "tree-6",
+      "kind": "polyline",
+      "name": "Tree T6",
+      "layer": "LANDSCAPE",
+      "closed": true,
+      "points": [
+        {
+          "x": 5126,
+          "y": 10206,
+          "z": 104
+        },
+        {
+          "x": 5130,
+          "y": 10202,
+          "z": 104
+        },
+        {
+          "x": 5134,
+          "y": 10206,
+          "z": 104
+        },
+        {
+          "x": 5130,
+          "y": 10210,
+          "z": 104
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      },
+      "bulges": [
+        0.41421356237309503,
+        0.41421356237309503,
+        0.41421356237309503,
+        0.41421356237309503
+      ]
+    },
+    {
+      "id": "tree-cross-x-6",
+      "kind": "polyline",
+      "name": "Tree trunk",
+      "layer": "LANDSCAPE",
+      "closed": false,
+      "points": [
+        {
+          "x": 5129,
+          "y": 10206,
+          "z": 104
+        },
+        {
+          "x": 5131,
+          "y": 10206,
+          "z": 104
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "tree-cross-y-6",
+      "kind": "polyline",
+      "name": "Tree trunk",
+      "layer": "LANDSCAPE",
+      "closed": false,
+      "points": [
+        {
+          "x": 5130,
+          "y": 10205,
+          "z": 104
+        },
+        {
+          "x": 5130,
+          "y": 10207,
+          "z": 104
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "ffe",
+      "kind": "point",
+      "name": "FFE",
+      "layer": "FG-SPOTS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5096,
+          "y": 10126,
+          "z": 106.75
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": -7,
+        "offsetY": -4,
+        "textHeight": 0.85
+      }
+    },
+    {
+      "id": "garage-slab",
+      "kind": "point",
+      "name": "SLAB",
+      "layer": "FG-SPOTS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5054,
+          "y": 10080,
+          "z": 106.25
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": -9,
+        "offsetY": -3,
+        "textHeight": 0.85
+      }
+    },
+    {
+      "id": "threshold",
+      "kind": "point",
+      "name": "TH",
+      "layer": "FG-SPOTS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5096,
+          "y": 10082,
+          "z": 106.5
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 2,
+        "offsetY": 4,
+        "textHeight": 0.85
+      }
+    },
+    {
+      "id": "drive-tie",
+      "kind": "point",
+      "name": "TIE",
+      "layer": "FG-SPOTS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5055,
+          "y": 10000,
+          "z": 102.15
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": -2,
+        "offsetY": -9,
+        "textHeight": 0.85
+      }
+    },
+    {
+      "id": "drive-mid",
+      "kind": "point",
+      "name": "CL",
+      "layer": "FG-SPOTS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5055,
+          "y": 10031.756097560976,
+          "z": 104.25
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": -11,
+        "offsetY": 2,
+        "textHeight": 0.85
+      }
+    },
+    {
+      "id": "pad-ne",
+      "kind": "point",
+      "name": "FG",
+      "layer": "FG-SPOTS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5134,
+          "y": 10146,
+          "z": 106
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 3,
+        "offsetY": 1,
+        "textHeight": 0.85
+      }
+    },
+    {
+      "id": "pad-nw",
+      "kind": "point",
+      "name": "FG",
+      "layer": "FG-SPOTS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5063,
+          "y": 10146,
+          "z": 106
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": -14,
+        "offsetY": 1,
+        "textHeight": 0.85
+      }
+    },
+    {
+      "id": "pad-se",
+      "kind": "point",
+      "name": "FG",
+      "layer": "FG-SPOTS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5114,
+          "y": 10079,
+          "z": 106
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 1,
+        "offsetY": -4,
+        "textHeight": 0.85
+      }
+    },
+    {
+      "id": "pad-sw",
+      "kind": "point",
+      "name": "FG",
+      "layer": "FG-SPOTS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5037,
+          "y": 10061,
+          "z": 106
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": -14,
+        "offsetY": 0,
+        "textHeight": 0.85
+      }
+    },
+    {
+      "id": "patio-level",
+      "kind": "point",
+      "name": "PATIO",
+      "layer": "FG-SPOTS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5102,
+          "y": 10179,
+          "z": 106.25
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": -11,
+        "offsetY": 1,
+        "textHeight": 0.85
+      }
+    },
+    {
+      "id": "basin-low",
+      "kind": "point",
+      "name": "LOW",
+      "layer": "FG-SPOTS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5169,
+          "y": 10172,
+          "z": 103
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": -10,
+        "offsetY": -3,
+        "textHeight": 0.85
+      }
+    },
+    {
+      "id": "basin-rim",
+      "kind": "point",
+      "name": "RIM",
+      "layer": "FG-SPOTS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5174,
+          "y": 10172,
+          "z": 103.5
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 3,
+        "offsetY": 1,
+        "textHeight": 0.85
+      }
+    },
+    {
+      "id": "west-low",
+      "kind": "point",
+      "name": "INV",
+      "layer": "FG-SPOTS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5021,
+          "y": 10007,
+          "z": 102.02
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": -13,
+        "offsetY": -1,
+        "textHeight": 0.85
+      }
+    },
+    {
+      "id": "east-outlet",
+      "kind": "point",
+      "name": "OUT",
+      "layer": "FG-SPOTS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5176,
+          "y": 10008,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 5,
+        "offsetY": 1,
+        "textHeight": 0.85
+      }
+    },
+    {
+      "id": "west-rear",
+      "kind": "point",
+      "name": "INV",
+      "layer": "FG-SPOTS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5021,
+          "y": 10195,
+          "z": 103.9
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": -14,
+        "offsetY": 2,
+        "textHeight": 0.85
+      }
+    },
+    {
+      "id": "east-rear",
+      "kind": "point",
+      "name": "INV",
+      "layer": "FG-SPOTS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5177,
+          "y": 10199,
+          "z": 103.7
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 3,
+        "offsetY": 3,
+        "textHeight": 0.85
+      }
+    },
+    {
+      "id": "sheet-frame",
+      "kind": "polyline",
+      "name": "Drawing frame",
+      "layer": "SHEET",
+      "closed": true,
+      "points": [
+        {
+          "x": 4957,
+          "y": 9957,
+          "z": 102
+        },
+        {
+          "x": 5281,
+          "y": 9957,
+          "z": 102
+        },
+        {
+          "x": 5281,
+          "y": 10256,
+          "z": 102
+        },
+        {
+          "x": 4957,
+          "y": 10256,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "textHeight": 1
+      }
+    },
+    {
+      "id": "title",
+      "kind": "polyline",
+      "name": "CEDAR RIDGE / LOT 07",
+      "layer": "SHEET",
+      "closed": false,
+      "points": [
+        {
+          "x": 4970,
+          "y": 10244,
+          "z": 102
+        },
+        {
+          "x": 4970.05,
+          "y": 10244,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 0,
+        "offsetY": 1,
+        "textHeight": 3.4
+      }
+    },
+    {
+      "id": "subtitle",
+      "kind": "polyline",
+      "name": "RESIDENTIAL GRADING STUDY",
+      "layer": "SHEET",
+      "closed": false,
+      "points": [
+        {
+          "x": 4970,
+          "y": 10236,
+          "z": 102
+        },
+        {
+          "x": 4970.05,
+          "y": 10236,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 0,
+        "offsetY": 1,
+        "textHeight": 1.7
+      }
+    },
+    {
+      "id": "sheet-number",
+      "kind": "polyline",
+      "name": "G-101",
+      "layer": "SHEET",
+      "closed": false,
+      "points": [
+        {
+          "x": 5240,
+          "y": 10244,
+          "z": 102
+        },
+        {
+          "x": 5240.05,
+          "y": 10244,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 0,
+        "offsetY": 1,
+        "textHeight": 3.4
+      }
+    },
+    {
+      "id": "sheet-meta",
+      "kind": "polyline",
+      "name": "FEET | LOCAL GRID | 11 DEC 2026",
+      "layer": "SHEET",
+      "closed": false,
+      "points": [
+        {
+          "x": 4970,
+          "y": 9960,
+          "z": 102
+        },
+        {
+          "x": 4970.05,
+          "y": 9960,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 0,
+        "offsetY": 1,
+        "textHeight": 1.1
+      }
+    },
+    {
+      "id": "legend-title",
+      "kind": "polyline",
+      "name": "DRAWING KEY",
+      "layer": "LEGEND",
+      "closed": false,
+      "points": [
+        {
+          "x": 5202,
+          "y": 10214,
+          "z": 102
+        },
+        {
+          "x": 5202.05,
+          "y": 10214,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 0,
+        "offsetY": 1,
+        "textHeight": 1.9
+      }
+    },
+    {
+      "id": "legend-0",
+      "kind": "polyline",
+      "name": "Property / survey",
+      "layer": "PROPERTY",
+      "closed": false,
+      "points": [
+        {
+          "x": 5202,
+          "y": 10201,
+          "z": 102
+        },
+        {
+          "x": 5212,
+          "y": 10201,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 15,
+        "offsetY": -1,
+        "textHeight": 1.05
+      }
+    },
+    {
+      "id": "legend-1",
+      "kind": "polyline",
+      "name": "Existing ground",
+      "layer": "EG-CONTOURS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5202,
+          "y": 10191,
+          "z": 102
+        },
+        {
+          "x": 5212,
+          "y": 10191,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 15,
+        "offsetY": -1,
+        "textHeight": 1.05
+      }
+    },
+    {
+      "id": "legend-2",
+      "kind": "polyline",
+      "name": "House / structures",
+      "layer": "HOUSE",
+      "closed": false,
+      "points": [
+        {
+          "x": 5202,
+          "y": 10181,
+          "z": 102
+        },
+        {
+          "x": 5212,
+          "y": 10181,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 15,
+        "offsetY": -1,
+        "textHeight": 1.05
+      }
+    },
+    {
+      "id": "legend-3",
+      "kind": "polyline",
+      "name": "Paving / walks",
+      "layer": "DRIVEWAY",
+      "closed": false,
+      "points": [
+        {
+          "x": 5202,
+          "y": 10171,
+          "z": 102
+        },
+        {
+          "x": 5212,
+          "y": 10171,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 15,
+        "offsetY": -1,
+        "textHeight": 1.05
+      }
+    },
+    {
+      "id": "legend-4",
+      "kind": "polyline",
+      "name": "Proposed contours",
+      "layer": "FG-CONTOURS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5202,
+          "y": 10161,
+          "z": 102
+        },
+        {
+          "x": 5212,
+          "y": 10161,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 15,
+        "offsetY": -1,
+        "textHeight": 1.05
+      }
+    },
+    {
+      "id": "legend-5",
+      "kind": "polyline",
+      "name": "Drainage controls",
+      "layer": "DRAINAGE",
+      "closed": false,
+      "points": [
+        {
+          "x": 5202,
+          "y": 10151,
+          "z": 102
+        },
+        {
+          "x": 5212,
+          "y": 10151,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 15,
+        "offsetY": -1,
+        "textHeight": 1.05
+      }
+    },
+    {
+      "id": "legend-6",
+      "kind": "polyline",
+      "name": "Spot elevations",
+      "layer": "FG-SPOTS",
+      "closed": false,
+      "points": [
+        {
+          "x": 5202,
+          "y": 10141,
+          "z": 102
+        },
+        {
+          "x": 5212,
+          "y": 10141,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 15,
+        "offsetY": -1,
+        "textHeight": 1.05
+      }
+    },
+    {
+      "id": "note-0",
+      "kind": "polyline",
+      "name": "DESIGN CONTROLS",
+      "layer": "LEGEND",
+      "closed": false,
+      "points": [
+        {
+          "x": 5202,
+          "y": 10118,
+          "z": 102
+        },
+        {
+          "x": 5202.05,
+          "y": 10118,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 0,
+        "offsetY": 1,
+        "textHeight": 1.5
+      }
+    },
+    {
+      "id": "note-1",
+      "kind": "polyline",
+      "name": "FFE 106.75 / SLAB 106.25",
+      "layer": "LEGEND",
+      "closed": false,
+      "points": [
+        {
+          "x": 5202,
+          "y": 10110,
+          "z": 102
+        },
+        {
+          "x": 5202.05,
+          "y": 10110,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 0,
+        "offsetY": 1,
+        "textHeight": 0.95
+      }
+    },
+    {
+      "id": "note-2",
+      "kind": "polyline",
+      "name": "BM-01 = 102.00 FT",
+      "layer": "LEGEND",
+      "closed": false,
+      "points": [
+        {
+          "x": 5202,
+          "y": 10102,
+          "z": 102
+        },
+        {
+          "x": 5202.05,
+          "y": 10102,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 0,
+        "offsetY": 1,
+        "textHeight": 0.95
+      }
+    },
+    {
+      "id": "note-3",
+      "kind": "polyline",
+      "name": "CONTOURS EVERY 0.50 FT",
+      "layer": "LEGEND",
+      "closed": false,
+      "points": [
+        {
+          "x": 5202,
+          "y": 10094,
+          "z": 102
+        },
+        {
+          "x": 5202.05,
+          "y": 10094,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 0,
+        "offsetY": 1,
+        "textHeight": 0.95
+      }
+    },
+    {
+      "id": "note-4",
+      "kind": "polyline",
+      "name": "MAJOR EVERY 1.00 FT",
+      "layer": "LEGEND",
+      "closed": false,
+      "points": [
+        {
+          "x": 5202,
+          "y": 10086,
+          "z": 102
+        },
+        {
+          "x": 5202.05,
+          "y": 10086,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 0,
+        "offsetY": 1,
+        "textHeight": 0.95
+      }
+    },
+    {
+      "id": "note-5",
+      "kind": "polyline",
+      "name": "Drive grades use XY run",
+      "layer": "LEGEND",
+      "closed": false,
+      "points": [
+        {
+          "x": 5202,
+          "y": 10078,
+          "z": 102
+        },
+        {
+          "x": 5202.05,
+          "y": 10078,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 0,
+        "offsetY": 1,
+        "textHeight": 0.95
+      }
+    },
+    {
+      "id": "note-6",
+      "kind": "polyline",
+      "name": "Survey sources are locked",
+      "layer": "LEGEND",
+      "closed": false,
+      "points": [
+        {
+          "x": 5202,
+          "y": 10070,
+          "z": 102
+        },
+        {
+          "x": 5202.05,
+          "y": 10070,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 0,
+        "offsetY": 1,
+        "textHeight": 0.95
+      }
+    },
+    {
+      "id": "note-7",
+      "kind": "polyline",
+      "name": "Notes update with controls",
+      "layer": "LEGEND",
+      "closed": false,
+      "points": [
+        {
+          "x": 5202,
+          "y": 10062,
+          "z": 102
+        },
+        {
+          "x": 5202.05,
+          "y": 10062,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 0,
+        "offsetY": 1,
+        "textHeight": 0.95
+      }
+    },
+    {
+      "id": "note-8",
+      "kind": "polyline",
+      "name": "SYNTHETIC STUDY",
+      "layer": "LEGEND",
+      "closed": false,
+      "points": [
+        {
+          "x": 5202,
+          "y": 10054,
+          "z": 102
+        },
+        {
+          "x": 5202.05,
+          "y": 10054,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 0,
+        "offsetY": 1,
+        "textHeight": 0.95
+      }
+    },
+    {
+      "id": "note-9",
+      "kind": "polyline",
+      "name": "Manual grading linework",
+      "layer": "LEGEND",
+      "closed": false,
+      "points": [
+        {
+          "x": 5202,
+          "y": 10046,
+          "z": 102
+        },
+        {
+          "x": 5202.05,
+          "y": 10046,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 0,
+        "offsetY": 1,
+        "textHeight": 0.95
+      }
+    },
+    {
+      "id": "note-10",
+      "kind": "polyline",
+      "name": "No computed terrain",
+      "layer": "LEGEND",
+      "closed": false,
+      "points": [
+        {
+          "x": 5202,
+          "y": 10038,
+          "z": 102
+        },
+        {
+          "x": 5202.05,
+          "y": 10038,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 0,
+        "offsetY": 1,
+        "textHeight": 0.95
+      }
+    },
+    {
+      "id": "note-11",
+      "kind": "polyline",
+      "name": "Civil 3D receiving pending",
+      "layer": "LEGEND",
+      "closed": false,
+      "points": [
+        {
+          "x": 5202,
+          "y": 10030,
+          "z": 102
+        },
+        {
+          "x": 5202.05,
+          "y": 10030,
+          "z": 102
+        }
+      ],
+      "label": {
+        "visible": true,
+        "offsetX": 0,
+        "offsetY": 1,
+        "textHeight": 0.95
+      }
+    }
+  ],
+  "references": [
+    {
+      "id": "cedar-survey",
+      "fileName": "cedar-ridge-survey.csv",
+      "contentBase64": "TnVtYmVyLEVhc3RpbmcsTm9ydGhpbmcsRWxldmF0aW9uLERlc2NyaXB0aW9uCjEsNTAwMCwxMDAxMiwxMDIuMTAsUEMgU1cKMiw1MDEyLDEwMDAwLDEwMi4xNSxQQyBGUk9OVAozLDUxODAsMTAwMDAsMTAyLjEwLFBDIFNFCjQsNTE4MCwxMDIyMCwxMDMuMDAsUEMgTkUKNSw1MDAwLDEwMjIwLDEwMy4yMCxQQyBOVwo2LDUxNzYsMTAwMDgsMTAyLjAwLE9VVExFVAo3LDQ5ODYsMTAwMzAsMTAyLjAwLEJNLTAxCjgsNTA1NSwxMDAwMCwxMDIuMTUsRFJJVkUgVElFCg==",
+      "sha256": "479842a0813c9b4ea7b3c8602c2c65e0ce53f22e52651ca47ed985e4b8853ea9",
+      "format": "points",
+      "units": "feet",
+      "importedAt": "2026-12-11T12:00:00.000Z",
+      "visible": true,
+      "includeInExport": true,
+      "entities": [
+        {
+          "id": "cedar-survey-1",
+          "kind": "point",
+          "name": "PC SW",
+          "layer": "SURVEY-POINTS",
+          "closed": false,
+          "points": [
+            {
+              "x": 5000,
+              "y": 10012,
+              "z": 102.1
+            }
+          ],
+          "label": {
+            "visible": true,
+            "offsetX": 2,
+            "offsetY": 2,
+            "textHeight": 0.75
+          }
+        },
+        {
+          "id": "cedar-survey-2",
+          "kind": "point",
+          "name": "PC FRONT",
+          "layer": "SURVEY-POINTS",
+          "closed": false,
+          "points": [
+            {
+              "x": 5012,
+              "y": 10000,
+              "z": 102.15
+            }
+          ],
+          "label": {
+            "visible": true,
+            "offsetX": 2,
+            "offsetY": 2,
+            "textHeight": 0.75
+          }
+        },
+        {
+          "id": "cedar-survey-3",
+          "kind": "point",
+          "name": "PC SE",
+          "layer": "SURVEY-POINTS",
+          "closed": false,
+          "points": [
+            {
+              "x": 5180,
+              "y": 10000,
+              "z": 102.1
+            }
+          ],
+          "label": {
+            "visible": true,
+            "offsetX": 2,
+            "offsetY": 2,
+            "textHeight": 0.75
+          }
+        },
+        {
+          "id": "cedar-survey-4",
+          "kind": "point",
+          "name": "PC NE",
+          "layer": "SURVEY-POINTS",
+          "closed": false,
+          "points": [
+            {
+              "x": 5180,
+              "y": 10220,
+              "z": 103
+            }
+          ],
+          "label": {
+            "visible": true,
+            "offsetX": 2,
+            "offsetY": 2,
+            "textHeight": 0.75
+          }
+        },
+        {
+          "id": "cedar-survey-5",
+          "kind": "point",
+          "name": "PC NW",
+          "layer": "SURVEY-POINTS",
+          "closed": false,
+          "points": [
+            {
+              "x": 5000,
+              "y": 10220,
+              "z": 103.2
+            }
+          ],
+          "label": {
+            "visible": true,
+            "offsetX": 2,
+            "offsetY": 2,
+            "textHeight": 0.75
+          }
+        },
+        {
+          "id": "cedar-survey-6",
+          "kind": "point",
+          "name": "OUTLET",
+          "layer": "SURVEY-POINTS",
+          "closed": false,
+          "points": [
+            {
+              "x": 5176,
+              "y": 10008,
+              "z": 102
+            }
+          ],
+          "label": {
+            "visible": true,
+            "offsetX": 2,
+            "offsetY": 2,
+            "textHeight": 0.75
+          }
+        },
+        {
+          "id": "cedar-survey-7",
+          "kind": "point",
+          "name": "BM-01",
+          "layer": "SURVEY-POINTS",
+          "closed": false,
+          "points": [
+            {
+              "x": 4986,
+              "y": 10030,
+              "z": 102
+            }
+          ],
+          "label": {
+            "visible": true,
+            "offsetX": 2,
+            "offsetY": 2,
+            "textHeight": 0.75
+          }
+        },
+        {
+          "id": "cedar-survey-8",
+          "kind": "point",
+          "name": "DRIVE TIE",
+          "layer": "SURVEY-POINTS",
+          "closed": false,
+          "points": [
+            {
+              "x": 5055,
+              "y": 10000,
+              "z": 102.15
+            }
+          ],
+          "label": {
+            "visible": true,
+            "offsetX": 2,
+            "offsetY": 2,
+            "textHeight": 0.75
+          }
+        }
+      ],
+      "records": [
+        {
+          "entityId": "cedar-survey-1",
+          "record": "Line 2",
+          "pointNumber": "1",
+          "description": "PC SW"
+        },
+        {
+          "entityId": "cedar-survey-2",
+          "record": "Line 3",
+          "pointNumber": "2",
+          "description": "PC FRONT"
+        },
+        {
+          "entityId": "cedar-survey-3",
+          "record": "Line 4",
+          "pointNumber": "3",
+          "description": "PC SE"
+        },
+        {
+          "entityId": "cedar-survey-4",
+          "record": "Line 5",
+          "pointNumber": "4",
+          "description": "PC NE"
+        },
+        {
+          "entityId": "cedar-survey-5",
+          "record": "Line 6",
+          "pointNumber": "5",
+          "description": "PC NW"
+        },
+        {
+          "entityId": "cedar-survey-6",
+          "record": "Line 7",
+          "pointNumber": "6",
+          "description": "OUTLET"
+        },
+        {
+          "entityId": "cedar-survey-7",
+          "record": "Line 8",
+          "pointNumber": "7",
+          "description": "BM-01"
+        },
+        {
+          "entityId": "cedar-survey-8",
+          "record": "Line 9",
+          "pointNumber": "8",
+          "description": "DRIVE TIE"
+        }
+      ],
+      "issues": [],
+      "pointFormat": {
+        "delimiter": ",",
+        "header": true,
+        "columns": {
+          "pointNumber": 0,
+          "x": 1,
+          "y": 2,
+          "z": 3,
+          "description": 4
+        }
+      },
+      "alignment": {
+        "objectId": "cedar-survey-1",
+        "vertex": 0,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "cedar-existing",
+      "fileName": "cedar-ridge-existing.dxf",
+      "contentBase64": "MA0KU0VDVElPTg0KMg0KSEVBREVSDQo5DQokQUNBRFZFUg0KMQ0KQUMxMDI3DQo5DQokRFdHQ09ERVBBR0UNCjMNCkFOU0lfMTI1Mg0KOQ0KJEhBTkRTRUVEDQo1DQoxMTENCjkNCiRJTlNCQVNFDQoxMA0KMA0KMjANCjANCjMwDQowDQo5DQokRVhUTUlODQoxMA0KNTAwMA0KMjANCjEwMDE5DQozMA0KMTAyDQo5DQokRVhUTUFYDQoxMA0KNTE4MA0KMjANCjEwMTcxDQozMA0KMTAzLjUNCjkNCiRJTlNVTklUUw0KNzANCjINCjkNCiRNRUFTVVJFTUVOVA0KNzANCjANCjkNCiRMVU5JVFMNCjcwDQoyDQo5DQokTFVQUkVDDQo3MA0KNA0KOQ0KJFBETU9ERQ0KNzANCjM1DQo5DQokUERTSVpFDQo0MA0KLTINCjANCkVORFNFQw0KMA0KU0VDVElPTg0KMg0KQ0xBU1NFUw0KMA0KQ0xBU1MNCjENCkxBWU9VVA0KMg0KQWNEYkxheW91dA0KMw0KT2JqZWN0REJYIENsYXNzZXMNCjkwDQowDQo5MQ0KMg0KMjgwDQowDQoyODENCjANCjANCkVORFNFQw0KMA0KU0VDVElPTg0KMg0KVEFCTEVTDQowDQpUQUJMRQ0KMg0KVlBPUlQNCjUNCjENCjMzMA0KMA0KMTAwDQpBY0RiU3ltYm9sVGFibGUNCjcwDQoxDQowDQpWUE9SVA0KNQ0KMTAwDQozMzANCjENCjEwMA0KQWNEYlN5bWJvbFRhYmxlUmVjb3JkDQoxMDANCkFjRGJWaWV3cG9ydFRhYmxlUmVjb3JkDQoyDQoqQWN0aXZlDQo3MA0KMA0KMTANCjANCjIwDQowDQoxMQ0KMQ0KMjENCjENCjEyDQo1MDkwDQoyMg0KMTAwOTUNCjE2DQowDQoyNg0KMA0KMzYNCjENCjE3DQowDQoyNw0KMA0KMzcNCjANCjQwDQoyMTYNCjQxDQoxLjUNCjQyDQo1MA0KNDMNCjANCjQ0DQowDQo1MA0KMA0KNTENCjANCjcxDQowDQo3Mg0KMTAwDQo3Mw0KMQ0KNzQNCjMNCjc1DQowDQo3Ng0KMA0KNzcNCjANCjc4DQowDQowDQpFTkRUQUINCjANClRBQkxFDQoyDQpMVFlQRQ0KNQ0KMg0KMzMwDQowDQoxMDANCkFjRGJTeW1ib2xUYWJsZQ0KNzANCjMNCjANCkxUWVBFDQo1DQoxMDENCjMzMA0KMg0KMTAwDQpBY0RiU3ltYm9sVGFibGVSZWNvcmQNCjEwMA0KQWNEYkxpbmV0eXBlVGFibGVSZWNvcmQNCjINCkJ5QmxvY2sNCjcwDQowDQozDQoNCjcyDQo2NQ0KNzMNCjANCjQwDQowDQowDQpMVFlQRQ0KNQ0KMTAyDQozMzANCjINCjEwMA0KQWNEYlN5bWJvbFRhYmxlUmVjb3JkDQoxMDANCkFjRGJMaW5ldHlwZVRhYmxlUmVjb3JkDQoyDQpCeUxheWVyDQo3MA0KMA0KMw0KDQo3Mg0KNjUNCjczDQowDQo0MA0KMA0KMA0KTFRZUEUNCjUNCjEwMw0KMzMwDQoyDQoxMDANCkFjRGJTeW1ib2xUYWJsZVJlY29yZA0KMTAwDQpBY0RiTGluZXR5cGVUYWJsZVJlY29yZA0KMg0KQ29udGludW91cw0KNzANCjANCjMNCg0KNzINCjY1DQo3Mw0KMA0KNDANCjANCjANCkVORFRBQg0KMA0KVEFCTEUNCjINCkxBWUVSDQo1DQozDQozMzANCjANCjEwMA0KQWNEYlN5bWJvbFRhYmxlDQo3MA0KMg0KMA0KTEFZRVINCjUNCjEwNA0KMzMwDQozDQoxMDANCkFjRGJTeW1ib2xUYWJsZVJlY29yZA0KMTAwDQpBY0RiTGF5ZXJUYWJsZVJlY29yZA0KMg0KMA0KNzANCjANCjYyDQo3DQo2DQpDb250aW51b3VzDQozNzANCi0zDQowDQpMQVlFUg0KNQ0KMTA1DQozMzANCjMNCjEwMA0KQWNEYlN5bWJvbFRhYmxlUmVjb3JkDQoxMDANCkFjRGJMYXllclRhYmxlUmVjb3JkDQoyDQpFRy1DT05UT1VSUw0KNzANCjANCjYyDQo3DQo2DQpDb250aW51b3VzDQozNzANCi0zDQowDQpFTkRUQUINCjANClRBQkxFDQoyDQpTVFlMRQ0KNQ0KNA0KMzMwDQowDQoxMDANCkFjRGJTeW1ib2xUYWJsZQ0KNzANCjENCjANClNUWUxFDQo1DQoxMDYNCjMzMA0KNA0KMTAwDQpBY0RiU3ltYm9sVGFibGVSZWNvcmQNCjEwMA0KQWNEYlRleHRTdHlsZVRhYmxlUmVjb3JkDQoyDQpTdGFuZGFyZA0KNzANCjANCjQwDQowDQo0MQ0KMQ0KNTANCjANCjcxDQowDQo0Mg0KMC4yNQ0KMw0KdHh0DQo0DQoNCjANCkVORFRBQg0KMA0KVEFCTEUNCjINClZJRVcNCjUNCjUNCjMzMA0KMA0KMTAwDQpBY0RiU3ltYm9sVGFibGUNCjcwDQowDQowDQpFTkRUQUINCjANClRBQkxFDQoyDQpVQ1MNCjUNCjYNCjMzMA0KMA0KMTAwDQpBY0RiU3ltYm9sVGFibGUNCjcwDQowDQowDQpFTkRUQUINCjANClRBQkxFDQoyDQpBUFBJRA0KNQ0KNw0KMzMwDQowDQoxMDANCkFjRGJTeW1ib2xUYWJsZQ0KNzANCjINCjANCkFQUElEDQo1DQoxMDcNCjMzMA0KNw0KMTAwDQpBY0RiU3ltYm9sVGFibGVSZWNvcmQNCjEwMA0KQWNEYlJlZ0FwcFRhYmxlUmVjb3JkDQoyDQpBQ0FEDQo3MA0KMA0KMA0KQVBQSUQNCjUNCjEwOA0KMzMwDQo3DQoxMDANCkFjRGJTeW1ib2xUYWJsZVJlY29yZA0KMTAwDQpBY0RiUmVnQXBwVGFibGVSZWNvcmQNCjINCkxPVEdSQURFDQo3MA0KMA0KMA0KRU5EVEFCDQowDQpUQUJMRQ0KMg0KRElNU1RZTEUNCjUNCjgNCjMzMA0KMA0KMTAwDQpBY0RiU3ltYm9sVGFibGUNCjcwDQowDQoxMDANCkFjRGJEaW1TdHlsZVRhYmxlDQowDQpFTkRUQUINCjANClRBQkxFDQoyDQpCTE9DS19SRUNPUkQNCjUNCjkNCjMzMA0KMA0KMTAwDQpBY0RiU3ltYm9sVGFibGUNCjcwDQoyDQowDQpCTE9DS19SRUNPUkQNCjUNCkENCjMzMA0KOQ0KMTAwDQpBY0RiU3ltYm9sVGFibGVSZWNvcmQNCjEwMA0KQWNEYkJsb2NrVGFibGVSZWNvcmQNCjINCipNb2RlbF9TcGFjZQ0KMzQwDQoyMw0KNzANCjANCjI4MA0KMQ0KMjgxDQowDQowDQpCTE9DS19SRUNPUkQNCjUNCkINCjMzMA0KOQ0KMTAwDQpBY0RiU3ltYm9sVGFibGVSZWNvcmQNCjEwMA0KQWNEYkJsb2NrVGFibGVSZWNvcmQNCjINCipQYXBlcl9TcGFjZQ0KMzQwDQoyNA0KNzANCjANCjI4MA0KMQ0KMjgxDQowDQowDQpFTkRUQUINCjANCkVORFNFQw0KMA0KU0VDVElPTg0KMg0KQkxPQ0tTDQowDQpCTE9DSw0KNQ0KMTA5DQozMzANCkENCjEwMA0KQWNEYkVudGl0eQ0KOA0KMA0KMTAwDQpBY0RiQmxvY2tCZWdpbg0KMg0KKk1vZGVsX1NwYWNlDQo3MA0KMA0KMTANCjANCjIwDQowDQozMA0KMA0KMw0KKk1vZGVsX1NwYWNlDQoxDQoNCjANCkVOREJMSw0KNQ0KMTBBDQozMzANCkENCjEwMA0KQWNEYkVudGl0eQ0KOA0KMA0KMTAwDQpBY0RiQmxvY2tFbmQNCjANCkJMT0NLDQo1DQoxMEINCjMzMA0KQg0KMTAwDQpBY0RiRW50aXR5DQo4DQowDQoxMDANCkFjRGJCbG9ja0JlZ2luDQoyDQoqUGFwZXJfU3BhY2UNCjcwDQowDQoxMA0KMA0KMjANCjANCjMwDQowDQozDQoqUGFwZXJfU3BhY2UNCjENCg0KMA0KRU5EQkxLDQo1DQoxMEMNCjMzMA0KQg0KMTAwDQpBY0RiRW50aXR5DQo4DQowDQoxMDANCkFjRGJCbG9ja0VuZA0KMA0KRU5EU0VDDQowDQpTRUNUSU9ODQoyDQpFTlRJVElFUw0KMA0KTFdQT0xZTElORQ0KNQ0KMTBEDQozMzANCkENCjEwMA0KQWNEYkVudGl0eQ0KOA0KRUctQ09OVE9VUlMNCjEwMA0KQWNEYlBvbHlsaW5lDQo5MA0KNA0KNzANCjANCjM4DQoxMDINCjEwDQo1MDAwDQoyMA0KMTAwMjANCjEwDQo1MDUwDQoyMA0KMTAwMzANCjEwDQo1MTAwDQoyMA0KMTAwMTkNCjEwDQo1MTgwDQoyMA0KMTAwMzMNCjIxMA0KMA0KMjIwDQowDQoyMzANCjENCjEwMDENCkxPVEdSQURFDQoxMDAwDQpleGlzdGluZy1jb250b3VyLTANCjANCkxXUE9MWUxJTkUNCjUNCjEwRQ0KMzMwDQpBDQoxMDANCkFjRGJFbnRpdHkNCjgNCkVHLUNPTlRPVVJTDQoxMDANCkFjRGJQb2x5bGluZQ0KOTANCjQNCjcwDQowDQozOA0KMTAyLjUNCjEwDQo1MDAwDQoyMA0KMTAwNjYNCjEwDQo1MDUwDQoyMA0KMTAwNzYNCjEwDQo1MTAwDQoyMA0KMTAwNjUNCjEwDQo1MTgwDQoyMA0KMTAwNzkNCjIxMA0KMA0KMjIwDQowDQoyMzANCjENCjEwMDENCkxPVEdSQURFDQoxMDAwDQpleGlzdGluZy1jb250b3VyLTENCjANCkxXUE9MWUxJTkUNCjUNCjEwRg0KMzMwDQpBDQoxMDANCkFjRGJFbnRpdHkNCjgNCkVHLUNPTlRPVVJTDQoxMDANCkFjRGJQb2x5bGluZQ0KOTANCjQNCjcwDQowDQozOA0KMTAzDQoxMA0KNTAwMA0KMjANCjEwMTEyDQoxMA0KNTA1MA0KMjANCjEwMTIyDQoxMA0KNTEwMA0KMjANCjEwMTExDQoxMA0KNTE4MA0KMjANCjEwMTI1DQoyMTANCjANCjIyMA0KMA0KMjMwDQoxDQoxMDAxDQpMT1RHUkFERQ0KMTAwMA0KZXhpc3RpbmctY29udG91ci0yDQowDQpMV1BPTFlMSU5FDQo1DQoxMTANCjMzMA0KQQ0KMTAwDQpBY0RiRW50aXR5DQo4DQpFRy1DT05UT1VSUw0KMTAwDQpBY0RiUG9seWxpbmUNCjkwDQo0DQo3MA0KMA0KMzgNCjEwMy41DQoxMA0KNTAwMA0KMjANCjEwMTU4DQoxMA0KNTA1MA0KMjANCjEwMTY4DQoxMA0KNTEwMA0KMjANCjEwMTU3DQoxMA0KNTE4MA0KMjANCjEwMTcxDQoyMTANCjANCjIyMA0KMA0KMjMwDQoxDQoxMDAxDQpMT1RHUkFERQ0KMTAwMA0KZXhpc3RpbmctY29udG91ci0zDQowDQpFTkRTRUMNCjANClNFQ1RJT04NCjINCk9CSkVDVFMNCjANCkRJQ1RJT05BUlkNCjUNCjIwDQozMzANCjANCjEwMA0KQWNEYkRpY3Rpb25hcnkNCjI4MQ0KMQ0KMw0KQUNBRF9HUk9VUA0KMzUwDQoyMQ0KMw0KQUNBRF9MQVlPVVQNCjM1MA0KMjINCjANCkRJQ1RJT05BUlkNCjUNCjIxDQozMzANCjIwDQoxMDANCkFjRGJEaWN0aW9uYXJ5DQoyODENCjENCjANCkRJQ1RJT05BUlkNCjUNCjIyDQozMzANCjIwDQoxMDANCkFjRGJEaWN0aW9uYXJ5DQoyODENCjENCjMNCk1vZGVsDQozNTANCjIzDQozDQpMYXlvdXQxDQozNTANCjI0DQowDQpMQVlPVVQNCjUNCjIzDQozMzANCjIyDQoxMDANCkFjRGJQbG90U2V0dGluZ3MNCjENCg0KNA0KDQo2DQoNCjQwDQowDQo0MQ0KMA0KNDINCjANCjQzDQowDQo0NA0KNDIwDQo0NQ0KMjk3DQo0Ng0KMA0KNDcNCjANCjQ4DQowDQo0OQ0KMA0KMTQwDQowDQoxNDENCjANCjE0Mg0KMQ0KMTQzDQoxDQo3MA0KMTAyNA0KNzINCjENCjczDQowDQo3NA0KNQ0KNw0KDQo3NQ0KMA0KNzYNCjANCjc3DQoyDQo3OA0KMzAwDQoxNDcNCjENCjE0OA0KMA0KMTQ5DQowDQoxMDANCkFjRGJMYXlvdXQNCjENCk1vZGVsDQo3MA0KMQ0KNzENCjANCjEwDQowDQoyMA0KMA0KMTENCjQyMA0KMjENCjI5Nw0KMTINCjANCjIyDQowDQozMg0KMA0KMTQNCjUwMDANCjI0DQoxMDAxOQ0KMzQNCjEwMg0KMTUNCjUxODANCjI1DQoxMDE3MQ0KMzUNCjEwMy41DQoxNDYNCjANCjEzDQowDQoyMw0KMA0KMzMNCjANCjE2DQoxDQoyNg0KMA0KMzYNCjANCjE3DQowDQoyNw0KMQ0KMzcNCjANCjc2DQoxDQozMzANCkENCjANCkxBWU9VVA0KNQ0KMjQNCjMzMA0KMjINCjEwMA0KQWNEYlBsb3RTZXR0aW5ncw0KMQ0KDQo0DQoNCjYNCg0KNDANCjANCjQxDQowDQo0Mg0KMA0KNDMNCjANCjQ0DQo0MjANCjQ1DQoyOTcNCjQ2DQowDQo0Nw0KMA0KNDgNCjANCjQ5DQowDQoxNDANCjANCjE0MQ0KMA0KMTQyDQoxDQoxNDMNCjENCjcwDQowDQo3Mg0KMQ0KNzMNCjANCjc0DQo1DQo3DQoNCjc1DQowDQo3Ng0KMA0KNzcNCjINCjc4DQozMDANCjE0Nw0KMQ0KMTQ4DQowDQoxNDkNCjANCjEwMA0KQWNEYkxheW91dA0KMQ0KTGF5b3V0MQ0KNzANCjENCjcxDQoxDQoxMA0KMA0KMjANCjANCjExDQo0MjANCjIxDQoyOTcNCjEyDQowDQoyMg0KMA0KMzINCjANCjE0DQo1MDAwDQoyNA0KMTAwMTkNCjM0DQoxMDINCjE1DQo1MTgwDQoyNQ0KMTAxNzENCjM1DQoxMDMuNQ0KMTQ2DQowDQoxMw0KMA0KMjMNCjANCjMzDQowDQoxNg0KMQ0KMjYNCjANCjM2DQowDQoxNw0KMA0KMjcNCjENCjM3DQowDQo3Ng0KMQ0KMzMwDQpCDQowDQpFTkRTRUMNCjANCkVPRg0K",
+      "sha256": "8b26e3fdf96d2a2695b1de97a6322678b53d3b5869f549f282ba104ac10b17fa",
+      "format": "dxf",
+      "units": "feet",
+      "importedAt": "2026-12-11T12:00:00.000Z",
+      "visible": true,
+      "includeInExport": true,
+      "entities": [
+        {
+          "id": "cedar-existing-1",
+          "kind": "polyline",
+          "name": "EG-CONTOURS · LWPOLYLINE 10D",
+          "layer": "EG-CONTOURS",
+          "closed": false,
+          "points": [
+            {
+              "x": 5000,
+              "y": 10020,
+              "z": 102
+            },
+            {
+              "x": 5050,
+              "y": 10030,
+              "z": 102
+            },
+            {
+              "x": 5100,
+              "y": 10019,
+              "z": 102
+            },
+            {
+              "x": 5180,
+              "y": 10033,
+              "z": 102
+            }
+          ],
+          "bulges": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "label": {
+            "visible": false,
+            "offsetX": 2,
+            "offsetY": 2,
+            "textHeight": 0.75
+          }
+        },
+        {
+          "id": "cedar-existing-2",
+          "kind": "polyline",
+          "name": "EG-CONTOURS · LWPOLYLINE 10E",
+          "layer": "EG-CONTOURS",
+          "closed": false,
+          "points": [
+            {
+              "x": 5000,
+              "y": 10066,
+              "z": 102.5
+            },
+            {
+              "x": 5050,
+              "y": 10076,
+              "z": 102.5
+            },
+            {
+              "x": 5100,
+              "y": 10065,
+              "z": 102.5
+            },
+            {
+              "x": 5180,
+              "y": 10079,
+              "z": 102.5
+            }
+          ],
+          "bulges": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "label": {
+            "visible": false,
+            "offsetX": 2,
+            "offsetY": 2,
+            "textHeight": 0.75
+          }
+        },
+        {
+          "id": "cedar-existing-3",
+          "kind": "polyline",
+          "name": "EG-CONTOURS · LWPOLYLINE 10F",
+          "layer": "EG-CONTOURS",
+          "closed": false,
+          "points": [
+            {
+              "x": 5000,
+              "y": 10112,
+              "z": 103
+            },
+            {
+              "x": 5050,
+              "y": 10122,
+              "z": 103
+            },
+            {
+              "x": 5100,
+              "y": 10111,
+              "z": 103
+            },
+            {
+              "x": 5180,
+              "y": 10125,
+              "z": 103
+            }
+          ],
+          "bulges": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "label": {
+            "visible": false,
+            "offsetX": 2,
+            "offsetY": 2,
+            "textHeight": 0.75
+          }
+        },
+        {
+          "id": "cedar-existing-4",
+          "kind": "polyline",
+          "name": "EG-CONTOURS · LWPOLYLINE 110",
+          "layer": "EG-CONTOURS",
+          "closed": false,
+          "points": [
+            {
+              "x": 5000,
+              "y": 10158,
+              "z": 103.5
+            },
+            {
+              "x": 5050,
+              "y": 10168,
+              "z": 103.5
+            },
+            {
+              "x": 5100,
+              "y": 10157,
+              "z": 103.5
+            },
+            {
+              "x": 5180,
+              "y": 10171,
+              "z": 103.5
+            }
+          ],
+          "bulges": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "label": {
+            "visible": false,
+            "offsetX": 2,
+            "offsetY": 2,
+            "textHeight": 0.75
+          }
+        }
+      ],
+      "records": [
+        {
+          "entityId": "cedar-existing-1",
+          "record": "Object 1 / handle 10D"
+        },
+        {
+          "entityId": "cedar-existing-2",
+          "record": "Object 2 / handle 10E"
+        },
+        {
+          "entityId": "cedar-existing-3",
+          "record": "Object 3 / handle 10F"
+        },
+        {
+          "entityId": "cedar-existing-4",
+          "record": "Object 4 / handle 110"
+        }
+      ],
+      "issues": [],
+      "alignment": {
+        "objectId": "cedar-existing-1",
+        "vertex": 0,
+        "confirmed": true
+      }
+    }
+  ],
+  "coordinateContext": {
+    "horizontal": "Synthetic local grid; not a georeferenced survey",
+    "vertical": "Illustrative BM-01 = 102.00 ft"
+  },
+  "view": {
+    "centerX": 5112,
+    "centerY": 10102,
+    "scale": 2.35
+  },
+  "settings": {
+    "gridSize": 1,
+    "snapToGrid": true,
+    "contourInterval": 0.5
+  },
+  "drafting": {
+    "referenceOpacity": 0.65,
+    "labelDensity": "all",
+    "contourMajorEvery": 2
+  },
+  "layers": [
+    {
+      "name": "PROPERTY",
+      "purpose": "survey",
+      "color": 6,
+      "locked": true,
+      "dimmed": false,
+      "visible": true,
+      "includeInExport": true
+    },
+    {
+      "name": "SURVEY-POINTS",
+      "purpose": "survey",
+      "color": 8,
+      "locked": true,
+      "dimmed": false,
+      "visible": true,
+      "includeInExport": true
+    },
+    {
+      "name": "EG-CONTOURS",
+      "purpose": "existing",
+      "color": 8,
+      "locked": true,
+      "dimmed": true,
+      "visible": true,
+      "includeInExport": true
+    },
+    {
+      "name": "STREET",
+      "purpose": "existing",
+      "color": 8,
+      "locked": true,
+      "dimmed": false,
+      "visible": true,
+      "includeInExport": true
+    },
+    {
+      "name": "HOUSE",
+      "purpose": "building",
+      "color": 4,
+      "locked": false,
+      "dimmed": false,
+      "visible": true,
+      "includeInExport": true
+    },
+    {
+      "name": "HOUSE-DETAIL",
+      "purpose": "building",
+      "color": 8,
+      "locked": false,
+      "dimmed": false,
+      "visible": true,
+      "includeInExport": true
+    },
+    {
+      "name": "HARDSCAPE",
+      "purpose": "building",
+      "color": 5,
+      "locked": false,
+      "dimmed": false,
+      "visible": true,
+      "includeInExport": true
+    },
+    {
+      "name": "DRIVEWAY",
+      "purpose": "proposed",
+      "color": 5,
+      "locked": false,
+      "dimmed": false,
+      "visible": true,
+      "includeInExport": true
+    },
+    {
+      "name": "FG-CONTOURS",
+      "purpose": "proposed",
+      "color": 3,
+      "locked": false,
+      "dimmed": false,
+      "visible": true,
+      "includeInExport": true
+    },
+    {
+      "name": "FG-SPOTS",
+      "purpose": "proposed",
+      "color": 2,
+      "locked": false,
+      "dimmed": false,
+      "visible": true,
+      "includeInExport": true
+    },
+    {
+      "name": "DRAINAGE",
+      "purpose": "proposed",
+      "color": 1,
+      "locked": false,
+      "dimmed": false,
+      "visible": true,
+      "includeInExport": true
+    },
+    {
+      "name": "LANDSCAPE",
+      "purpose": "proposed",
+      "color": 3,
+      "locked": false,
+      "dimmed": false,
+      "visible": true,
+      "includeInExport": true
+    },
+    {
+      "name": "CHECK-GRADE",
+      "purpose": "checks",
+      "color": 1,
+      "locked": false,
+      "dimmed": false,
+      "visible": true,
+      "includeInExport": true
+    },
+    {
+      "name": "CHECK-DIMS",
+      "purpose": "checks",
+      "color": 5,
+      "locked": false,
+      "dimmed": false,
+      "visible": true,
+      "includeInExport": true
+    },
+    {
+      "name": "SHEET",
+      "purpose": "checks",
+      "color": 7,
+      "locked": true,
+      "dimmed": false,
+      "visible": true,
+      "includeInExport": true
+    },
+    {
+      "name": "LEGEND",
+      "purpose": "checks",
+      "color": 7,
+      "locked": true,
+      "dimmed": false,
+      "visible": true,
+      "includeInExport": true
+    }
+  ],
+  "annotations": [
+    {
+      "id": "drive-grade",
+      "kind": "grade",
+      "layer": "CHECK-GRADE",
+      "a": {
+        "entityId": "drive-center",
+        "kind": "vertex",
+        "index": 0,
+        "topology": "legacy-3-0"
+      },
+      "b": {
+        "entityId": "drive-center",
+        "kind": "vertex",
+        "index": 2,
+        "topology": "legacy-3-0"
+      },
+      "offsetX": 24,
+      "offsetY": -39,
+      "textHeight": 0.85,
+      "includeInExport": true
+    },
+    {
+      "id": "west-grade",
+      "kind": "grade",
+      "layer": "CHECK-GRADE",
+      "a": {
+        "entityId": "west-swale",
+        "kind": "vertex",
+        "index": 1,
+        "topology": "legacy-5-0"
+      },
+      "b": {
+        "entityId": "west-swale",
+        "kind": "vertex",
+        "index": 2,
+        "topology": "legacy-5-0"
+      },
+      "offsetX": -48,
+      "offsetY": -8,
+      "textHeight": 0.85,
+      "includeInExport": true
+    },
+    {
+      "id": "east-grade",
+      "kind": "grade",
+      "layer": "CHECK-GRADE",
+      "a": {
+        "entityId": "east-swale",
+        "kind": "vertex",
+        "index": 1,
+        "topology": "legacy-4-0"
+      },
+      "b": {
+        "entityId": "east-swale",
+        "kind": "vertex",
+        "index": 2,
+        "topology": "legacy-4-0"
+      },
+      "offsetX": -16,
+      "offsetY": -63,
+      "textHeight": 0.85,
+      "includeInExport": true
+    },
+    {
+      "id": "lot-depth",
+      "kind": "dimension",
+      "layer": "CHECK-DIMS",
+      "a": {
+        "entityId": "property",
+        "kind": "vertex",
+        "index": 2,
+        "topology": "legacy-5-1"
+      },
+      "b": {
+        "entityId": "property",
+        "kind": "vertex",
+        "index": 1,
+        "topology": "legacy-5-1"
+      },
+      "offsetX": 11,
+      "offsetY": 22,
+      "textHeight": 0.95,
+      "includeInExport": true
+    },
+    {
+      "id": "lot-rear-width",
+      "kind": "dimension",
+      "layer": "CHECK-DIMS",
+      "a": {
+        "entityId": "property",
+        "kind": "vertex",
+        "index": 3,
+        "topology": "legacy-5-1"
+      },
+      "b": {
+        "entityId": "property",
+        "kind": "vertex",
+        "index": 2,
+        "topology": "legacy-5-1"
+      },
+      "offsetX": 0,
+      "offsetY": 12,
+      "textHeight": 0.95,
+      "includeInExport": true
+    },
+    {
+      "id": "home-depth",
+      "kind": "dimension",
+      "layer": "CHECK-DIMS",
+      "a": {
+        "entityId": "residence",
+        "kind": "vertex",
+        "index": 0,
+        "topology": "legacy-6-1"
+      },
+      "b": {
+        "entityId": "residence",
+        "kind": "vertex",
+        "index": 5,
+        "topology": "legacy-6-1"
+      },
+      "offsetX": -37,
+      "offsetY": 47,
+      "textHeight": 0.85,
+      "includeInExport": true
+    },
+    {
+      "id": "garage-width",
+      "kind": "dimension",
+      "layer": "CHECK-DIMS",
+      "a": {
+        "entityId": "garage",
+        "kind": "vertex",
+        "index": 0,
+        "topology": "legacy-4-1"
+      },
+      "b": {
+        "entityId": "garage",
+        "kind": "vertex",
+        "index": 1,
+        "topology": "legacy-4-1"
+      },
+      "offsetX": 0,
+      "offsetY": -4,
+      "textHeight": 0.8,
+      "includeInExport": true
+    }
+  ]
+}

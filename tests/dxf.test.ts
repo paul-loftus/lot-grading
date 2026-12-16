@@ -25,12 +25,15 @@ test('DXF public export contract version is explicit', () => {
   assert.equal(DXF_VERSION, 'AC1027');
 });
 
-test('committed Civil 3D receiving sample matches the current lossless export contract', () => {
+test('frozen legacy receiving fixture matches the current lossless export contract', () => {
   const project = JSON.parse(
-    readFileSync(new URL('../examples/Willow-Creek-Lot-12.lotgrade', import.meta.url), 'utf8'),
+    readFileSync(
+      new URL('./fixtures/export/legacy-receiving/Willow-Creek-Lot-12.lotgrade', import.meta.url),
+      'utf8',
+    ),
   ) as Project;
   const expected = readFileSync(
-    new URL('../examples/Willow-Creek-Lot-12.dxf', import.meta.url),
+    new URL('./fixtures/export/legacy-receiving/Willow-Creek-Lot-12.dxf', import.meta.url),
     'ascii',
   );
   assert.equal(project.id, 'willow-creek-lot-12');

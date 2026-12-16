@@ -11,6 +11,7 @@ for (const args of [
   ['scripts/verify-grade.py'],
   ['scripts/verify-editing.py'],
   ['scripts/verify-layers.py'],
+  ['scripts/verify-showcase.py'],
 ]) {
   const result = spawnSync(python, args, { stdio: 'inherit' });
   if (result.error) console.error(result.error.message);

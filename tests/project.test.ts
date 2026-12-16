@@ -3,13 +3,13 @@ import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { exportDxf } from '../src/core/dxf';
 import {
-  createDemoProject,
   createProject,
   MAX_PROJECT_BYTES,
   parseProject,
   serializeProject,
   validateProject,
 } from '../src/core/project';
+import { createShowcaseProject } from '../src/core/showcase';
 import type { DrawingEntity, Project, Units } from '../src/core/types';
 
 const contract = JSON.parse(
@@ -42,7 +42,7 @@ test('new projects have separate identities and mutable state', () => {
 });
 
 test('the supplied example is a valid, saveable drawing with every offered entity kind', () => {
-  const demo = createDemoProject();
+  const demo = createShowcaseProject();
   assert.deepEqual([...new Set(demo.entities.map((entity) => entity.kind))].sort(), [
     'boundary',
     'building',

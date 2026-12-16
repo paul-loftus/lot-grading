@@ -230,7 +230,7 @@ Converting a straight segment to Arc starts with a 90-degree circular bend. Chan
 
 Curved features use one elevation throughout, so editing any vertex Z moves all their vertex elevations together. Arc conversion is unavailable on a varying-elevation path; assign a common elevation first if a planar curve is intended. Keep a sloping driveway edge as a varying-Z straight polyline when its individual elevations matter.
 
-These are true circular arcs in the drawing and DXF, not many short line approximations. Arbitrary splines and automatic smoothing are not included. Existing/Test 2 contours are not automatically reshaped. If you need a different number of endpoint vertices, redraw the path; add/remove-vertex commands are not yet available.
+These are true circular arcs in the drawing and DXF, not many short line approximations. Arbitrary splines and automatic smoothing are not included. Existing contours are not automatically reshaped. To change a path's vertex count, use **Vertex editing** as described below.
 
 ## 10. Edit and organize features
 
@@ -250,7 +250,7 @@ Select an object on the canvas with **Select** (`V`), or choose it from **Featur
 | **Duplicate**                          | Make a separate, slightly offset copy with the same elevations             |
 | **Delete**                             | Remove the selected feature                                                |
 
-To move an entire feature, drag it with **Select**. This changes X/Y while preserving Z. Grid snap applies to the move offset. To move only one vertex, use **Vertex coordinates**; the small selected-vertex markers are not draggable handles.
+To move an entire feature, drag it with **Select**. This changes X/Y while preserving Z. Grid snap applies to the move offset. To move only one vertex, drag its square grip or use **Vertex coordinates** for precise entry.
 
 **Length**, **Perimeter**, and **Area** report plan measurements based on X/Y and include the actual circular segments. An arc is measured along its curve, not its endpoint chord. Length is not the three-dimensional distance along a sloping line. Fit drawing and project thumbnails also account for curves extending beyond their endpoint bounds.
 
@@ -298,7 +298,7 @@ The browser preview (`npm run dev`) stores its projects separately from the desk
 4. Use **Zoom Extents** to find the drawing.
 5. Check drawing units, layers, closed boundaries, and known coordinates/elevations before using the geometry elsewhere. The tutorial's `Front threshold` spot should be **X = 44.5, Y = 39, Z = 103.5** in international feet.
 
-DXF includes all committed features, including those outside the visible canvas. It preserves source coordinates, elevations, and exact circular arcs. It contains elevated drawing entities, not a generated terrain surface or live grading model. Keep the `.lotgrade` file for continued editing in LotGrade; the application does not import DXF files.
+DXF includes committed features selected for delivery by layer and reference-source export settings, including those outside the visible canvas. It preserves source coordinates, elevations, and exact circular arcs. It contains elevated drawing entities, not a generated terrain surface or live grading model. Keep the `.lotgrade` file for continued editing in LotGrade; imported DXF files provide read-only reference geometry.
 
 See the [Civil 3D receiving checklist](../CIVIL3D.md#receiving-checklist) for the full check. Actual receiving validation in Civil 3D 2025 remains pending; the automated DXF checks are separate evidence.
 

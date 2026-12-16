@@ -34,3 +34,16 @@ tests/.generated/
 /docs/PROJECT-PLAN.md
 /docs/DEVELOPMENT.md
 /docs/V0-ACCEPTANCE.md
+
+# Retired examples and local drawing snapshots
+/examples/Test 2*
+/examples/Test 3 - Precision Showcase/
+/examples/Willow-Creek-Lot-12.*
+
+# Working drawings stay local; publish only curated examples and test fixtures
+*.lotgrade
+*.dxf
+!/examples/Cedar-Ridge-Lot-07/*.lotgrade
+!/examples/Cedar-Ridge-Lot-07/*.dxf
+!/tests/fixtures/**/*.lotgrade
+!/tests/fixtures/**/*.dxf

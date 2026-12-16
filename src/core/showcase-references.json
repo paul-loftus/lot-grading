@@ -1,0 +1,225 @@
+[
+  {
+    "id": "cedar-survey",
+    "fileName": "cedar-ridge-survey.csv",
+    "contentBase64": "TnVtYmVyLEVhc3RpbmcsTm9ydGhpbmcsRWxldmF0aW9uLERlc2NyaXB0aW9uCjEsNTAwMCwxMDAxMiwxMDIuMTAsUEMgU1cKMiw1MDEyLDEwMDAwLDEwMi4xNSxQQyBGUk9OVAozLDUxODAsMTAwMDAsMTAyLjEwLFBDIFNFCjQsNTE4MCwxMDIyMCwxMDMuMDAsUEMgTkUKNSw1MDAwLDEwMjIwLDEwMy4yMCxQQyBOVwo2LDUxNzYsMTAwMDgsMTAyLjAwLE9VVExFVAo3LDQ5ODYsMTAwMzAsMTAyLjAwLEJNLTAxCjgsNTA1NSwxMDAwMCwxMDIuMTUsRFJJVkUgVElFCg==",
+    "sha256": "479842a0813c9b4ea7b3c8602c2c65e0ce53f22e52651ca47ed985e4b8853ea9",
+    "format": "points",
+    "units": "feet",
+    "importedAt": "2026-12-11T12:00:00.000Z",
+    "visible": true,
+    "includeInExport": true,
+    "entities": [
+      {
+        "id": "cedar-survey-1",
+        "kind": "point",
+        "name": "PC SW",
+        "layer": "SURVEY-POINTS",
+        "closed": false,
+        "points": [{ "x": 5000, "y": 10012, "z": 102.1 }],
+        "label": { "visible": true, "offsetX": 2, "offsetY": 2, "textHeight": 0.75 }
+      },
+      {
+        "id": "cedar-survey-2",
+        "kind": "point",
+        "name": "PC FRONT",
+        "layer": "SURVEY-POINTS",
+        "closed": false,
+        "points": [{ "x": 5012, "y": 10000, "z": 102.15 }],
+        "label": { "visible": true, "offsetX": 2, "offsetY": 2, "textHeight": 0.75 }
+      },
+      {
+        "id": "cedar-survey-3",
+        "kind": "point",
+        "name": "PC SE",
+        "layer": "SURVEY-POINTS",
+        "closed": false,
+        "points": [{ "x": 5180, "y": 10000, "z": 102.1 }],
+        "label": { "visible": true, "offsetX": 2, "offsetY": 2, "textHeight": 0.75 }
+      },
+      {
+        "id": "cedar-survey-4",
+        "kind": "point",
+        "name": "PC NE",
+        "layer": "SURVEY-POINTS",
+        "closed": false,
+        "points": [{ "x": 5180, "y": 10220, "z": 103 }],
+        "label": { "visible": true, "offsetX": 2, "offsetY": 2, "textHeight": 0.75 }
+      },
+      {
+        "id": "cedar-survey-5",
+        "kind": "point",
+        "name": "PC NW",
+        "layer": "SURVEY-POINTS",
+        "closed": false,
+        "points": [{ "x": 5000, "y": 10220, "z": 103.2 }],
+        "label": { "visible": true, "offsetX": 2, "offsetY": 2, "textHeight": 0.75 }
+      },
+      {
+        "id": "cedar-survey-6",
+        "kind": "point",
+        "name": "OUTLET",
+        "layer": "SURVEY-POINTS",
+        "closed": false,
+        "points": [{ "x": 5176, "y": 10008, "z": 102 }],
+        "label": { "visible": true, "offsetX": 2, "offsetY": 2, "textHeight": 0.75 }
+      },
+      {
+        "id": "cedar-survey-7",
+        "kind": "point",
+        "name": "BM-01",
+        "layer": "SURVEY-POINTS",
+        "closed": false,
+        "points": [{ "x": 4986, "y": 10030, "z": 102 }],
+        "label": { "visible": true, "offsetX": 2, "offsetY": 2, "textHeight": 0.75 }
+      },
+      {
+        "id": "cedar-survey-8",
+        "kind": "point",
+        "name": "DRIVE TIE",
+        "layer": "SURVEY-POINTS",
+        "closed": false,
+        "points": [{ "x": 5055, "y": 10000, "z": 102.15 }],
+        "label": { "visible": true, "offsetX": 2, "offsetY": 2, "textHeight": 0.75 }
+      }
+    ],
+    "records": [
+      {
+        "entityId": "cedar-survey-1",
+        "record": "Line 2",
+        "pointNumber": "1",
+        "description": "PC SW"
+      },
+      {
+        "entityId": "cedar-survey-2",
+        "record": "Line 3",
+        "pointNumber": "2",
+        "description": "PC FRONT"
+      },
+      {
+        "entityId": "cedar-survey-3",
+        "record": "Line 4",
+        "pointNumber": "3",
+        "description": "PC SE"
+      },
+      {
+        "entityId": "cedar-survey-4",
+        "record": "Line 5",
+        "pointNumber": "4",
+        "description": "PC NE"
+      },
+      {
+        "entityId": "cedar-survey-5",
+        "record": "Line 6",
+        "pointNumber": "5",
+        "description": "PC NW"
+      },
+      {
+        "entityId": "cedar-survey-6",
+        "record": "Line 7",
+        "pointNumber": "6",
+        "description": "OUTLET"
+      },
+      {
+        "entityId": "cedar-survey-7",
+        "record": "Line 8",
+        "pointNumber": "7",
+        "description": "BM-01"
+      },
+      {
+        "entityId": "cedar-survey-8",
+        "record": "Line 9",
+        "pointNumber": "8",
+        "description": "DRIVE TIE"
+      }
+    ],
+    "issues": [],
+    "pointFormat": {
+      "delimiter": ",",
+      "header": true,
+      "columns": { "pointNumber": 0, "x": 1, "y": 2, "z": 3, "description": 4 }
+    },
+    "alignment": { "objectId": "cedar-survey-1", "vertex": 0, "confirmed": true }
+  },
+  {
+    "id": "cedar-existing",
+    "fileName": "cedar-ridge-existing.dxf",
+    "contentBase64": "MA0KU0VDVElPTg0KMg0KSEVBREVSDQo5DQokQUNBRFZFUg0KMQ0KQUMxMDI3DQo5DQokRFdHQ09ERVBBR0UNCjMNCkFOU0lfMTI1Mg0KOQ0KJEhBTkRTRUVEDQo1DQoxMTENCjkNCiRJTlNCQVNFDQoxMA0KMA0KMjANCjANCjMwDQowDQo5DQokRVhUTUlODQoxMA0KNTAwMA0KMjANCjEwMDE5DQozMA0KMTAyDQo5DQokRVhUTUFYDQoxMA0KNTE4MA0KMjANCjEwMTcxDQozMA0KMTAzLjUNCjkNCiRJTlNVTklUUw0KNzANCjINCjkNCiRNRUFTVVJFTUVOVA0KNzANCjANCjkNCiRMVU5JVFMNCjcwDQoyDQo5DQokTFVQUkVDDQo3MA0KNA0KOQ0KJFBETU9ERQ0KNzANCjM1DQo5DQokUERTSVpFDQo0MA0KLTINCjANCkVORFNFQw0KMA0KU0VDVElPTg0KMg0KQ0xBU1NFUw0KMA0KQ0xBU1MNCjENCkxBWU9VVA0KMg0KQWNEYkxheW91dA0KMw0KT2JqZWN0REJYIENsYXNzZXMNCjkwDQowDQo5MQ0KMg0KMjgwDQowDQoyODENCjANCjANCkVORFNFQw0KMA0KU0VDVElPTg0KMg0KVEFCTEVTDQowDQpUQUJMRQ0KMg0KVlBPUlQNCjUNCjENCjMzMA0KMA0KMTAwDQpBY0RiU3ltYm9sVGFibGUNCjcwDQoxDQowDQpWUE9SVA0KNQ0KMTAwDQozMzANCjENCjEwMA0KQWNEYlN5bWJvbFRhYmxlUmVjb3JkDQoxMDANCkFjRGJWaWV3cG9ydFRhYmxlUmVjb3JkDQoyDQoqQWN0aXZlDQo3MA0KMA0KMTANCjANCjIwDQowDQoxMQ0KMQ0KMjENCjENCjEyDQo1MDkwDQoyMg0KMTAwOTUNCjE2DQowDQoyNg0KMA0KMzYNCjENCjE3DQowDQoyNw0KMA0KMzcNCjANCjQwDQoyMTYNCjQxDQoxLjUNCjQyDQo1MA0KNDMNCjANCjQ0DQowDQo1MA0KMA0KNTENCjANCjcxDQowDQo3Mg0KMTAwDQo3Mw0KMQ0KNzQNCjMNCjc1DQowDQo3Ng0KMA0KNzcNCjANCjc4DQowDQowDQpFTkRUQUINCjANClRBQkxFDQoyDQpMVFlQRQ0KNQ0KMg0KMzMwDQowDQoxMDANCkFjRGJTeW1ib2xUYWJsZQ0KNzANCjMNCjANCkxUWVBFDQo1DQoxMDENCjMzMA0KMg0KMTAwDQpBY0RiU3ltYm9sVGFibGVSZWNvcmQNCjEwMA0KQWNEYkxpbmV0eXBlVGFibGVSZWNvcmQNCjINCkJ5QmxvY2sNCjcwDQowDQozDQoNCjcyDQo2NQ0KNzMNCjANCjQwDQowDQowDQpMVFlQRQ0KNQ0KMTAyDQozMzANCjINCjEwMA0KQWNEYlN5bWJvbFRhYmxlUmVjb3JkDQoxMDANCkFjRGJMaW5ldHlwZVRhYmxlUmVjb3JkDQoyDQpCeUxheWVyDQo3MA0KMA0KMw0KDQo3Mg0KNjUNCjczDQowDQo0MA0KMA0KMA0KTFRZUEUNCjUNCjEwMw0KMzMwDQoyDQoxMDANCkFjRGJTeW1ib2xUYWJsZVJlY29yZA0KMTAwDQpBY0RiTGluZXR5cGVUYWJsZVJlY29yZA0KMg0KQ29udGludW91cw0KNzANCjANCjMNCg0KNzINCjY1DQo3Mw0KMA0KNDANCjANCjANCkVORFRBQg0KMA0KVEFCTEUNCjINCkxBWUVSDQo1DQozDQozMzANCjANCjEwMA0KQWNEYlN5bWJvbFRhYmxlDQo3MA0KMg0KMA0KTEFZRVINCjUNCjEwNA0KMzMwDQozDQoxMDANCkFjRGJTeW1ib2xUYWJsZVJlY29yZA0KMTAwDQpBY0RiTGF5ZXJUYWJsZVJlY29yZA0KMg0KMA0KNzANCjANCjYyDQo3DQo2DQpDb250aW51b3VzDQozNzANCi0zDQowDQpMQVlFUg0KNQ0KMTA1DQozMzANCjMNCjEwMA0KQWNEYlN5bWJvbFRhYmxlUmVjb3JkDQoxMDANCkFjRGJMYXllclRhYmxlUmVjb3JkDQoyDQpFRy1DT05UT1VSUw0KNzANCjANCjYyDQo3DQo2DQpDb250aW51b3VzDQozNzANCi0zDQowDQpFTkRUQUINCjANClRBQkxFDQoyDQpTVFlMRQ0KNQ0KNA0KMzMwDQowDQoxMDANCkFjRGJTeW1ib2xUYWJsZQ0KNzANCjENCjANClNUWUxFDQo1DQoxMDYNCjMzMA0KNA0KMTAwDQpBY0RiU3ltYm9sVGFibGVSZWNvcmQNCjEwMA0KQWNEYlRleHRTdHlsZVRhYmxlUmVjb3JkDQoyDQpTdGFuZGFyZA0KNzANCjANCjQwDQowDQo0MQ0KMQ0KNTANCjANCjcxDQowDQo0Mg0KMC4yNQ0KMw0KdHh0DQo0DQoNCjANCkVORFRBQg0KMA0KVEFCTEUNCjINClZJRVcNCjUNCjUNCjMzMA0KMA0KMTAwDQpBY0RiU3ltYm9sVGFibGUNCjcwDQowDQowDQpFTkRUQUINCjANClRBQkxFDQoyDQpVQ1MNCjUNCjYNCjMzMA0KMA0KMTAwDQpBY0RiU3ltYm9sVGFibGUNCjcwDQowDQowDQpFTkRUQUINCjANClRBQkxFDQoyDQpBUFBJRA0KNQ0KNw0KMzMwDQowDQoxMDANCkFjRGJTeW1ib2xUYWJsZQ0KNzANCjINCjANCkFQUElEDQo1DQoxMDcNCjMzMA0KNw0KMTAwDQpBY0RiU3ltYm9sVGFibGVSZWNvcmQNCjEwMA0KQWNEYlJlZ0FwcFRhYmxlUmVjb3JkDQoyDQpBQ0FEDQo3MA0KMA0KMA0KQVBQSUQNCjUNCjEwOA0KMzMwDQo3DQoxMDANCkFjRGJTeW1ib2xUYWJsZVJlY29yZA0KMTAwDQpBY0RiUmVnQXBwVGFibGVSZWNvcmQNCjINCkxPVEdSQURFDQo3MA0KMA0KMA0KRU5EVEFCDQowDQpUQUJMRQ0KMg0KRElNU1RZTEUNCjUNCjgNCjMzMA0KMA0KMTAwDQpBY0RiU3ltYm9sVGFibGUNCjcwDQowDQoxMDANCkFjRGJEaW1TdHlsZVRhYmxlDQowDQpFTkRUQUINCjANClRBQkxFDQoyDQpCTE9DS19SRUNPUkQNCjUNCjkNCjMzMA0KMA0KMTAwDQpBY0RiU3ltYm9sVGFibGUNCjcwDQoyDQowDQpCTE9DS19SRUNPUkQNCjUNCkENCjMzMA0KOQ0KMTAwDQpBY0RiU3ltYm9sVGFibGVSZWNvcmQNCjEwMA0KQWNEYkJsb2NrVGFibGVSZWNvcmQNCjINCipNb2RlbF9TcGFjZQ0KMzQwDQoyMw0KNzANCjANCjI4MA0KMQ0KMjgxDQowDQowDQpCTE9DS19SRUNPUkQNCjUNCkINCjMzMA0KOQ0KMTAwDQpBY0RiU3ltYm9sVGFibGVSZWNvcmQNCjEwMA0KQWNEYkJsb2NrVGFibGVSZWNvcmQNCjINCipQYXBlcl9TcGFjZQ0KMzQwDQoyNA0KNzANCjANCjI4MA0KMQ0KMjgxDQowDQowDQpFTkRUQUINCjANCkVORFNFQw0KMA0KU0VDVElPTg0KMg0KQkxPQ0tTDQowDQpCTE9DSw0KNQ0KMTA5DQozMzANCkENCjEwMA0KQWNEYkVudGl0eQ0KOA0KMA0KMTAwDQpBY0RiQmxvY2tCZWdpbg0KMg0KKk1vZGVsX1NwYWNlDQo3MA0KMA0KMTANCjANCjIwDQowDQozMA0KMA0KMw0KKk1vZGVsX1NwYWNlDQoxDQoNCjANCkVOREJMSw0KNQ0KMTBBDQozMzANCkENCjEwMA0KQWNEYkVudGl0eQ0KOA0KMA0KMTAwDQpBY0RiQmxvY2tFbmQNCjANCkJMT0NLDQo1DQoxMEINCjMzMA0KQg0KMTAwDQpBY0RiRW50aXR5DQo4DQowDQoxMDANCkFjRGJCbG9ja0JlZ2luDQoyDQoqUGFwZXJfU3BhY2UNCjcwDQowDQoxMA0KMA0KMjANCjANCjMwDQowDQozDQoqUGFwZXJfU3BhY2UNCjENCg0KMA0KRU5EQkxLDQo1DQoxMEMNCjMzMA0KQg0KMTAwDQpBY0RiRW50aXR5DQo4DQowDQoxMDANCkFjRGJCbG9ja0VuZA0KMA0KRU5EU0VDDQowDQpTRUNUSU9ODQoyDQpFTlRJVElFUw0KMA0KTFdQT0xZTElORQ0KNQ0KMTBEDQozMzANCkENCjEwMA0KQWNEYkVudGl0eQ0KOA0KRUctQ09OVE9VUlMNCjEwMA0KQWNEYlBvbHlsaW5lDQo5MA0KNA0KNzANCjANCjM4DQoxMDINCjEwDQo1MDAwDQoyMA0KMTAwMjANCjEwDQo1MDUwDQoyMA0KMTAwMzANCjEwDQo1MTAwDQoyMA0KMTAwMTkNCjEwDQo1MTgwDQoyMA0KMTAwMzMNCjIxMA0KMA0KMjIwDQowDQoyMzANCjENCjEwMDENCkxPVEdSQURFDQoxMDAwDQpleGlzdGluZy1jb250b3VyLTANCjANCkxXUE9MWUxJTkUNCjUNCjEwRQ0KMzMwDQpBDQoxMDANCkFjRGJFbnRpdHkNCjgNCkVHLUNPTlRPVVJTDQoxMDANCkFjRGJQb2x5bGluZQ0KOTANCjQNCjcwDQowDQozOA0KMTAyLjUNCjEwDQo1MDAwDQoyMA0KMTAwNjYNCjEwDQo1MDUwDQoyMA0KMTAwNzYNCjEwDQo1MTAwDQoyMA0KMTAwNjUNCjEwDQo1MTgwDQoyMA0KMTAwNzkNCjIxMA0KMA0KMjIwDQowDQoyMzANCjENCjEwMDENCkxPVEdSQURFDQoxMDAwDQpleGlzdGluZy1jb250b3VyLTENCjANCkxXUE9MWUxJTkUNCjUNCjEwRg0KMzMwDQpBDQoxMDANCkFjRGJFbnRpdHkNCjgNCkVHLUNPTlRPVVJTDQoxMDANCkFjRGJQb2x5bGluZQ0KOTANCjQNCjcwDQowDQozOA0KMTAzDQoxMA0KNTAwMA0KMjANCjEwMTEyDQoxMA0KNTA1MA0KMjANCjEwMTIyDQoxMA0KNTEwMA0KMjANCjEwMTExDQoxMA0KNTE4MA0KMjANCjEwMTI1DQoyMTANCjANCjIyMA0KMA0KMjMwDQoxDQoxMDAxDQpMT1RHUkFERQ0KMTAwMA0KZXhpc3RpbmctY29udG91ci0yDQowDQpMV1BPTFlMSU5FDQo1DQoxMTANCjMzMA0KQQ0KMTAwDQpBY0RiRW50aXR5DQo4DQpFRy1DT05UT1VSUw0KMTAwDQpBY0RiUG9seWxpbmUNCjkwDQo0DQo3MA0KMA0KMzgNCjEwMy41DQoxMA0KNTAwMA0KMjANCjEwMTU4DQoxMA0KNTA1MA0KMjANCjEwMTY4DQoxMA0KNTEwMA0KMjANCjEwMTU3DQoxMA0KNTE4MA0KMjANCjEwMTcxDQoyMTANCjANCjIyMA0KMA0KMjMwDQoxDQoxMDAxDQpMT1RHUkFERQ0KMTAwMA0KZXhpc3RpbmctY29udG91ci0zDQowDQpFTkRTRUMNCjANClNFQ1RJT04NCjINCk9CSkVDVFMNCjANCkRJQ1RJT05BUlkNCjUNCjIwDQozMzANCjANCjEwMA0KQWNEYkRpY3Rpb25hcnkNCjI4MQ0KMQ0KMw0KQUNBRF9HUk9VUA0KMzUwDQoyMQ0KMw0KQUNBRF9MQVlPVVQNCjM1MA0KMjINCjANCkRJQ1RJT05BUlkNCjUNCjIxDQozMzANCjIwDQoxMDANCkFjRGJEaWN0aW9uYXJ5DQoyODENCjENCjANCkRJQ1RJT05BUlkNCjUNCjIyDQozMzANCjIwDQoxMDANCkFjRGJEaWN0aW9uYXJ5DQoyODENCjENCjMNCk1vZGVsDQozNTANCjIzDQozDQpMYXlvdXQxDQozNTANCjI0DQowDQpMQVlPVVQNCjUNCjIzDQozMzANCjIyDQoxMDANCkFjRGJQbG90U2V0dGluZ3MNCjENCg0KNA0KDQo2DQoNCjQwDQowDQo0MQ0KMA0KNDINCjANCjQzDQowDQo0NA0KNDIwDQo0NQ0KMjk3DQo0Ng0KMA0KNDcNCjANCjQ4DQowDQo0OQ0KMA0KMTQwDQowDQoxNDENCjANCjE0Mg0KMQ0KMTQzDQoxDQo3MA0KMTAyNA0KNzINCjENCjczDQowDQo3NA0KNQ0KNw0KDQo3NQ0KMA0KNzYNCjANCjc3DQoyDQo3OA0KMzAwDQoxNDcNCjENCjE0OA0KMA0KMTQ5DQowDQoxMDANCkFjRGJMYXlvdXQNCjENCk1vZGVsDQo3MA0KMQ0KNzENCjANCjEwDQowDQoyMA0KMA0KMTENCjQyMA0KMjENCjI5Nw0KMTINCjANCjIyDQowDQozMg0KMA0KMTQNCjUwMDANCjI0DQoxMDAxOQ0KMzQNCjEwMg0KMTUNCjUxODANCjI1DQoxMDE3MQ0KMzUNCjEwMy41DQoxNDYNCjANCjEzDQowDQoyMw0KMA0KMzMNCjANCjE2DQoxDQoyNg0KMA0KMzYNCjANCjE3DQowDQoyNw0KMQ0KMzcNCjANCjc2DQoxDQozMzANCkENCjANCkxBWU9VVA0KNQ0KMjQNCjMzMA0KMjINCjEwMA0KQWNEYlBsb3RTZXR0aW5ncw0KMQ0KDQo0DQoNCjYNCg0KNDANCjANCjQxDQowDQo0Mg0KMA0KNDMNCjANCjQ0DQo0MjANCjQ1DQoyOTcNCjQ2DQowDQo0Nw0KMA0KNDgNCjANCjQ5DQowDQoxNDANCjANCjE0MQ0KMA0KMTQyDQoxDQoxNDMNCjENCjcwDQowDQo3Mg0KMQ0KNzMNCjANCjc0DQo1DQo3DQoNCjc1DQowDQo3Ng0KMA0KNzcNCjINCjc4DQozMDANCjE0Nw0KMQ0KMTQ4DQowDQoxNDkNCjANCjEwMA0KQWNEYkxheW91dA0KMQ0KTGF5b3V0MQ0KNzANCjENCjcxDQoxDQoxMA0KMA0KMjANCjANCjExDQo0MjANCjIxDQoyOTcNCjEyDQowDQoyMg0KMA0KMzINCjANCjE0DQo1MDAwDQoyNA0KMTAwMTkNCjM0DQoxMDINCjE1DQo1MTgwDQoyNQ0KMTAxNzENCjM1DQoxMDMuNQ0KMTQ2DQowDQoxMw0KMA0KMjMNCjANCjMzDQowDQoxNg0KMQ0KMjYNCjANCjM2DQowDQoxNw0KMA0KMjcNCjENCjM3DQowDQo3Ng0KMQ0KMzMwDQpCDQowDQpFTkRTRUMNCjANCkVPRg0K",
+    "sha256": "8b26e3fdf96d2a2695b1de97a6322678b53d3b5869f549f282ba104ac10b17fa",
+    "format": "dxf",
+    "units": "feet",
+    "importedAt": "2026-12-11T12:00:00.000Z",
+    "visible": true,
+    "includeInExport": true,
+    "entities": [
+      {
+        "id": "cedar-existing-1",
+        "kind": "polyline",
+        "name": "EG-CONTOURS · LWPOLYLINE 10D",
+        "layer": "EG-CONTOURS",
+        "closed": false,
+        "points": [
+          { "x": 5000, "y": 10020, "z": 102 },
+          { "x": 5050, "y": 10030, "z": 102 },
+          { "x": 5100, "y": 10019, "z": 102 },
+          { "x": 5180, "y": 10033, "z": 102 }
+        ],
+        "bulges": [0, 0, 0, 0],
+        "label": { "visible": false, "offsetX": 2, "offsetY": 2, "textHeight": 0.75 }
+      },
+      {
+        "id": "cedar-existing-2",
+        "kind": "polyline",
+        "name": "EG-CONTOURS · LWPOLYLINE 10E",
+        "layer": "EG-CONTOURS",
+        "closed": false,
+        "points": [
+          { "x": 5000, "y": 10066, "z": 102.5 },
+          { "x": 5050, "y": 10076, "z": 102.5 },
+          { "x": 5100, "y": 10065, "z": 102.5 },
+          { "x": 5180, "y": 10079, "z": 102.5 }
+        ],
+        "bulges": [0, 0, 0, 0],
+        "label": { "visible": false, "offsetX": 2, "offsetY": 2, "textHeight": 0.75 }
+      },
+      {
+        "id": "cedar-existing-3",
+        "kind": "polyline",
+        "name": "EG-CONTOURS · LWPOLYLINE 10F",
+        "layer": "EG-CONTOURS",
+        "closed": false,
+        "points": [
+          { "x": 5000, "y": 10112, "z": 103 },
+          { "x": 5050, "y": 10122, "z": 103 },
+          { "x": 5100, "y": 10111, "z": 103 },
+          { "x": 5180, "y": 10125, "z": 103 }
+        ],
+        "bulges": [0, 0, 0, 0],
+        "label": { "visible": false, "offsetX": 2, "offsetY": 2, "textHeight": 0.75 }
+      },
+      {
+        "id": "cedar-existing-4",
+        "kind": "polyline",
+        "name": "EG-CONTOURS · LWPOLYLINE 110",
+        "layer": "EG-CONTOURS",
+        "closed": false,
+        "points": [
+          { "x": 5000, "y": 10158, "z": 103.5 },
+          { "x": 5050, "y": 10168, "z": 103.5 },
+          { "x": 5100, "y": 10157, "z": 103.5 },
+          { "x": 5180, "y": 10171, "z": 103.5 }
+        ],
+        "bulges": [0, 0, 0, 0],
+        "label": { "visible": false, "offsetX": 2, "offsetY": 2, "textHeight": 0.75 }
+      }
+    ],
+    "records": [
+      { "entityId": "cedar-existing-1", "record": "Object 1 / handle 10D" },
+      { "entityId": "cedar-existing-2", "record": "Object 2 / handle 10E" },
+      { "entityId": "cedar-existing-3", "record": "Object 3 / handle 10F" },
+      { "entityId": "cedar-existing-4", "record": "Object 4 / handle 110" }
+    ],
+    "issues": [],
+    "alignment": { "objectId": "cedar-existing-1", "vertex": 0, "confirmed": true }
+  }
+]
