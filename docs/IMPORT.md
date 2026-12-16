@@ -1,6 +1,6 @@
 # Survey and reference import
 
-[Tutorial](tutorial/README.md) · [Development](DEVELOPMENT.md) · [Research](../research/15-survey-reference-import/README.md)
+[Tutorial](tutorial/README.md)
 
 Launch the current source with `npm start`, open a project with the intended units, and choose **Import reference** in the workspace header. This adds locked reference groups to the current project. **Open project file** opens a complete LotGrade project instead.
 

@@ -1,6 +1,6 @@
 # Working files, local saves, and recovery
 
-[Tutorial](tutorial/README.md) · [Development](DEVELOPMENT.md) · [Implementation decisions](../research/16-file-handling-and-recovery/README.md)
+[Tutorial](tutorial/README.md)
 
 Rebuild and restart the desktop application with `npm start`. The file-status strip below the project header shows the working-file state and location. Hover a shortened path to see its full value, or use **Show in Finder/Explorer**.
 

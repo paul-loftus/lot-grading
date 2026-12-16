@@ -2,7 +2,7 @@
 
 A focused **macOS and Windows desktop drawing workspace** for residential lots. Create and manage local projects, draw elevated linework, save portable project files, and export a DXF drawing for AutoCAD / Civil 3D.
 
-The primary export target is **Civil 3D 2025**. Baseline native Windows, Intel Mac, and Apple Silicon Mac test evidence is recorded in the [acceptance checklist](docs/V0-ACCEPTANCE.md); later changes must pass the same checks. The separate receiving check in Civil 3D 2025 is still required.
+The primary export target is **Civil 3D 2025**. The [quality workflow](.github/workflows/quality.yml) checks Windows, Intel Mac, and Apple Silicon Mac builds. The separate receiving check in Civil 3D 2025 is still required.
 
 ## Run the desktop app
 
@@ -47,7 +47,7 @@ The matching [sample project and DXF](examples/README.md) include known coordina
 
 **Export DXF** writes the current in-memory project through the same export module on both platforms. A project-library save failure does not prevent saving a portable copy or exporting valid work.
 
-The export contract has type-level coverage for every drawing kind, frozen geometry/unit fixtures, regression tests, and an **independent ezdxf reader** that verifies fresh output. CI runs these checks and desktop workflows on macOS Apple Silicon, macOS Intel, and Windows before publishing build artifacts. Packaging also runs the export checks. See [Civil 3D import instructions and limits](docs/CIVIL3D.md) and the [development/export-change policy](docs/DEVELOPMENT.md).
+The export contract has type-level coverage for every drawing kind, frozen geometry/unit fixtures, regression tests, and an **independent ezdxf reader** that verifies fresh output. CI runs these checks and desktop workflows on macOS Apple Silicon, macOS Intel, and Windows before publishing build artifacts. Packaging also runs the export checks. See [Civil 3D import instructions and limits](docs/CIVIL3D.md) and the [validation commands](#validate-changes).
 
 These checks guard against regressions; they do not replace actual receiving tests in Civil 3D. No native Civil 3D import is claimed until that validation is recorded. DXF contains elevated drawing entities and static labels; it is not a native Civil 3D TIN or live grading model.
 
@@ -81,12 +81,12 @@ npm run test:e2e
 
 After installing the independent reader, run `npm run setup:hooks` to require the build and DXF checks before local Git pushes. CI runs the native matrix separately; required-check enforcement is controlled by GitHub repository rules, not by the workflow file alone.
 
-The end-to-end suite exercises project management, every drawing tool, editing, undo/redo, project save/open, export, and native desktop persistence/dialogs. The CI also launches each packaged executable. [V0 acceptance checklist](docs/V0-ACCEPTANCE.md) records verification scope and remaining manual checks.
+The end-to-end suite exercises project management, every drawing tool, editing, undo/redo, project save/open, export, and native desktop persistence/dialogs. The CI also launches each packaged executable.
 
 ## Scope and next steps
 
-Start with the **[current project plan](docs/PROJECT-PLAN.md)** for implemented scope, remaining verification, the next task, and how to resume development. Features 1–6 now provide the drafting foundation. **Feature 7, fixed/relative elevation controls and building-pad relationships, is next**; terrain surfaces and generated contours follow it. The [professional workflow roadmap](research/14-professional-feature-priorities/README.md) preserves the ranked backlog and rationale.
+The current application provides the drafting foundation: precision placement, reference import, working files and recovery, grade checks, geometry editing, and layers/review notes. Fixed/relative elevation controls and building-pad relationships are planned next, followed by terrain surfaces and generated contours.
 
 V0 is the drawing and exchange foundation. Automated grading, terrain import/triangulation, drainage validation, earthwork volumes, and LandXML surface export require subsequent engineering work. The architecture keeps the model, project persistence, drawing workspace, and CAD exporter separate so those features can grow around the protected exchange contract.
 
-The original product and engineering research is preserved in the [research index](research/README.md), with a later [arcs and curves study](research/13-arcs-and-curves/README.md) documenting the tool and export decisions. Its earlier Windows-first stack recommendation is superseded for this implementation by the explicit macOS + Windows requirement and the Electron/React/TypeScript decision in [development notes](docs/DEVELOPMENT.md).
+The application uses Electron, React, and TypeScript, with a shared model for editing, project persistence, and CAD export.

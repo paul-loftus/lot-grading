@@ -1,6 +1,6 @@
 # Illustrative import fixtures
 
-[Import guide](../../../docs/IMPORT.md) · [Implementation decisions](../../../research/15-survey-reference-import/README.md)
+[Import guide](../../../docs/IMPORT.md)
 
 These are fictional engineering controls for repeatable import tests, using international feet and a local coordinate frame. They contain no real property survey or client data.
 

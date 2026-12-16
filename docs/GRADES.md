@@ -1,6 +1,6 @@
 # Grade checks and explicit grade edits
 
-[Tutorial](tutorial/README.md) · [Working files](FILES.md) · [Implementation research](../research/17-grade-measurement-and-editing/README.md)
+[Tutorial](tutorial/README.md) · [Working files](FILES.md)
 
 Restart the current source with `npm start`. Feature 4 adds a **Grade check** tool (`G`) and a **Grade / slope** section when inspecting a path. These work with supplied point elevations and manually drawn linework; they do not generate a terrain surface.
 

@@ -27,3 +27,10 @@ playwright-report/
 test-results/
 tests/.generated/
 .venv/
+
+# Local AI instructions, research, planning, and verification notes
+/AGENTS.md
+/research/
+/docs/PROJECT-PLAN.md
+/docs/DEVELOPMENT.md
+/docs/V0-ACCEPTANCE.md

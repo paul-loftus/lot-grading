@@ -1,6 +1,6 @@
 # Geometry editing
 
-[Tutorial](tutorial/README.md) · [Development](DEVELOPMENT.md) · [Grade controls](GRADES.md)
+[Tutorial](tutorial/README.md) · [Grade controls](GRADES.md)
 
 Choose **Select** (`V`) before editing. All operations below apply to proposed drawing features; imported references stay locked. Changes preserve project units and source coordinates. Each accepted action is one Undo/Redo step.
 

@@ -34,7 +34,7 @@ Curved features must have one common elevation. Changing a vertex Z on an alread
 
 Curve-bearing `.lotgrade` files use at least project schema 2. Legacy schema 1 drawings remain readable and do not need a geometric conversion. A project that has upgraded to schema 2 keeps that version even if its arcs are later straightened. Original Rev 0 applications reject schema 2; putting curves into a schema 1 file would let those older readers silently lose their curvature. This project-file version change is separate from the DXF version.
 
-Arbitrary splines and automatic smoothing are outside this implementation. The [curve research](../research/13-arcs-and-curves/README.md) records the alternatives and acceptance requirements.
+Arbitrary splines and automatic smoothing are outside this implementation. See the [curve tutorial](tutorial/README.md#9-draw-and-edit-circular-curves) for drawing and editing instructions.
 
 ## Receiving checklist
 
